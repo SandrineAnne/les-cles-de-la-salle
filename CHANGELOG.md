@@ -1,5 +1,8 @@
 # Les clés de la salle
 
+## 0.6.3, 27 décembre 2026
+- « Un mot pour l’atelier ? », en bas de l’outil : une carte postale pour dire un défaut ou une idée, sans compte. Rien de ce qui est saisi ne part avec.
+
 ## 0.6.2, 27 décembre 2026
 - L'outil prévient quand il a vieilli : au bout de six mois pour les données publiques (version sur ordinateur), au bout d'un an pour les textes de loi.
 - Le dépôt est surveillé chaque jour par [Fraîcheur des outils](https://sandrineanne.github.io/fraicheur-des-outils/).
