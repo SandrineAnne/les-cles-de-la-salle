@@ -8,7 +8,7 @@
 
 > **Prototype à essayer.** Aucune mairie ne s'en est encore servie pour de vrai, et aucun juriste n'a relu ses modèles. Tout se vérifie avant de signer.
 >
-> Un défaut, une idée ? [Le dire ici](https://github.com/SandrineAnne/les-cles-de-la-salle/issues).
+> Un défaut, une idée ? [Le dire ici](https://github.com/SandrineAnne/les-cles-de-la-salle/issues) (compte GitHub gratuit nécessaire).
 >
 > **DSI, OPSN, intercommunalité ?** [L'installer chez soi, ou le refaire à son nom](https://sandrineanne.github.io/reprendre/#cles-de-la-salle).
 
