@@ -1,0 +1,8 @@
+/* Version partagée */
+.depart{max-width:760px;margin:clamp(20px,7vh,80px) auto}.depart p{max-width:62ch}.depart .ligne{margin-top:18px}
+.choix{display:grid;gap:12px;margin-top:22px}.choix button,.choix .carte{display:block;text-align:left;border:2px solid var(--ligne);border-radius:14px;background:var(--fond);padding:16px 18px;cursor:pointer;font-size:16px;font-weight:400}.choix button:hover,.choix .carte:hover{border-color:var(--accent)}.choix strong{display:block;font:700 20px/1.2 Gabarito,system-ui,sans-serif;color:var(--accent)}.choix span{color:var(--gris)}.choix .va{border-color:var(--soleil);background:var(--doux)}.choix input:focus-visible+*{outline:3px solid var(--accent)}
+.lieu:empty{display:none}.panne{color:var(--stop)}.outils .sec{white-space:nowrap}
+.clesjour{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:8px;max-width:640px}.clesjour button{width:100%;display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 14px;align-items:center;text-align:left;border:0;border-radius:12px;background:#fff;color:#2b0f18;padding:12px 16px;min-height:54px;font-size:16.5px}.clesjour b{color:#7b1733}
+.savoir{margin:0 0 16px;display:grid;gap:10px}.savoir dt{font-size:14.5px;color:var(--gris)}.savoir dd{margin:-8px 0 0;font-weight:600}
+@media(max-width:600px){.clesjour button{grid-template-columns:minmax(0,1fr)}}
+.maj{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;border:2px solid var(--soleil);border-radius:14px;padding:14px 18px;margin-bottom:20px}.maj p{margin:2px 0 0;max-width:70ch}

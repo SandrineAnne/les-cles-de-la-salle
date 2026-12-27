@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Installation</title><!--CLES-AMORCE-->
+<style>body{margin:0;font:17px/1.5 system-ui,sans-serif;color:#2b0f18;background:#fff;display:grid;place-content:center;min-height:80vh;padding:24px}h1{font-size:30px;margin:0 0 8px;color:#7b1733}p{max-width:56ch;margin:6px 0}</style></head>
+<body><main><h1>Les clés de la salle</h1><p id="etat" role="status">Installation de l’outil dans ce document…</p></main>
+<script src="grist-plugin-api.js"></script>
+<script>
+/* L'outil arrive en plusieurs morceaux, rangés dans la page « Installation » de ce même document. Ce programme les réunit,
+   vérifie que rien ne manque, écrit l'outil à sa place, puis retire la page « Installation ». Il ne sert qu'une fois. */
+(async function () {
+  var dire = function (t) { document.getElementById('etat').textContent = t; };
+  try {
+    grist.ready({ requiredAccess: 'full' });
+    var V; for (;;) { try { V = await grist.docApi.fetchTable('_grist_Views_section'); break; } catch (e) { dire('Dans le panneau de droite, donner à ce widget l’accès complet au document.'); await new Promise(function (r) { setTimeout(r, 1500); }); } }
+    dire('Installation de l’outil dans ce document…');
+    var M = [], moi = 0, opts = null, page = 0, total = 0, empreinte = '';
+    V.id.forEach(function (id, i) { var o; try { o = JSON.parse(V.options[i] || '{}'); } catch (e) { return; } var h = o.html || '', m = h.match(/^<!DOCTYPE html><html lang="fr"><body><p>[^<]*<\/p><!--CLES-MORCEAU (\d+)\/(\d+) ([0-9a-f]{8})--><plaintext hidden>/); if (/^<!DOCTYPE html>\s*<html lang="fr"><head><meta charset="utf-8"><title>Installation<\/title><!--CLES-AMORCE-->/.test(h)) { moi = id; opts = o; } else if (m) { M[+m[1] - 1] = h.slice(m[0].length); total = +m[2]; empreinte = m[3]; page = V.parentId[i]; } });
+    if (!moi || !total || M.filter(Boolean).length !== total) throw Error('morceaux manquants');
+    var html = M.join(''), u = new TextEncoder().encode(html), f = 2166136261; for (var i = 0; i < u.length; i++) f = Math.imul(f ^ u[i], 16777619) >>> 0;
+    if (('0000000' + f.toString(16)).slice(-8) !== empreinte) throw Error('contenu abîmé');
+    opts.html = html; await grist.docApi.applyUserActions([['UpdateRecord', '_grist_Views_section', moi, { options: JSON.stringify(opts) }], ['RemoveRecord', '_grist_Views', page]], { desc: 'Installer Les clés de la salle' });
+    dire('Outil installé. Recharger la page s’il ne s’affiche pas.');
+  } catch (e) { dire('L’installation n’a pas abouti : ' + (/access|denied|Blocked|No write/i.test(e.message) ? 'ouvrir ce document avec le compte de son propriétaire.' : e.message + '.')); console.error(e); }
+})();
+</script></body></html>

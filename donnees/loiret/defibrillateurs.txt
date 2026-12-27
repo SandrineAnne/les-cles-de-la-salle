@@ -1,0 +1,1066 @@
+47.5072|2.7164|Mairie de Pierrefitte Es Bois - 3 place du Monument - Pignon Est de la mairie, à coté de la boîte aux lettres|3 place du Monument|extérieur|t|Pignon Est de la mairie, à coté de la boîte aux lettres - 7j/7 24h/24|24 h sur 24
+47.5086|2.7169|Mairie de Pierrefitte Es Bois - 6 rue Châtillon - Salle municipale Jean Zay|6 rue Châtillon|intérieur|f|Salle municipale en entrant sur le mur de droite au fond - selon événements|
+47.5402|2.6610|Mairie de Cernoy-en-Berry - Place de l'Eglise - Eglise|4bis Place de l’Eglise|extérieur|t|Abribus Place de l'église - 7j/7 24h/24|24 h sur 24
+47.5429|2.8172|Mairie de Beaulieu sur Loire - Place de la Salle des Fetes - Salle des Fetes|5000 Place de la Salle des Fetes|extérieur|t|Sur le bâtiment de la salle des fêtes - 7j/7 24h/24|24 h sur 24
+47.5434|2.8169|Mairie de Beaulieu sur Loire - 10 place de l'Eglise - Vers l'entrée sur la façade|10 place de l’Eglise|extérieur|t|Vers l'entrée sur la façade - 7j/7 24h/24|24 h sur 24
+47.5437|2.8220|Mairie de Beaulieu sur Loire - Route Departementale 926 - Camping Touristique du Canal|Route Departementale 926|extérieur|t|sanitaire - 7j/7 24h/24|24 h sur 24
+47.5438|2.8108|Mairie de Beaulieu sur Loire - Rue du stade - Salle polyvalente|28 Rue du stade|extérieur|t|Salle polyvalente - 7j/7 24h/24|24 h sur 24
+47.5442|2.8173|Mairie de Beaulieu sur Loire - Place du 11 Novembre - Maison du Marret|2bis Place du 11 Novembre|extérieur|t|côté parc - 7j/7 24h/24|24 h sur 24
+47.5444|2.8123|Mairie de Beaulieu sur Loire - 15 A route de Châtillon - École élémentaire|15 A route de Châtillon|extérieur|t|Vers le préau - 7j/7 24h/24|24 h sur 24
+47.5692|2.8337|GAMM VERT BONNY SUR LOIRE|ZA la Champagne|intérieur|t||
+47.5847|2.7602||60bis route de beaulieu|intérieur|t|Derriere l'accueil|
+47.5862|2.7553|Mairie de Chatillon sur Loire - Rue du Stade - Stade|1 Rue du Stade|intérieur|f|Stade - Vestiaire du haut - selon évènements|
+47.5882|2.7861|ECOLE MATERNELLE||extérieur|t||24 h sur 24
+47.5888|2.7890|SALLE DES FETES||intérieur|t||
+47.5896|2.7497|Mairie de Chatillon sur Loire - 5 place de l'Eglise - Eglise|5 place de l’Eglise|intérieur|t|Dans le SAS de l'église à Gauche qui reste toujours ouvert la journée - Hiver 7j|
+47.5905|2.7531|Mairie de Chatillon sur Loire - 47 rue Franche - Mairie + Associations|47 rue Franche|intérieur|f|Mairie + Associations Entree cote parking - L au V 8h30/12h 13h30/17h|lun-ven 8 h 30-12 h et 13 h 30-17 h
+47.5905|2.7549|Mairie de Chatillon sur Loire - Rue de Beaulieu - Ancien Collège|11 Rue de Beaulieu|intérieur|f|Salle - Couloir intermédiaire - selon évènements|
+47.5910|2.7467|CC Berry Loire Puisaye - 1 rue de la Boyaudière - Centre Médico-Social|1 rue de la Boyaudière|extérieur|f|entrée du bâtiment - L au V 7h/18h + selon évènements|lun-ven 7 h-18 h
+47.5912|2.7456|CC Berry Loire Puisaye - Allée du Paradis - Gymnase Communal|3 Allée du Paradis|intérieur|f|Hall d'entrée - L au V 8h20/12h20 13h/17h (fermé le mercredi après-midi) en péri|
+47.5913|2.7491|Mairie de Chatillon sur Loire - Place du Champ de Foire - Centre Socio Culturel|36 Place du Champ de Foire|intérieur|f|C.S.C. - Derrière le bar - L au S 8h/12h 13h30/17h selon évènements|lun-sam 8 h-12 h et 13 h 30-17 h
+47.5918|2.7457|Mairie de Chatillon sur Loire - Avenue de la République - Gymnase Jean Roblin|1 Avenue de la République|intérieur|f|Salle principale - L au V selon évènements|
+47.5942|2.7581|Mairie de Chatillon sur Loire - Rue de la Passerelle - Capitainerie du Port de plaisance|125 Rue de la Passerelle|intérieur|f|A l'intérieur face à la porte entrée - Du 01/04 au 31/10 L au S 14h/19h|lun-sam 14 h-19 h
+47.6003|2.7610|Mairie de Chatillon sur Loire - Les Combles - Camping « l'Ecluse des Combes »|170 Les Combles|intérieur|f|Bâtiment Accueil à l'intérieur à gauche de la porte d'entrée - selon présence|
+47.6005|2.6056|CC Berry Loire Puisaye - Rue des Vallées - Salle de Sport|9 Rue des Vallées|extérieur|t|Porche entrée extérieur du bâtiment - 7j/7 24h/24|24 h sur 24
+47.6122|2.8835|MAIRIE DE BATILLY-EN-PUISAYE|14 Grande rue|extérieur|t||24 h sur 24
+47.6169|2.4928||14 Rue Pierre Laurent Bourassin|intérieur|t||24 h sur 24
+47.6184|2.5408|TRANSPORTS POIRIER|289 Les Alliots|intérieur|t||
+47.6185|2.5406|/ BERT|289 les Alliots|intérieur|t|SAS ENTREE|
+47.6252|2.8697|MAIRIE DE DAMMARIE EN PUISAYE|3 Rue de la Mairie|extérieur|t|SOUS LE PREAU|24 h sur 24
+47.6323|2.3646|SALLE POLYVALENTE-CERDON|8bis Impasse du stade|intérieur|f||
+47.6415|2.7325|CC Berry Loire Puisaye - 42 rue des Prés Gris - A l’entrée principale du bâtiment|42 rue des Prés Gris|extérieur|t|A l’entrée principale du bâtiment - 7j/7 24h/24|24 h sur 24
+47.6436|2.7365|Residence Autonomie Les Myosotis - 2 avenue Yver Bapterosses - A l’entrée principale du bâtiment A|2 avenue Yver Bapterosses|extérieur|t|A gauche de l’entrée principale du bâtiment - 7j/7 24H/24|24 h sur 24
+47.6465|2.7337|SNCF Gare de Briare|8 Rue des Coteaux|intérieur|t||
+47.6489|2.7492||31 boulevard loreau|intérieur|t|se trouve à l'entrée de l'hôpital sur la droite|
+47.6518|2.7357|CC Berry Loire Puisaye - 39 Avenue Yver Bapterosses - Pôle petite enfance|39 Avenue Yver Bapterosses|intérieur|f|Au bout du couloir de l'entrée principale du multi accueil au dessus du radiateu|
+47.6529|2.7437|/ BERT|5000 Za la Pinade|intérieur|t|ACCUEIL|
+47.6532|2.7438|BERT BRIARE|ZA La Pinade|intérieur|t||
+47.6537|2.3866|/ CENTRE DE VACANCES||intérieur|f||lun-ven 9 h-12 h et 14 h-17 h
+47.6539|2.7344||22 Résidence du Moulin à Vent|intérieur|f|Bureau accès atelier devant vitrage atelier|lun-ven 9 h-18 h
+47.6543|2.7353|Le Comptoir Meunier|ZA Le Moulin à Vent|intérieur|f|Dans la salle de reunion (par le couloir 3ème porte à droite), sur le mur à droi|lun-dim 8 h-12 h et 14 h-16 h
+47.6546|2.7353|BANETTE|Rue du moulin à vent|intérieur|t|Dans le couloir de l'accueil, sur l'étagère à gauche après la banque d'accueil|lun-ven 9 h-12 h 30 et 14 h-17 h 30
+47.6556|2.7181|Theatre de l'Escabeau - Rivotte - Theatre de l'Escabeau|Rivotte|intérieur|f|Dans l'accueil du théâtre, sur la gauche côté billetterie - Selon ouverture du t|24 h sur 24
+47.6664|2.6094|Foyer Hébergement le Clair Ruisseau - ZA Le clair Ruisseau - Dans le hall d'entrée du foyer de vie|4 ZA Le clair Ruisseau|intérieur|f|Dans le hall d'entrée du foyer de vie - 7j/7 24h/24|24 h sur 24
+47.6743|2.5959||54 Rue de Coullons|intérieur|f|ENTREE DE LA SALLE DE LA GUINCHERE|
+47.6744|1.9750||301 Rn 20 sud les landes|intérieur|t|Salle de repos|
+47.6749|2.6273|SAGVRA - 61 avenue de Bourges - dans le hall derrière la réception après-vente|61 avenue de Bourges|intérieur|f|dans le hall derrière la réception après-vente - L au V 8h-12h/14h-19h S 9h-12h/|lun-ven 8 h-12 h et 14 h-19 h ; sam 9 h-12 h et 14 h-18 h
+47.6762|2.5970||31 Rue du 11 Novembre|extérieur|f|ENTREE ECOLE PRIMAIRE|
+47.6770|2.6172|Onet Services Gien - 37 rue du Puits Tournant - Onet Services Gien|37 rue du Puits Tournant|intérieur|f|Dépot - L au V 8h/12h 14h/18h|lun-ven 8 h-12 h et 14 h-18 h
+47.6824|2.6537|EASY||intérieur|f|Chariot d urgence|
+47.6847|2.6293||1 Rue de l?hôtel de ville|intérieur|t|À côté de l?accueil|
+47.6857|2.6335|CAISSE D'EPARGNE LOIRE-CENTRE - GIEN|44 avenue Marechal Leclerc|intérieur|f||
+47.6860|2.6331|MAIRIE DE CERDON|32 route d’Argent|intérieur|f||
+47.6872|2.6269||7 rue Paul bert|intérieur|t|Au bureau administratif|
+47.6883|2.6425|PST45 - 3 rue des Tulipes - Salle examen complémentaire|3 rue des Tulipes|intérieur|f|Salle examen complémentaire - L au V 8h15/12h 13h30/17h15|lun-ven 8 h 15-12 h et 13 h 30-17 h 15
+47.6885|2.6255||66 rue Paul Bert|intérieur|t|Dans ma salle des professeurs|
+47.6889|2.6434|EASY AUTO METRONOME|999 Chemin des allix|intérieur|t|Accueil pharmacie|
+47.6895|2.6201|AUCHAN GIEN|80 Place de la Victoire|intérieur|t|Le DAE se trouve au niveau du pointeau sécurité à l'entrée principale du magasin|lun-sam 7 h-21 h ; dim 7 h-12 h 30
+47.6976|2.5417|KAEFER SAS ORLEANS|996 Chemin des Plantes|intérieur|f||
+47.6983|2.5430||10 Route de Gien|intérieur|f|étagère au dessus de l'ordinateur|24 h sur 24
+47.6988|2.0211|MAIRIE DE LIGNY LE RIBAULT|269 Rue de la Taille des Vignes (Salle de sports)|extérieur|t|Tél. Mairie :0238454201|
+47.6988|2.0211|de la mairie de Ligny le Ribault|65 Place du 11 novembre|intérieur|t|Entrée principale à gauche après le couloir, à l'entrée de la salle (près de la |
+47.6989|2.5436||7 10 rue de gien|intérieur|t|A droite en rentrant proche des vestiaires|
+47.6991|2.6364|SNCF Gare de Gien|114bis Avenue de la République|intérieur|t||
+47.7021|2.6338||20 rue du 32eme R.I|intérieur|t|Vie scolaire|
+47.7043|2.6422|Centrakor Stores - ZAC Val Sologne - Le Petit Buisson|6 ZAC Val Sologne|intérieur|f|Entrée du magasin - L au S 9h/19h|lun-sam 9 h-19 h
+47.7048|1.9394|EASY LIFE D.E.A|26 Rue de la tour|intérieur|t|A l infirmerie|24 h sur 24
+47.7048|1.9394|EASY LIFE|26 Rue des Bucherons|intérieur|t||24 h sur 24
+47.7048|1.9394|EASY|26 Rue de la tour|intérieur|t|A l infirmerie|24 h sur 24
+47.7069|1.9443||311 Rue du General Leclerc|intérieur|t|Après l'entrée principale à droite|lun-dim 9 h-18 h
+47.7073|2.6333||16 Rue de la bosserie|intérieur|f|Salle d'attente des candidats permis A et B|
+47.7086|2.6404|GIFI GIEN|1 a RUE DE LA BOSSERIE|intérieur|t|a l entrée du magasin|
+47.7088|2.6383|/ BRICOMARCHE|1 Le petit buisson|intérieur|f|Accueil|
+47.7132|2.5858||208 Za|extérieur|t|Sur le mur a côté de l'entrée de la salle|24 h sur 24
+47.7135|2.5890||Place de la mairie|extérieur|t|Sur la droite de la mairie_x000D_ Côté route|24 h sur 24
+47.7162|1.9412|defibrillator|122bis Rue du General Leclerc|intérieur|t|dae situé en arrière caisse à droite de la sortie|
+47.7191|2.5870|IME Accueil Temporaire - 196 route du Bois d'Amblay - Dans le hall (après le sas) du bâtiment de l'accueil temporaire|196 route du Bois d’Amblay|intérieur|f|Dans le hall (après le sas) du bâtiment de l'accueil temporaire - 7j/7 24h/24|24 h sur 24
+47.7191|2.6482|CREMATORIUM DE GIEN - 38280|580 rue des Batraciens Zac de la Brosserie Nord|intérieur|f||
+47.7192|1.9542|IME La Cigale - 9 rue du Docteur Leo Kanner - Salle à manger|9 rue du Docteur Leo Kanner|intérieur|t|Salle à manger - L au V 8h/18h|
+47.7194|1.9540|IME La Cigale - 9 rue du Docteur Leo Kanner - Salle à manger|9 rue du Docteur Leo Kanner|intérieur|t|Salle à manger - L au V 8h/18h|lun-ven 8 h-18 h
+47.7205|1.9417|EASY AUTO METRONOME|85 Rue général Leclerc|intérieur|t|Dans la salle de soins|
+47.7210|1.9322|SNCF Gare de La Ferté Saint Aubin|1 Place de la Gare|intérieur|t||
+47.7213|1.9334|AUTOMATIQUE|112bis Place de la gare|intérieur|t|A gauche en entrant|
+47.7214|1.9332||112bis Rue des jardins|extérieur|t|C?t? du parking_x000D_ Sortie de l'Office|24 h sur 24
+47.7214|1.9332||112bis Rue des prés Verts|extérieur|t|A l'entrée|24 h sur 24
+47.7214|1.9333|AUTOMATIQUE|112bis Gymnase|intérieur|t|A l?entr?e|
+47.7214|1.9333|AUTOMATIQUE|112bis Place de la Halle|extérieur|t|Sur la place côté sud|24 h sur 24
+47.7214|1.9333||112bis 2 rue de Rivoli|extérieur|t|Entrée de l'école|24 h sur 24
+47.7214|1.9333||112bis 21 rue de Saint Michel|intérieur|t|A l'entrée|
+47.7214|1.9333||112bis 471 rue Léon Pinault|intérieur|f|Restaurant scolaire|
+47.7214|1.9333||112bis 5 rue Aristide Briand|extérieur|t|Entre la place et la bibliothèque|24 h sur 24
+47.7214|1.9333||112bis 6rue Alain Fournier|intérieur|f|Hall d'accueil|
+47.7214|1.9333||112bis Place Charles de Gaulle|extérieur|t|Sur la place affichage municipal|24 h sur 24
+47.7214|1.9333||112bis Rue Hyppolite Martin|intérieur|t|Dans la salle de activit?s|
+47.7214|1.9333||112bis Rue Rivoli|extérieur|t|Au fond du couloir sur la droite|24 h sur 24
+47.7214|1.9333||112bis Rue lowendal|extérieur|t|Sur la fa?ade de l'accueil du camping|24 h sur 24
+47.7214|1.9333||112bis Stade|extérieur|t|Sur le mur des tribunes|
+47.7215|1.9332|AUTOMATIQUE|112bis 9 rue Aristide Briand|intérieur|t|A l'entrée|
+47.7263|1.9427|Tous Au Chateau - 7 route d'Orleans - Chateau de La Ferte Saint Aubin|7 route d’Orleans|intérieur|t|Office traiteur - L au V 8h-18h + évènements|lun-ven 8 h-18 h
+47.7287|1.9253|DAE_Agro-Bio|1 Allée de la Chavannerie|intérieur|t|Entrée batiment B|
+47.7349|2.5313||6 Chemin Remy|intérieur|f||
+47.7374|2.3695|SWISS KRONO - SALLE DE COMMANDE PP|120 route de Cerdon|intérieur|f||
+47.7435|1.8182|GYMNASE- JOUY LE POTIER|698 Rue de la Ferte|extérieur|t||24 h sur 24
+47.7453|2.3713|SWISS KRONO - POSTE 36|Route de Cerdon|intérieur|f||
+47.7465|2.8407|MAIRIE DE FEINS EN GATINAIS|6 Route d’Adon|extérieur|t|MUR A DROITE DE LA MAIRIE|24 h sur 24
+47.7467|1.8099|MAIRIE DE JOUY-LE-POTIER|29 place de la Mairie|extérieur|t||24 h sur 24
+47.7486|1.8128|POLE SANTE- JOUY LE POTIER|11 Zone d’Activité de la Poterie|extérieur|t||24 h sur 24
+47.7488|1.8133||18 Rue d’Orléans|intérieur|t|Au fond du magasin entre la boucherie et la porte des stocks|
+47.7508|2.3629|AUTOMATIQUE|1 Zac Cury-chemin des Terres|intérieur|f|dans l?entrep?t|
+47.7524|2.7607|APPLICA. PLASTIQUES THERMOFORMES EXTRUDE||intérieur|t||
+47.7575|2.4873|Salle BALLOT|1097 Rue Henry Millet|intérieur|f||
+47.7582|2.4850|Maisons de l'AMITIE OUZOUER SUR LOIRE|950 Rue Henry Millet|extérieur|t|Cour extérieur face à la salle Moyenne|24 h sur 24
+47.7626|2.3678|Piscine Sully FORME|15 Impasse des Pres|intérieur|f|Le DSA est au bord du bassin dans le sac de secours rouge.|
+47.7632|1.6058|/ CENTRAKOR|87 Rue Hautes Guignieres|intérieur|f||
+47.7632|1.6146|FOR LIFE RECEPTION|15 Rue du Clos de Bordeaux|intérieur|t||ven 14 h-23 h 59 ; sam-dim 14 h-22 h 59
+47.7641|2.3722|PST45 - 30 bis rue du Coq - Cuisine|30 bis rue du Coq|intérieur|f|Cuisine - L au V 8h15/12h 13h30/17h15|lun-ven 8 h 15-12 h et 13 h 30-17 h 15
+47.7644|2.3828|EASY LIFE D.E.A|46 7 route de Gien|extérieur|t|Juste après la tribune|
+47.7645|1.6104|Basic-Fit Tavers rue des gratelievres 4730|2 rue des gratelievres|intérieur|f||
+47.7653|2.5977|LA PASION - LA BERANGERIE|La Berangerie|extérieur|f|SOUS LE PORCHE MANOIR|lun-ven 9 h-17 h
+47.7654|1.6067||2 Rn 152|intérieur|t|Au fond du magasin a l'entrée des bureaux|
+47.7659|1.6135|BALGENDIS SAS - E.LECLERC - 11 Route Nationale 152 - Centre Commercial|11 Route Nationale 152|intérieur|t|accueil de centre Leclerc - L au S 8h30/19h30|lun-sam 8 h 30-19 h 30
+47.7660|2.3754|AUTOMATIQUE|3 place Maurice de Sully|extérieur|t|Derrière la mairie_x000D_ Accès par la rue jean Jaurès|24 h sur 24
+47.7665|1.6135|BALGENDIS SAS - E.LECLERC - 11 Route Nationale 152 - Centre Commercial|11 Route Nationale 152|intérieur|t|BUREAU DU DRIVE - L au S 5h30/ 20h|lun-sam 5 h 30-20 h
+47.7667|1.6131|GAMM VERT TAVERS|4 Rue des Prasles|intérieur|t||
+47.7668|2.4764|Salle Résidence Des Coquelicots|8 Résidence les Coquelicots|extérieur|t||24 h sur 24
+47.7672|2.5982|LA PASION - LA BERANGERIE|La Berangerie|extérieur|f|MANEGE|lun-ven 9 h-17 h
+47.7673|2.4811|Espace GAND OUZOUER/LOIRE|40 Rue de la Forêt|extérieur|t||24 h sur 24
+47.7673|2.4837|gymnase OUZOUER SUR LOIRE|233 Rue Fouchard|intérieur|t|Hall d'entrée|
+47.7682|2.0457||1547 Route de Vienne|intérieur|t|SALLE DE CLUB|24 h sur 24
+47.7684|1.6181|Communauté de Communes des Terres du Val de Loire Maison de Santë de Tavers|11 Avenue des Citeaux|intérieur|t||
+47.7715|1.6219||10 5 rue des belettes|intérieur|f|Dans le hall d'entrée|
+47.7737|1.6309|Communauté de Communes des Terres du Val de Loire Centre aquatique de Beaugency|21 Rue Porte Tavers|intérieur|f||
+47.7755|1.9018|Mairie d'Ardon|121 route de Marcilly en Villette|extérieur|t|Porte d'entrée|24 h sur 24
+47.7768|2.4865|TRIHOM OUZOUER SUR LOIRE|ZA de la Jouanne|intérieur|f|Bureau administration|
+47.7769|1.6323|OGEC Charles de Foucauld - 11 place Saint Firmin - Collège Maitrise Notre Dame|11 place Saint Firmin|intérieur|f|Bureau vie scolaire - L Ma J 8h/19h Me V 8h/16h30|lun-mar 8 h-19 h ; mer 8 h-16 h 30 ; jeu 8 h-19 h ; ven 8 h-16 h 30
+47.7771|1.6342|OGEC Charles de Foucauld - 2 rue de l'Abbaye - Lycée de l'Abbaye|2 rue de l’Abbaye|intérieur|f|Bureau Accueil - L Ma J 8h/19h Me 8h/16h V 8h/16h30|lun-mar 8 h-19 h ; mer 8 h-16 h ; jeu 8 h-19 h ; ven 8 h-16 h 30
+47.7776|1.6336|CHATEAU BEAUGENCY|2 Place Dunois|intérieur|t||
+47.7784|1.6259|SNCF Gare de Beaugency|2bis Rue de la Gare|extérieur|t||24 h sur 24
+47.7804|2.3762|EASY AUTOMATIQUE|8 4 rue de Savoie|intérieur|t|ACCUEIL|
+47.7807|1.6137|École Primaire des chaussées|3 Rue de la Pierre Blanche|intérieur|t|REFECTOIRE CANTINE|
+47.7809|1.6203|SITE AGORA BEAUGENCY|59 Avenue de Vendôme|extérieur|t||24 h sur 24
+47.7813|1.6229|MAISON DES ASSOCIATIONS BEAUGENCY||extérieur|t||24 h sur 24
+47.7825|2.8816|Ancienne école|1 Rue des Crapottes|extérieur|t|Sous le hall de l'ancienne école|24 h sur 24
+47.7842|1.6235|CRECHE LA VALLEE DU RU BEAUENCY|6 Rue Julie Lour|extérieur|t||24 h sur 24
+47.7862|1.6200|GYMNASE BEL AIR BEAUGENCY|40 Avenue Pierre de Félice|intérieur|t||
+47.7863|1.6199||33 Av Pierre Felice|intérieur|t|B?timent face ? l?accueil|
+47.7876|1.6360|CTM BEAUGENCY|8 Rue des Germines|intérieur|t||
+47.7885|2.3778||118 127 route de Paris haut des folies|intérieur|t|Sas int?rieur de sortie( pr?s des caisses)|
+47.7895|1.6347|CUISINE CENTRALE BEAUGENCY|4 Rue des Champs Fleuris|intérieur|t||
+47.7930|2.2354|||intérieur|t||
+47.7952|2.1995|EASY AUTO METRONOME|22 20 rue de sully|intérieur|t|Face a l acceuil|
+47.7960|2.2455||2 Place de l’Eglise|extérieur|t||
+47.7977|1.7142|EASY LIFE D.E.A|40 Place de la mairie|intérieur|t|Au côté de la mairie|
+47.7977|1.7143|EASY LIFE D.E.A|40 Place de la mairie|intérieur|t|Au stade|
+47.8010|1.5964|MAIRIE|33 Grande Rue|extérieur|t||24 h sur 24
+47.8014|1.5954|ECOLE|1 Impasse Gilbert DUFRAISSE|extérieur|t||24 h sur 24
+47.8014|1.5972|EGLISE|1 Place de l’Eglise|extérieur|t||24 h sur 24
+47.8015|1.5976|SALLE DES FETES|Rue du Puits Jacob|extérieur|t|Dans la salle des fêtes|
+47.8022|1.6487|GYMNASE - MESSAS|2 rue de Villeneuve|extérieur|t||24 h sur 24
+47.8057|2.4139|LBO-Administratif|20 Rue de la Côte|intérieur|f||lun-ven 9 h-18 h
+47.8062|1.6621|PST45 - 14 rue de l’Orme aux Loups - ZA Les Bredanes|14 rue de l’Orme aux Loups|intérieur|f|Salle examen complémentaire - L au V 8h15/12h 13h30/17h15|lun-ven 8 h 15-12 h et 13 h 30-17 h 15
+47.8076|1.6665||40 Rue André Raimbault|intérieur|t||
+47.8078|1.9624|BAT B|472 Rue du Rond d’Eau|intérieur|t|Bâtiment B devant bureau des responsables|
+47.8080|1.6349|SALLE DES FETES COMMUNALE|2 place Narcisse Bridault|extérieur|t||24 h sur 24
+47.8087|1.9595|BAT A|472 Rue du Rond d’Eau|intérieur|t|Bâtiment A devant bureau des responsables d'Activités|
+47.8090|1.9547|GUINAULT|95 Rue du Rond d’Eau|intérieur|t|DAE accessible dans son armoire depuis le rez-de-chaussée (accueil)|
+47.8100|1.9472|Leguay Emballages SA - 153 rue des Hetres - ZI La Saussaye|153 rue des Hetres|intérieur|f|Local CTP (atelier) - L au V 24h/24|lun-ven 24 h sur 24
+47.8109|1.6707||12 Rue André Raimbault|intérieur|t|À droite de l’accueil|lun-sam 9 h-18 h
+47.8118|2.4032||11 Rue de la Poste|intérieur|f|dans le hall d'entrée de l'école|
+47.8120|2.4009||4 Rue de l’Eglise|intérieur|f|à l'entrée de la garderie|lun-ven 9 h-18 h
+47.8125|1.7477||3 Allée de la Bergerie|intérieur|t||
+47.8137|1.9493|Dr Centre Loire|340 Rue des Bruyères|intérieur|f||
+47.8139|2.8288|Colas France Etab d'Orleans - Route de Misvoisin - Carrière Colas|1 Route de Misvoisin|intérieur|t|Accueil - L au V 8h00-12h00-14h00-18h00|lun-ven 8 h-12 h et 14 h-18 h
+47.8140|1.9495|Bouygues Batiment Sud Est CH UNIK G11X - 576 rue des bruyères - Dans le pavillon|576 rue des bruyères|intérieur|f|Dans le pavillon - L au V 8h/17h|
+47.8146|1.9479|Orleans Enrobes - 246 rue des Bruyères - Orleans Enrobes|246 rue des Bruyères|intérieur|f|Cabine de commande - L au V 6h30/16h|lun-ven 6 h 30-16 h
+47.8158|1.9618|CREM CENTRE SAINT CYR VAL DE LOIRE|172 rue des Douglas|intérieur|t||24 h sur 24
+47.8167|1.9531|Colas France Etab d'Orleans - 120 rue des Genets - Salle de pause|120 rue des Genets|intérieur|f|Salle de pause - L au V 9h/17h|lun-ven 9 h-17 h
+47.8169|1.9530|Colas France Etab d'Orleans - 120 rue des Genets - accueil|120 rue des Genets|intérieur|f|accueil - L au V 8h /12h 14h/17h|lun-ven 8 h-12 h et 14 h-17 h
+47.8174|2.8191|Salle polyvalente Lespagnol|2 Rue de la Cigogne|extérieur|t||24 h sur 24
+47.8181|1.7517|STADE - CLERY ST ANDRE|25 rue du Stade|extérieur|t||24 h sur 24
+47.8182|2.8206|MFR - SAINTE GENEVIEVE DES BOIS|32 place Pasteur|intérieur|f||
+47.8184|1.9508|Orléans (St-Cyr-en-Val) / 25A01167|174 Rue de Gautray|intérieur|t||lun-ven 8 h-17 h
+47.8194|1.6798|HYPER U BAULE|1 Les Coutures|intérieur|t|Disponible aux heures d'ouverture (8h30-20h) ; possibilité d'ouvertures exceptio|
+47.8194|1.9474|SNCF Gare de Saint Cyr en Val|56 Rue de Cormes|extérieur|t||24 h sur 24
+47.8195|2.4073||44 Rue du Château d’Eau|extérieur|t||24 h sur 24
+47.8196|1.9290|VYV 3 Centre Val de Loire - 3 avenue de Concyr - Hall d'entrée|3 avenue de Concyr|intérieur|f|Hall d'entrée - 7j/7 24h/24|24 h sur 24
+47.8201|2.6599||14 5 route de l?Etang|extérieur|t|Derrière la mairie en passant par le portillon blanc, mur de droite|
+47.8204|1.7589|Communauté de Communes des Terres du Val de Loire Maison de Santé de Cléry|6 Allée du Docteur Roland Delastre|intérieur|t||
+47.8215|1.7566|MAIRIE DE CLERY ST ANDRE|94 rue maréchal Foch|extérieur|t||24 h sur 24
+47.8218|1.9414|DSA Accueil|2 Rue Auguste Rodin|intérieur|f||
+47.8220|1.7623|HALL BATIMENT B|95 Rue du collège|intérieur|f|Pas d'accès lors des congés scolaire|
+47.8222|1.7627|VESTIAIRES EPS|95 Rue du Collège|intérieur|f|Pas d'accès lors des congés scolaires|
+47.8229|1.7624|Communauté de Communes des Terres du Val de Loire Gymnase de Cléry|97 Rue des vignes près du Collège|intérieur|f||
+47.8233|1.7615|College Jacques de Tristan - 95 rue du Collège - Hall d'accueil|95 rue du Collège|intérieur|t|Hall d'accueil - L Ma J V 8h/18h Me 8h/13h|
+47.8239|1.9406|Agence de l'Eau Loire Bretagne|9 Avenue de Buffon|intérieur|t|DAE situé à l'accueil de l'Agence de l'Eau. Site sécurisé. Contacter l'hôtesse d|
+47.8241|1.6957|||intérieur|t||
+47.8244|1.6948|||intérieur|t||
+47.8250|1.9325|BEG INGENIERIE|31 Rue Henri Poincare CHANTIER MOUNTPARK TFU1 - CS46215|intérieur|f||
+47.8254|1.6746|CLR NANTES MEUNG-SUR-LOIRE / 4513|1 Ere avenue Zac Synergie Val de Loire|intérieur|f||
+47.8255|1.6949||22 Rue des Remparts|intérieur|t||
+47.8255|1.6976||1bis Rue du Pont|intérieur|t||
+47.8261|1.6963||5 Rue des Mauves|intérieur|t||
+47.8262|1.9391|DREAL SITE BUFFON|5 Avenue Buffon|intérieur|f|L'APPAREIL SE SITUE A L'ACCUEIL|
+47.8266|1.9408|K1 Gymnase (entrée)|5 Avenue Buffon|intérieur|t||24 h sur 24
+47.8267|1.7004|OGEC Charles de Foucauld - 6 rue Saint Jean - Collège Charles de Foucauld|6 rue Saint Jean|intérieur|f|Entrée du batiment principal. Entre 8h30 et 16h20 accès par Collège Lycée Charle|lun-mar 7 h 30-18 h ; jeu-ven 7 h 30-18 h
+47.8268|1.7000|||intérieur|t||
+47.8269|1.7002|OGEC Charles de Foucauld - 6 rue Saint Jean - 02 38 44 55 24|6 rue Saint Jean|intérieur|f|Entrée principale - L Ma J 8h/18h Me V 8h/17h30|lun-mar 8 h-18 h ; mer 8 h-17 h 30 ; jeu 8 h-18 h ; ven 8 h-17 h 30
+47.8271|1.6736|ID LOGISTICS MEUNG FUCHS - BUREAUX||intérieur|t||
+47.8272|1.6949||1 Rue des Tanneries|intérieur|t||
+47.8272|1.6950||1 Rue des Tanneries|intérieur|f|Défibrillateur automatique ZOLL AED Plus - Equipement d'urgence de la Maison de |lun-ven 8 h-12 h et 13 h 30-17 h ; sam 8 h-12 h
+47.8273|1.9153|MAQUET SAS|Avenue de la Pomme de Pin|intérieur|f|Heure d'ouverture du site 6h00-20h00 du Lundi au Vendredi fermé les jours fériés|
+47.8279|1.9373|IRIS Instruments - 1 avenue Buffon - cuisine|1 avenue Buffon|intérieur|f|cuisine - L au V 8h/12h 14h/17h|lun-ven 8 h-12 h et 14 h-17 h
+47.8279|1.9442|CNRS-TAAM UAR44 - 3B rue de la Ferollerie - CNRS-TAAM UAR44|3B rue de la Ferollerie|intérieur|f|Hall entrée principale bâtiment TAAM - L au V 9h/12h 14h/16h|lun-ven 9 h-12 h et 14 h-16 h
+47.8283|1.6983||32 Rue du General de Gaulle|intérieur|t||
+47.8287|1.6816|AUTOMATIQUE|310 5 eme avenue|intérieur|f|Dans la salle de Tri|
+47.8294|1.6658|ID LOGISTICS MEUNG - ENTREPOT|805a Rue Sixième Avenue|intérieur|t||
+47.8294|1.6663|ID LOGISTICS MEUNG - BUREAUX / 1ER ETAGE|805a Rue Sixième Avenue|intérieur|t||
+47.8294|1.6813|JUNGHEINRICH ORLEANS S33|310 Za Synergie Val de Loire|intérieur|f||
+47.8294|1.6816|Jungheinrich Orléans|310 Cinquième Avenue – BP6 ZAC Synergie Val-de-Loire|intérieur|t||
+47.8297|1.9262|France Televisions Orleans - 2 place Anatole France - France 3 Centre-Val de Loire|2 place Anatole France|intérieur|f|Poste de sécurité - 7j/7 8h/20h|24 h sur 24
+47.8299|1.6920|SNCF Gare de Meung sur Loire|2 Cour de la Gare|extérieur|t||24 h sur 24
+47.8299|1.9352|IMP La Source - 16 Rue Paul Langevin - Hall d'entrée|16 Rue Paul Langevin|intérieur|f|Hall d'entrée - L au V 9h/17h|lun-ven 9 h-17 h
+47.8300|1.9404|E2 Restaurant (côté bar)|14 Avenue Claude Guillemin|intérieur|t||24 h sur 24
+47.8303|1.9410|E3 Service Médical|14 Avenue Claude Guillemin|intérieur|t||24 h sur 24
+47.8304|1.6826||47 Rue de Chateaudun|intérieur|t||
+47.8309|1.9393|C3 (hall)|3 Avenue Claude Guillemin|intérieur|t||24 h sur 24
+47.8313|1.9358|JES - 7 rue Paul Langevin - Hall d'entrée|7 rue Paul Langevin|intérieur|f|Hall d'entrée - L au V 9h/17h|lun-ven 9 h-17 h
+47.8319|1.9420|A4 (RDC)|3a Rue de la Ferollerie|intérieur|t||24 h sur 24
+47.8323|1.9191|Keolis Orleans Metropole Mobilites - 14 avenue de l'Hôpital - Dépôt Tramway|14 avenue de l’Hôpital|intérieur|t|Centre de maintenance tramway de la ligne A, Orléans la Source.Accueil conducteu|
+47.8324|2.1788|OLC-EO|1 Route de Vienne|intérieur|f||
+47.8329|1.6801|COLLEGE - CHANTIER SOGEA|6 rue du Retour des Champs|intérieur|f||
+47.8332|1.6804|SALLE POLYVALENTE MEUNG SUR LOIRE|6 rue du Retour des Champs|intérieur|f||
+47.8335|1.6820|Communauté de Communes des Terres du Val de Loire Terrain de Rugby|1 Rue du Retour des Champs|extérieur|f||
+47.8335|1.9389|BIOMASSE ECOME (Dalkia)|2 Avenue Claude Guillemin|intérieur|f||24 h sur 24
+47.8351|1.7083|500 Meung - 51 route d'Orleans - 500 Meung|51 route d’Orleans|intérieur|t|Arrière caisses - L au S 8h30/19h30 D 8h30/12h30|lun-sam 8 h 30-19 h 30 ; dim 8 h 30-12 h 30
+47.8356|1.7079|FRESH MEUNG|51 Route d’Orleans|intérieur|t|DAE installé à l'entrée du magasin|
+47.8358|1.9347|ITEAM ORLEANS|5 Avenue Montesquieu|intérieur|t||lun-ven 9 h-12 h et 14 h-17 h
+47.8359|1.9098|Malakoff Humanis Campus - 485 rue Flandres-Dunkerque - Bât Sirocco 1 / Infirmerie / Hall d'entrée|485 rue Flandres-Dunkerque|intérieur|f|Bât Sirocco 1 / Infirmerie / Hall d'entrée - L au V 7h30/19h|lun-ven 7 h 30-19 h
+47.8364|1.9108|Malakoff Humanis Campus - 485 rue Flandres-Dunkerque - Bât Suroit / Hall 1er étage|485 rue Flandres-Dunkerque|intérieur|f|Bât Suroit / Hall 1er étage - L au V 7h30/19h|lun-ven 7 h 30-19 h
+47.8364|1.9412||3 10 av de ma recherche scientifique|intérieur|f|Dans le hall d'entrée|
+47.8368|1.9122|Malakoff Humanis Campus - 485 rue Flandres-Dunkerque - Bât Beaufort / Couloir Central RDC|485 rue Flandres-Dunkerque|intérieur|f|Bât Beaufort / Couloir Central RDC - L au V 7h30/19h|lun-ven 7 h 30-19 h
+47.8382|1.9121|Malakoff Humanis Campus - 485 rue Flandres-Dunkerque - Batiment Noroit / Hall 1er étage|485 rue Flandres-Dunkerque|intérieur|f|Batiment Noroit / Hall 1er étage - L au V 7h30/19h|lun-ven 7 h 30-19 h
+47.8387|1.9130|Malakoff Humanis Campus - 485 rue Flandres-Dunkerque - Bât EOLE / Hall d'entrée|485 rue Flandres-Dunkerque|intérieur|f|Bât EOLE / Hall d'entrée - L au V 7h30/19h|lun-ven 7 h 30-19 h
+47.8395|1.9152|Del Arte|50 Rue du Berry|intérieur|t||
+47.8399|1.9166|DARTY ORLEANS OLIVET|25 rue de Guyennezac les Provinces|intérieur|t||
+47.8401|1.9150|Basic-Fit Olivet Orléans Sud 4096|62 rue de Guyenne|intérieur|f||
+47.8401|1.9162|500 Olivet - 25 rue Guyenne - A proximité des caisses du magasin|25 rue Guyenne|intérieur|f|A proximité des caisses du magasin - L au S 8h30/19h|lun-sam 8 h 30-19 h
+47.8407|1.8847||351 3110 rue Paulin labane|intérieur|t|Dans le hall d'entrée|
+47.8409|1.7104|SEAC GUIRAUD MEUNG SUR LOIRE||intérieur|t||
+47.8409|1.9250|Keolis Orleans Metropole Mobilites - 10 rue de Condorcet - Dépôt bus Orléans La Source|10 rue de Condorcet|intérieur|f|Dépôt tram B Orléans La Source - 7j/7 4h/00h|
+47.8411|1.9160|MAISONS DU MONDE - ORLEANS OLIVET 136|123 rue de Guyenne|intérieur|f||
+47.8411|1.9234|Axa France Iard - 331 rue d'Alsace - Agence d'Olivet|331 rue d’Alsace|intérieur|f|Hall d'entrée - L au V de 8h30/18h|lun-ven 8 h 30-18 h
+47.8413|1.7941||2071 Rue des 5 arpents|extérieur|t|Sous le man?ge ext?rieur_x000D_ Sur pilier droit|24 h sur 24
+47.8418|1.9161|SALLE DE SPORT E.LECLERC-OLIVET DISTRIBUTION|181 rue d’Artois|intérieur|f||
+47.8419|1.9145|CENTRE AUTO E.LECLERC-OLIVET DISTRIBUTION|199 rue du Bearn|intérieur|f||
+47.8425|1.9087|OLIVET DISTRIBUTION - LECLERC|181 rue d Artois|intérieur|f||
+47.8427|1.9198|OLIVET DISTRIBUTION - LECLERC|181 rue d Artois|intérieur|f||
+47.8434|1.9416|DREAL SITE COULOMB|5 Rue Charles de Coulomb|intérieur|f|L'APPAREIL SE SITUE A L'ENTREE|
+47.8436|1.9143|GIFI ORLEANS Olivet|302 rue d’Artois|intérieur|t|a l entrée du magasin|
+47.8438|1.9157|OLIVET DISTRIBUTION - LECLERC|181 rue d Artois|intérieur|f||
+47.8445|1.8839||225 Rue roquemaure|intérieur|t|A gauche en rentrant|
+47.8447|1.9166|ANIMALERIE E.LECLERC-OLIVET DISTRIBUTION|39 rue d’Artois|intérieur|f||
+47.8456|2.7426|NOGENT SUR VERNISSON - Mairie|1 Cour de l’Hôtel de Ville|extérieur|t||24 h sur 24
+47.8457|2.2667|MAIRIE DE GERMIGNY DES PRES|1 Route de Saint Benoit|extérieur|t||24 h sur 24
+47.8458|2.2671|BOURG|7 Route de la Prieuree|extérieur|t||24 h sur 24
+47.8460|1.9149|PST45 - 1130 rue de la Bergeresse - Salle examen complémentaire|1130 rue de la Bergeresse|intérieur|f|Salle examen complémentaire - L au V 8h15/12h 13h30/17h15|lun-ven 8 h 15-12 h et 13 h 30-17 h 15
+47.8469|1.9268|OPCO-M-OLIVET|202 Boulevard Duhamel Du Monceau|intérieur|f||
+47.8478|2.7464|NOGENT SUR VERNISSON - GROUPE SCOLAIRE|2a Rue le Brecq|extérieur|t||24 h sur 24
+47.8481|1.9242|SMABTP ORLEANS/OLIVET|774 Boulevard Duhamel du Monceau|intérieur|t||lun-ven 8 h 30-12 h et 13 h 30-17 h 30
+47.8486|1.9263|GROUPE PARTNAIRE|420 Boulevard Duhamel du Monceau|intérieur|f|SORTIE DE SECOURS|lun-ven 8 h 30-12 h et 14 h-18 h 30
+47.8489|1.9263|GROUPE PARTNAIRE|420 Boulevard Duhamel du Monceau|intérieur|f|HALL D'ENTREE|lun-ven 8 h 30-12 h et 14 h-18 h 30
+47.8499|2.0467|EASY AUTO AVEC METRONOME|969 Route de Jargeau|intérieur|t|A droite en entrant a côté des locations|
+47.8509|2.7466|Colas France Etab d'Orleans - 6 rue des Piemonts - Nogent-sur-Vernisson|6 rue des Piemonts|intérieur|f|à l'accueil - L au V 8h30/12h 13h30/17h30|lun-ven 8 h 30-12 h et 13 h 30-17 h 30
+47.8528|2.7376|SNCF Gare de Nogent sur Vernisson|1 Place des Anciens Combattants|extérieur|t||24 h sur 24
+47.8529|1.9110|ATOS OLIVET|649 rue du Rosier|intérieur|f||
+47.8542|2.0967|COLSON CU MEDICAL|7 Rue du stade|intérieur|t|Gymnase en face de l?entree principale|
+47.8542|2.0967|DEFIBRIALLATEUR PHYSIO CONTROL|7 Rue de la pellé|intérieur|t|Face entrée principale|
+47.8543|1.9118|AXEREAL hall entree olivet||intérieur|t||
+47.8543|1.9118|AXEREAL olivet 1er etage||intérieur|t||
+47.8555|1.8969|EPEAP Le Levain - 188 rue du Pressoir Aubry - Derrière le bureau du Chef de Service|188 rue du Pressoir Aubry|intérieur|f|Derrière le bureau du Chef de Service - 7j/7 24h/24|
+47.8559|1.9075|MAISON MEDICALE DU LARRY|10 Rue du Docteur Chapelet|intérieur|f||
+47.8578|2.1351|Services Techniques|15 Rue de la Vallee du Chat|extérieur|t|En extérieur, dans la cour, sur la façade, sur la gauche de la porte séquentiell|
+47.8585|2.2688|ANTARTIC|22 Rue des Genets|intérieur|f||24 h sur 24
+47.8592|1.9374|Aqualige - Usine du Val - porte entrée|1 Usine du Val|intérieur|f|porte entrée - L au J 8h/12h 13h30/17h V 8h/12h 13h30/15h30|lun-jeu 8 h-12 h et 13 h 30-17 h ; ven 8 h-12 h et 13 h 30-15 h 30
+47.8597|1.9057|CENTRE SPORTIF DU LARRY|54 Rue des Chênes|intérieur|t|Hall principal|
+47.8599|1.9069|Groupe scolaire Michel Ronfard|55 Rue des Chênes|intérieur|t|Accueil manager|
+47.8606|2.8199|Mairie de Montbouy|1 Rue Hubert Fremy|extérieur|t|Libre d'accès fixé sur la facade extérieure de la mairie entre l'église et la sa|24 h sur 24
+47.8613|2.2203|COMPLEXE SPORTIF TERRE DU CHATEAU||extérieur|t||24 h sur 24
+47.8616|2.2742|ANTARTIC|6 Route de Rochevreux|intérieur|f|SITE 2 LEA|24 h sur 24
+47.8618|2.1178|EHPAD PETIT PIERRE - JARGEAU|1 rue de la Raguenelle|intérieur|f||
+47.8619|2.2228|CENTRE MARCEL DUPUIS|30 Rue du 8 Mai 1945|intérieur|t||
+47.8620|1.8996||111 Rue Paulin Labarre|intérieur|t|A droite - Bureau de confidentialité|
+47.8628|1.8926|Equipements Aquatiques d'Olivet - 220 rue de L'Yvette - Hall bassins|220 rue de L’Yvette|intérieur|f|Hall bassins - L J 7h/8h30 12h/14h30 16h30/20h Ma 12h/14h30 16h30/22h Me 12h/20h|lun 7 h-8 h 30 et 12 h-14 h 30 ; mar 12 h-14 h 30 et 16 h 30-22 h ; mer 12 h-20 h ; jeu 7 h-8 h 30 et 12 h-14 h 30 ; ven 12 h-20 h ; sam 9 h-12 h 30 et 14 h-18 h ; dim 9 h-13 h et 14 h-18 h
+47.8634|1.8930|MATERNELLE CERISAIE|201 Rue de l’Yvette|extérieur|t|8h/18h Cour maternelle|
+47.8635|2.1987|AUTOMATIQUE|5 rue des auspices|intérieur|f|Entrep?t|
+47.8638|1.8995|POLICE MUNICIPALE|96 Rue des Ecoles|intérieur|t|9h/17h Véhicule patrouille|
+47.8638|2.2207|EASY AUTO AVEC METRONOME|27 29 grande rue|intérieur|t|Dans ma zone confidentielle|
+47.8640|1.8292|CCS ORLEANS|67 rue du four|intérieur|f||
+47.8641|2.1215|École Berry|22 Rue du Faubourg Berry|intérieur|t|En intérieur, dans le hall d'entrée du bureau de la direction, sur la gauche|
+47.8642|2.2765||26 Route de Rochevreux|intérieur|t|Hall d'accueil|lun-ven 9 h-18 h
+47.8643|1.8925|L'ALLIAGE|1 rue Michel Roques|intérieur|t|9h/17h et suivant activité / Hall d'entrée|
+47.8643|2.2284|GC PRIMAIRE MORVANT||intérieur|t||
+47.8644|1.8862|ECOLE ELEMENTAIRE DE LA CERISAIE|329 rue Marguerite Yourcenar|extérieur|t|Facade salle polyvalente coté parking|
+47.8650|2.2048|PST45 - 44 rue du Clos Renard - Salle bureautique|44 rue du Clos Renard|intérieur|f|Salle bureautique - L au V 8h15/12h 13h30/17h15|lun-ven 8 h 15-12 h et 13 h 30-17 h 15
+47.8653|2.1244|École maternelle La Tuilerie|12 Avenue du Général de Gaulle|intérieur|t|En intérieur, dans le hall d'entrée principale, sur la droite de la porte du bur|
+47.8654|2.6615|MAIRIE - RUE DE NOGENT|15 Rue de Nogent|extérieur|t||24 h sur 24
+47.8655|1.8966|BIBLIOTHEQUE ST MARIE|365 Rue du Général de Gaulle|intérieur|t|rdc poximité sanitaires accès chapelle|
+47.8655|1.8976|MAIRIE D'OLIVET|283 Rue du Général de Gaulle|extérieur|t|Facade batiment B|24 h sur 24
+47.8655|1.8978|ECOLE ELEMENTAIRE POUTYL|282 Rue du Général de Gaulle|intérieur|t|8h/18h Accueil périscolaire|
+47.8656|2.2188|EGLISE SAINT MARTIAL|1 Place Aristide Briand|intérieur|t||24 h sur 24
+47.8656|2.2188|MUSEE DE LA MARINE|1 Place Aristide Briand|intérieur|t||lun 9 h-18 h
+47.8657|2.1209|Salle polyvalente|Rue de l’Echo|intérieur|t||
+47.8658|2.1161|Complexe sportif paradis - Tribune foot|4 Route de Darvoy|extérieur|t|En extérieur, à gauche de la porte de sortie des joueurs face au terrain d'honne|
+47.8658|2.1240||2 Avenue du Général de Gaulle|intérieur|f|Au niveau du photomaton|
+47.8658|2.2056|TENNIS COUVERT||intérieur|t||
+47.8660|1.8962|PARC DU POUTYL|422 Rue du Général de Gaulle|extérieur|t|Facde batiment 422 coté skate park|
+47.8660|2.1157|Complexe sportif paradis - Gymnase Cherelle|Chemin paradis|extérieur|t|En extérieur, sur le gymnase de la cherelle, à gauche de la porte du club house |
+47.8662|2.1221|Mairie de Jargeau|0 Place du Grand Cloitre|extérieur|t|En extérieur, sur la droite de la mairie, sur le côté gauche de la porte de serv|24 h sur 24
+47.8664|1.8926|PHARMACIE SAURY|677 Rue du Général de Gaulle|extérieur|t|Parking extèrieur voie publique|lun-ven 24 h sur 24
+47.8664|1.8926|Pharmacie SAURY|677 Rue du General de Gaulle|extérieur|t||24 h sur 24
+47.8665|1.9016|MOULIN DE LA VAPEUR|127 Rue Marcel Belot|extérieur|t|MUR D'ENTREE EXTERIEUR|
+47.8666|1.8964|Equipements Aquatiques d'Olivet - 220 rue de L'Yvette - Poutyl|220 rue de L’Yvette|extérieur|f|Poutyl - 7j/7 10h/19h|lun-dim 10 h-19 h
+47.8666|2.1223|Église St Etienne|Place du Petit Cloitre|intérieur|t|En intérieur, à droite de la porte entre le choeur et le clocher, sous l'orgue|
+47.8666|2.2218|du Complexe sportif|9 rue du Lièvre d’Or|intérieur|t|Hall d'entrée salle de sports|
+47.8667|1.8880|GYMNASE DE LA VANOISE|1035 Rue du Général de Gaulle|intérieur|t|9h/17h Circulation principale|
+47.8667|2.1145|Complexe sportif paradis - Gymnase paradis|26 Rue du 44e Regiment d’Infanterie|extérieur|t|En extérieur, à gauche de la porte d'entrée principale du gymnase paradis|
+47.8668|1.8924|EGLISE SAINT MARTIN|696 Rue du Général de Gaulle|intérieur|t|Accès salle Saint Joseph|
+47.8668|1.8990|CENTRE SOCIAL DU PETIT POUTYL|220 Rue Paul Genain|intérieur|f||
+47.8673|2.1192|École porte Madeleine|10 Boulevard Porte Madeleine|intérieur|t|En intérieur, dans le bâtiment périscolaire, face à l'entrée principale dans le |
+47.8673|2.2185|GS MATERNELLE GENEVOIX||intérieur|t||
+47.8673|2.2185|PRIMAIRE GENEVOIX||intérieur|t||lun-mar 9 h-18 h ; jeu-ven 9 h-18 h
+47.8676|1.7682|SAY CHANTIER SOGEA|20 avenue Agylus|intérieur|f||
+47.8678|1.9043|GYMNASE DU BEAUVOIR|141 Rue de Beauvoir|extérieur|t|9h/17h Facade entrée principale|
+47.8678|1.9117||47 600 av de Verdun|intérieur|t|Face à l'entrée|
+47.8678|2.2214|SALLE FLORIEN|11 avenue Albert Vigier|intérieur|f||
+47.8678|2.2310|/ BAUDIN|35 Rue de la brosse|intérieur|f|Bureau sud ? l?entr?e|
+47.8680|1.9208|/ CLOISOL|2 Rue de l’Industrie|intérieur|f||
+47.8681|1.8586|DOMAINE DU DONJON||extérieur|t|Facade bureau gardien|
+47.8681|1.8747|ARDEQAF - 2032 rue du Général de Gaulle - à droite de l'entrée|2032 rue du Général de Gaulle|intérieur|t|à droite de l'entrée - L au V 8h-19h|lun-ven 8 h-19 h
+47.8682|1.9202|Ineo Reseaux Centre Atlantique - 14 rue de la Fonderie - Ineo Reseaux Centre|14 rue de la Fonderie|intérieur|f|Dans le bureau de Benoît DESTRES - L au J 8h/17h V 8h/16h30|lun-jeu 8 h-17 h ; ven 8 h-16 h 30
+47.8682|2.2361|/ BAUDIN|86 Rue des Champs|intérieur|f||
+47.8684|1.7693|Communauté de Communes des Terres du Val de Loire Gymnase de Saint Ay|20 Avenue Agylus|intérieur|f||
+47.8685|1.9112||600 Avenue de Verdun|intérieur|t||
+47.8686|2.2313|/ BAUDIN|60 Rue de la Brosse|intérieur|f|Parc mat?riel ? l?accueil|
+47.8686|2.4823|EurialUF Lorris|281 route de sully|intérieur|t|DEA a l'intérieur du bâtiment|24 h sur 24
+47.8687|2.2196||200 9 allée des cèdres|intérieur|t|Dans l'entrée à gauche|
+47.8687|2.2320|/ BAUDIN|55 60 rue de la brosse|intérieur|f|Entr?e de l?infirmerie|
+47.8687|2.2321|EASY LIFE D.E.A|55 Rue de labrosse|intérieur|f|Dans l?infirmerie|
+47.8687|2.2361||80 Rue de la brosse|extérieur|f|Au Magasin M2 ut c?t? droit|
+47.8690|2.1156|Camping municipal l'isle aux moulins|1 allée de l’Isle aux Moulins|extérieur|t|En extérieur, sur la gauche de la porte d'entrée du bâtiment d'accueil. Accessib|24 h sur 24
+47.8694|1.9356|ENEDIS - GRDF SCE SANTE AU TRAVAIL|582 rue Paul Heroult|intérieur|f||
+47.8698|2.2289|/ BAUDIN|18 Rue de la brosse|intérieur|f|Entr?e garage|
+47.8700|2.1282|Commune de Saint Denis de l'Hotel - 1 place du Cloître - Eglise|1 place du Cloître|extérieur|t|Cour presbytère - 7j/7 24h/24|24 h sur 24
+47.8705|2.1304|Commune de Saint Denis de l'Hotel - 4 avenue de la tête verte - Ecole du clos d'or|4 avenue de la tête verte|extérieur|f|Dans la cours de l'école - L-V : 8h00/17h00|
+47.8706|2.1352|Commune de Saint Denis de l'Hotel - Route de Chenailles - Stade|Route de Chenailles|extérieur|t|Stade Devant le logement du gardien - 7j/7 8h/22h|lun-dim 8 h-22 h
+47.8713|2.1267|Commune de Saint Denis de l'Hotel - Rue Neuve - Hall d'entrée salle polyvalente des Fontaines|8 Rue Neuve|intérieur|f|Hall d'entrée salle polyvalente des Fontaines - selon évènements|
+47.8716|2.1255|PST45 - 40 Grande Rue - Cuisine|40 Grande Rue|intérieur|f|Cuisine - L au V 8h15/12h 13h30/17h15|lun-ven 8 h 15-12 h et 13 h 30-17 h 15
+47.8721|1.9067|ECOLE DU PLISSAY|250 Rue des Sternes|extérieur|t|Accueil manager|
+47.8730|2.1455|Commune de Saint Denis de l'Hotel - Route de Chenailles - Velodrome|49 Route de Chenailles|extérieur|t|Extérieur tunnel accès piste - Ma au S 9h/18h|
+47.8737|1.9747|SITE DE CHEMEAU|1002 Rue de Chemeau|extérieur|f||24 h sur 24
+47.8738|1.9064|AFPA DR CENTRE OLIVET|309 Propriete de l’Archette rue Basse Mouillere|intérieur|f||
+47.8738|1.9118|"LIFEAZ"|19 Rue des chèvres noires|intérieur|t|À côté du comptoir face à l?entrée|
+47.8738|1.9123|BRASSERIE MADELEINE ORLEANS|19 Rue Anthelme Brillat-Savarin|intérieur|f|DAE installé à gauche du palier, en haut de l'escalier|
+47.8738|1.9417||235 Rue de Saint cyr|extérieur|f|Sur la facade des tribunes|24 h sur 24
+47.8741|1.9285|HS-1|73 Rue des bordes|intérieur|t|Dans les bureaux|
+47.8743|1.9047|PHARMACIE DU LOIRET|437 Avenue du Loiret|extérieur|t|Facade voie publique|lun-ven 24 h sur 24
+47.8744|1.9281||116 Rue des bordes|intérieur|t|Dans le réfectoire|
+47.8745|1.8955|GYMNASE DE L'ORBELLIERE|199 Rue des Cireries|intérieur|t|9h/17h Plateau sportif|
+47.8746|1.9120||13 Z.A. Expo sud|intérieur|t|A côté de l'accueil|
+47.8747|1.9111|/ NORAUTO|20 Rue Anthelme Brillat-Savarin|intérieur|f||
+47.8748|1.8984|ECOLE MATERNELLE DU VAL|536 Rue d’Ivoy|extérieur|f|entrée de l'école, à droite, à l'extérieur|
+47.8750|1.9062|AFPA DR CENTRE OLIVET|504 Propriete de l’Archette rue Basse Mouillere|intérieur|f||
+47.8752|1.9045|MAISON DE LA PARENTALITE|504 Avenue du Loiret|intérieur|t|9h/16h30 / Local associatif salle rdc|
+47.8753|1.9112||14 Rue Anthelme Brillat-Savarin|intérieur|t|Près de la caisse|lun-sam 9 h-18 h
+47.8753|1.9112||14 Rue Anthelme Brillat-Savarin|intérieur|t|à gauche en rentrant près des caisses|lun-sam 9 h-18 h
+47.8758|1.9057|MAISON MEDICAL DU VAL|504 Avenue du Loiret|intérieur|f||
+47.8760|1.9077|AFPA DR CENTRE OLIVET|375 Propriete de l’Archette rue Basse Mouillere|intérieur|f||
+47.8761|1.6439|GIFI BAULE MEUG|1 les Coutures|intérieur|t|a l entrée du magasin|
+47.8761|1.9119||5 Avenue Roger Secretain|intérieur|t|A l'entrée sur la droite.|
+47.8762|1.9414||184bis Route desandillon|extérieur|t|Facade du bâtiment|24 h sur 24
+47.8764|1.9580|VILLAGE SPORTIF|197 Rue du Bourgneuf|extérieur|t|Téléphone contact 2→gardiens du village sportif|
+47.8765|1.9568|BOURGNEUF|195 Rue du Bourgneuf|extérieur|t|Installé sur le mur de l'école maternelle, côté gauche de l'entrée de l'école ma|24 h sur 24
+47.8765|2.1348|Commune de Saint Denis de l'Hotel - 53 rue de l'Industrie - A côté du hall d'accueil|53 rue de l’Industrie|intérieur|f|A côté du hall d'accueil - L au V 7h30/12h 13h30/17h|lun-ven 7 h 30-12 h et 13 h 30-17 h
+47.8770|1.9652|BRUYERES|55 Rue du Cabernet|extérieur|t|Installé à droite du portail d'entrée du groupe scolaire (côté extérieur de l'en|24 h sur 24
+47.8772|1.9540|SALLE DE LA GARE|70 Rue des Pinelles|extérieur|t||24 h sur 24
+47.8785|1.8613||236 Rue de Montauban|extérieur|t|Devant le manège|24 h sur 24
+47.8786|1.9553|PÖLE SOCIAL ET DE SERVICES|75 Rue de Saint-Denis|extérieur|t|Positionné sur mur d'entrée du bâtiment de l'espace social . Face à l'église|24 h sur 24
+47.8788|1.9334|GROUPE TRUFFAUT - ST JEAN LE BLANC|80 Route de Sandillon|intérieur|f||
+47.8793|1.9528|EASY AUTO METRONOME|269 rue Saint Denis|intérieur|t|dans la salle de soins|
+47.8793|2.7054|Ouzouer-des-Champs|1 Place du Patis|extérieur|t||24 h sur 24
+47.8798|1.9564|MONTJOIE|87 Rue des Ecoles|extérieur|t||24 h sur 24
+47.8798|1.9564|Salle MONTJOIE|87 Rue des Ecoles|extérieur|t||24 h sur 24
+47.8801|1.9334||2 Rue du moulin|intérieur|t|A gauche en entrant_x000D_ Derrière les caisses|
+47.8812|1.9311||94 132 rue demay|extérieur|f|Dans l'allée des écoles|24 h sur 24
+47.8812|1.9574|ESPACE CULTUREL - INTERIEUR|260 rue des Ecoles|intérieur|t||
+47.8812|1.9578|ESPACE CULTUREL/GS CHAMPDOUX|260 Rue des Ecoles|extérieur|t|DAE installé sur le mur jouxtant le portail arrière de l'espace culturel. Mutual|24 h sur 24
+47.8814|1.8027|Amaritan 360P|38 Avenue des Pierrelets|intérieur|t||
+47.8815|1.8738|EMERA Lac de Saint Pryve - 9 rue du Bel Air - à l'accueil de la résidence|9 rue du Bel Air|intérieur|t|à l'accueil de la résidence - 7j/7 24h/24|24 h sur 24
+47.8816|1.8739|EMERA Residence Seniors Lac de Saint Pryve - 9 B rue de Bel Air - Près des vestiaires|9 B rue de Bel Air|intérieur|t|Près des vestiaires - 24h/24 7j/7 Selon présence du personnel Interphone sur la |24 h sur 24
+47.8822|1.9030|Auchan supermarché Orleans|74 Route d’Olivet|intérieur|t|DAE accueille halls du magasin sur la gauche fixer sur le mur|
+47.8824|1.8989|DAE_Club Sud|51 Rue des Chabassieres|intérieur|t||
+47.8825|1.8634||1 Avenue du Traité de Rome|intérieur|f||
+47.8825|1.8635|GROUPE ROY ENERGIE - AGENCE DE ST PRYVE|3 avenue du Traite de Rome Dans le Magsin Super U|intérieur|f||
+47.8835|1.9004||5 Rue Claude Lewy|intérieur|f|à gauche de la porte d'entrée|lun-ven 9 h-18 h
+47.8841|1.9336||30 Rue creuse|extérieur|f|A l'entrée du gymnase|24 h sur 24
+47.8842|1.7714|EASY D.E.A ONLINE|1 Complexe Lucien grignoux|extérieur|t|Extérieur|24 h sur 24
+47.8842|1.7714|EASY LIFE D.E.A|1 Passage de la chatoniere|extérieur|t|Facade extérieure|24 h sur 24
+47.8842|1.7714||1 ?|extérieur|t|VOIR AVEC M. GUILLOU : 02 38 46 67 10|24 h sur 24
+47.8842|1.7714||1 ?|extérieur|t|Voir avec Mr Guillou 0238466710|24 h sur 24
+47.8842|1.7714||1 place du bourg|extérieur|t|Ext?rieur VOIR AVEC M. GUILLOU : 02 38 46 67 10|
+47.8842|1.7715||1 Place du bourg|extérieur|t|Facade extérieure|24 h sur 24
+47.8843|1.9231||7 Rue Chèvre|intérieur|f|dans le bureau du médecin|
+47.8845|1.9346|EASY D.S.A AVEC METRONOME|11 13 rue Creuse|intérieur|t|poste de secours|
+47.8849|1.9354||5 Rue vreuse|extérieur|t|Entre le 2 bâtiment|24 h sur 24
+47.8849|2.0568|Ecoles - parking des bons enfants|100 Venelle des Bons Enfants|extérieur|t||24 h sur 24
+47.8851|1.8975|Decathlon Orléans Coque 1|13 Rue des Chabassieres|intérieur|t|Decathlon Orléans ouvert sans interruption de 9h00 à 20h00 du lundi au samedi.|
+47.8851|1.8975|MAG4502 ORLEANS|5-7 Rue Anthelme Brillat Savarin|intérieur|t||
+47.8851|1.8975|ORLÉANS 2 CYCLE|Avenue Roger Secrétain|intérieur|t||
+47.8852|1.9369||4 Rue gaucher de Rochefort|intérieur|f|A l'entrée à droite|
+47.8853|1.9024|Maison de santé Saint Marceau|3bis Rue Honoré d’Estienne d’Orves|intérieur|t|Dans le SAS de l'entrée principale de la MSP (Entrée 1) sur le mur de gauche en |
+47.8853|2.0560|Place du Pressoir|Place du Pressoir|extérieur|t||24 h sur 24
+47.8855|1.8362|EHPAD Les Ombrages - 3 bis rue des Hauts - RDC Couloir infirmier|3 bis rue des Hauts|intérieur|f|RDC Couloir infirmier - 7j/7 24h/24|24 h sur 24
+47.8857|1.8288|INTERMARCHE LA CHAPELLE SAINT MESMIN|46ter Rue de Monteloup|intérieur|t||
+47.8858|2.0573|Salle France Routy|14 Place Marcel Cochon|extérieur|t||24 h sur 24
+47.8860|1.8364|CRFA Le Coteau - 3 bis rue des Hauts - ACCUEIL|3 bis rue des Hauts|intérieur|t|ACCUEIL - 7j/7 24h/24|24 h sur 24
+47.8867|1.9397|CENTRE D'ANIMATION LES CHENES|1320 Rue de Champdourdon|extérieur|f||
+47.8870|1.9051||3bis route d olivet|intérieur|t|Derrière les caisses à côté de la boulangerie|
+47.8871|1.8402|Hôtel de Ville|2 Rue du Château|extérieur|t||24 h sur 24
+47.8873|1.8943|CARREFOUR ORLEANS|43 Avenue de Saint-Mesmin|intérieur|f||
+47.8876|1.8285|VYV 3 Centre Val de Loire - 4 avenue de la Rivière des Bois - Infirmerie|4 avenue de la Rivière des Bois|intérieur|t|Infirmerie - 7j/7 24h/24 selon présence du personnel|24 h sur 24
+47.8878|2.5153|EHPAD RESIDENCE D'EMILIE - 5 Route de la Forêt - Hall d'accueil|5 Route de la Forêt|intérieur|t|Hall d'accueil - 7j/7 24h/24|24 h sur 24
+47.8880|2.5153|EHPAD RESIDENCE D'EMILIE - 5 route de la Forêt - Hall d'accueil|5 route de la Forêt|intérieur|f|Hall d'accueil - 7j/7 24h/24|24 h sur 24
+47.8881|1.9286||10 Av Jacques douffiagues|extérieur|t|Entre l'entrée et le parking _x000D_ Sur le mur du bâtiment|24 h sur 24
+47.8885|1.8986|SDC MICHEL ROYER|3 5, 7 rue Michel Royer Rdc|intérieur|f||
+47.8886|1.8976||4 Cours Victor Hugo|intérieur|f|Sur la gauche de l'accueil|
+47.8887|1.8973|Accueil lycée C. PEGUY|4 Cours Victor Hugo|intérieur|t|A gauche de l'accueil|
+47.8887|1.9301||10 Av Jacques douffiagues|intérieur|f|A gauche en entrant|
+47.8903|1.7081||9 Rue tourne bride|intérieur|t|Rue l droite de l?accueil|
+47.8904|1.9078|OGEC College Croix Saint Marceau - Rue Jules Gouchault - Venelle des Finettes|5 Rue Jules Gouchault|intérieur|f|Accueil couloir bâtiment technologique - L Ma J 8h/18h Me 8h/16h V 8h/17h hors v|
+47.8907|1.9068|OGEC Saint Marceau - 107 rue Saint Marceau - dans ancien bureau près de la cuisine|107 rue Saint Marceau|intérieur|f|dans ancien bureau près de la cuisine - L au V 7h30-18h30|lun-ven 7 h 30-18 h 30
+47.8917|1.9061|OGEC Saint Marceau - 78 rue Saint Marceau - Hall d'entrée|78 rue Saint Marceau|intérieur|f|Hall d'entrée - L Ma J V 7h45/18h30|lun-mar 7 h 45-18 h 30 ; jeu-ven 7 h 45-18 h 30
+47.8917|1.9182||2bis Rue demay|extérieur|f|Sur le mur de l'école|24 h sur 24
+47.8917|2.0254|POLICE MUNICIPALE CHECY|7 rue de la chelette|intérieur|f||
+47.8928|1.9160||16 Place de l’église|extérieur|t|Sous l'arrêt de bus|24 h sur 24
+47.8944|1.9043|EASY AUTO METRONOME|2 Av dauphine|intérieur|t|Salle de soins|
+47.8960|1.8531|clark1|20 Rue de la Chistera|intérieur|t||
+47.8963|1.8317|ORLEANS|Rue des Forges|intérieur|f||lun-ven 9 h-12 h et 14 h-16 h
+47.8964|1.8401|Acces Industrie - 3 rue Descartes - Agence d'Orléans|3 rue Descartes|intérieur|f|Dans le SAS du hall d'entrée - L au V 8h-18h|lun-ven 8 h-18 h
+47.8968|1.8536||14 La chistera|intérieur|t|A l?entrée du magasin|
+47.8975|1.8698|CAISSE D'EPARGNE LOIRE-CENTRE - DIRECTION DE LA COMPTABILITE|4 la Montespan 12 rue Maison Rouge - Cs10620|intérieur|f||
+47.8976|1.8706|CAISSE D'EPARGNE LOIRE-CENTRE - DIRECTION DE LA COMPTABILITE|10 la Montespan 12 rue Maison Rouge - Cs10620|intérieur|f||
+47.8977|1.8430|Mr.Bricolage siège social|1 Rue Montaigne|intérieur|f|Disponible à l'accueil du siège par entrée côté rue Montaigne de 8h00 à 18h30 du|
+47.8978|1.8430|MR BRICOLAGE - 1 rue Montaigne - Accueil|1 rue Montaigne|intérieur|t|Accueil - L au V 8h/12h/30 14h/18h|lun-ven 8 h-12 h et 14 h-18 h
+47.8978|1.8544|B&B HOTEL ORLEANS|Rue de la Chistera|intérieur|t|DANS LE HALL D'ENTREE|lun-ven 6 h 30-11 h et 17 h-21 h ; sam-dim 7 h 30-11 h et 17 h-20 h 30
+47.8980|1.9059|EMPREINTE HOTEL|80 quai du Chatelet|intérieur|f||
+47.8981|1.8986|EASY LIFE D.S.A|16 57 rue nationale|intérieur|t|Accueil|
+47.8982|1.8926|Esacle Océania Orléans|16 Quai Saint-Laurent|intérieur|f|A l'Accueil de l'hôtel|24 h sur 24
+47.8982|1.9038|Norial - 1 rue Royale - Hall d'accueil|1 rue Royale|intérieur|f|Hall d'accueil - L au V 9h/12h 14h/18h|lun-ven 9 h-12 h et 14 h-18 h
+47.8984|1.9086||7 Place de la Loire|intérieur|t||
+47.8985|1.8943|GRANT THORNTON ORLEANS|2 quai Saint Laurent|intérieur|f||
+47.8986|1.9070||9 1 rue des Halles|intérieur|t|A l'entrée du magasin|
+47.8986|1.9088|PATHE ORLEANS|2 Rue des Halles|intérieur|t|Dans le hall|
+47.8990|1.8848|LOGEMLOIRET|6 rue du Commandant de Poli Cs14314|intérieur|f||
+47.8991|1.8858||6 Rue du faubourg madeleine|intérieur|t|Petit salon|
+47.8991|1.9062|PST45 - 35 place du châtelet - HALL EST 2ème étage|35 place du châtelet|intérieur|f|Bureau entrée - L au V 8h15/12h 13h30/17h15|lun-ven 8 h 15-12 h et 13 h 30-17 h 15
+47.8991|1.9085||54 Rue de la charpenterie|extérieur|t|Entré du parc nord|24 h sur 24
+47.8992|1.8779|EASY D.E.A|8 Place Jean Monnet|intérieur|t|ACCUEIL_x000D_ 2e étage|
+47.8992|1.8780|/ ECOLE SUPERIEUR|8 Place Jean Monnet|intérieur|f||
+47.8992|1.9043|SARL TEMPO ROYAL- PUB AU BUREAU|24 rue Royale|intérieur|f||
+47.8993|1.8782|/ CREDIT MUTUEL|105 Rue du Faubourg Madeleine|intérieur|f||
+47.8993|1.8782|ORLEANS CFCM CENTRE BAT 98|105 Rue du Faubourg Madeleine|intérieur|t|hall d'accueil, derrière l'accueil|
+47.8993|1.8899|FMEA CENTRE VAL DE LOIRE|16 rue des Genets|intérieur|f||
+47.8994|1.8738|HS1 HEART START|4 Place Paul Bert|intérieur|f|Appel du gardien|24 h sur 24
+47.8994|1.9030||2 Rue du Cheval Rouge|intérieur|t|Au fond du couloir des cabine dentaire|
+47.8995|1.9249||26 Quai du Roi|extérieur|t||24 h sur 24
+47.8996|1.9051|Association Centre Sante Orleans Thiers - 3 rue Thiers - 2ème étage Stérilisation|3 rue Thiers|intérieur|f|2ème étage Stérilisation - L au V 9h/19h|lun-ven 9 h-19 h
+47.8998|1.8534|LHG SAINT MESMIN - CAMPANILE|2 rue d’Aquitaine|extérieur|t||24 h sur 24
+47.8998|1.8904|OVELIA 78 - LE CLOS DE LA REINE BLANCHE- RBL|6 rue Druffin|intérieur|f||
+47.8999|1.9107||1 Rue de l’Université|intérieur|t|Dans le hall de l ACCUEIL|
+47.9003|2.0394|Circet Bordeaux - Circet Checy|25 Rue Pierre et Marie Curie|intérieur|f||lun-ven 8 h 30-12 h et 13 h 30-17 h 30
+47.9005|1.8792||88 Rue du Faubourg Madeleine|intérieur|t||
+47.9007|1.8546|SMABTP LA CHAPELLE SAINT MESMIN|20 Rue des Bas Champs|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
+47.9007|1.8708|ECOLE ELEMENTAIRE PAUL BERT|13 Rue des Ecoles|intérieur|f|BUREAU DIRECTION|
+47.9012|1.9034|Basic-Fit Orléans Rue Jeanne d’Arc 4266|45 Rue Jeanne d’Arc|intérieur|f||
+47.9015|1.9011|Cinema les Carmes - 7 rue des Carmes - Hall d'entrée|7 rue des Carmes|intérieur|t|Hall d'entrée - 7J/7de 7h-00h|lun-dim 7 h-23 h 59
+47.9016|1.8668|MAISON MEDICALE SUD|39 Chemin de Chaingy|extérieur|t|FACADE|24 h sur 24
+47.9019|1.8931|Harmonie Mutuelle - 23 boulevard Jean Jaurès - Accueil|23 boulevard Jean Jaurès|intérieur|f|Accueil - L-V 7h-22h|24 h sur 24
+47.9019|1.9233|BOURGOGNE|33 R du Faubourg de Bourgogne|intérieur|f|Accessible de 8h30 à 12h00 et de 14h00 à 17h00|
+47.9020|1.9029|Keolis Orleans Metropole Mobilites - 4 rue de la Hallebarde - Hall d'entrée|4 rue de la Hallebarde|intérieur|t|Hall d'entrée - L au S 9h/19h|lun-sam 9 h-19 h
+47.9023|1.9103||16 Place ste croix|intérieur|t|A côté de la porte ouest du transept nord|
+47.9024|1.8482|Loiret Recyclage - 16 rue Lavoisier - achat détail|16 rue Lavoisier|intérieur|f|achat détail - L au V 7h30/17h S 8h/12h|lun-ven 7 h 30-17 h ; sam 8 h-12 h
+47.9025|1.8946||30 bd Jean Jaurès|intérieur|f|5e étage couloir de droite sortie de l'ascenseur|
+47.9025|1.8946||30 bd Jean Jaurès|intérieur|f|Hall d'entrée_x000D_ A côté des ascenseurs|
+47.9025|1.8947||30 bd Jean Jaurès|intérieur|f|3e étage_x000D_ Droite a la sortie de l'ascenseur|
+47.9025|1.9049|LCL ORLEANS MARTROI|7 Place du Martroi|intérieur|f|cage d'escalier, derrière la porte de l'accueil|mar-ven 8 h 45-12 h 30 et 13 h 45-17 h 45 ; sam 8 h 45-13 h
+47.9026|1.8711|MAISON POUR TOUS SUD|4 Chemin de Chaingy|extérieur|t|FACADE|24 h sur 24
+47.9026|1.9128||45 Rue du Bourdon Blanc|intérieur|t|Dans l'espace accueil-librairie, sur la gauche|
+47.9027|1.8947||30 bd Jean Jaurès|intérieur|f|1 er étage_x000D_ Bureau de l'infirmière|
+47.9029|1.9051|/ INTERMARCHE|8 Place du Martroi|intérieur|f||
+47.9029|1.9071|CAISSE D'EPARGNE LOIRE-CENTRE - ORLEANS ESCURE LOUIS XIII|7 rue d Escures|intérieur|f||
+47.9030|1.9093|ancien orléansC2|9 Place de l’Etape|intérieur|t|Ouverture de 9h00 à 19h30 du lundi au samedi|
+47.9031|1.9022|Manpower- Rue des Minimes|13 Rue des Minimes|intérieur|t||
+47.9031|1.9336|FOYER DE VIE "LES AMIS DE PIERRE"|15 Allée du Clos Fleuri|intérieur|f|L'APPAREIL SE SITUE DANS LA SALLE DE SOIN FOYER MED|
+47.9032|1.8608||Avenue Mendes France|intérieur|t|le DAE se trouve proche de l'entrée de la galerie marchande porte de sologne|
+47.9035|1.9004|RESIDENCES JEUNES ACACIAS COLOMBIER|29 rue du Colombier|intérieur|f||
+47.9036|1.9025|Agence Banque BCP Orléans|5 Rue du Colombier|extérieur|t|Accès disponible après SAS d’entrée de l’agence BCP|
+47.9037|1.8679|ECOLE ELEMENTAIRE MITTERRAND|9 rue Francoise Giroud|intérieur|f|COULOIR INTERIEUR|
+47.9039|1.8539|PROMOTRANS FPC ORLEANS INGRE|8 Rue Lavoisier|intérieur|t||
+47.9042|1.8613|EASY D.E.A|21 Avenue Pierre Mendes|intérieur|t|CENTRE COMMERCIAL dans la galerie|
+47.9042|1.9027|Malakoff Humanis Assurance - 46 rue bannier - site ARGIC ARCO|46 rue bannier|intérieur|f|Couloir au fond - L au J 9h/17h30|lun-jeu 9 h-17 h 30
+47.9044|1.8596|Basic-Fit Saint Jean de la Ruelle (Orléans) 4085|1bis Avenue Pierre Mendès France|intérieur|f||
+47.9045|1.9042|INTM SAS - 16 rue de la République - 2ème étage|16 rue de la République|intérieur|f|2ème étage - L au V 9h/18h|lun-ven 9 h-18 h
+47.9045|1.9084||6bis Rue des Anglaises|intérieur|f||lun-ven 9 h-18 h
+47.9047|1.8517|LA ROBINETTERIE INDUSTRIELLE - INGRE|25 rue Henri Dunant|intérieur|f||
+47.9047|1.9044|FNAC ORLEANS|16 rue de la République|intérieur|f||
+47.9048|1.9172|Bouygues Batiment Centre Sud Ouest - 11 avenue Jean Zay - Bouygues Batiment Centre Sud Ouest|11 avenue Jean Zay|intérieur|f|près de la banque d'accueil - L au V 8h00-12h30/14h00-17h30|lun-ven 8 h-12 h 30 et 14 h-17 h 30
+47.9048|1.9482|Malakoff Humanis Campus - 78 avenue Charles Péguy - Sous sol bâtiment PARC. A coté de l'ascenseur|78 avenue Charles Péguy|intérieur|f|Sous sol bâtiment PARC. A coté de l'ascenseur - L au V 6h30/20h30|lun-ven 6 h 30-20 h 30
+47.9049|1.8660|/ NORAUTO||intérieur|f||
+47.9049|1.9058|/ COUR D'APPEL|44 Rue de la Bretonnerie|intérieur|f||
+47.9050|1.8536|VERGNET HYDRO|8 Rue Lavoisier|intérieur|f|Téléphoner au standard qui vous redirigera automatiquement vers une personne pré|
+47.9050|1.9480|Malakoff Humanis Campus - 78 avenue Charles Péguy - Poste garde|78 avenue Charles Péguy|intérieur|f|Poste garde - 7j/7 24h/24|24 h sur 24
+47.9051|1.8651|GIFI SAINT JEAN DE RUELLE (Concession TATI)|140 Av Pierre Mendes France|intérieur|t|a l entrée du magasin|
+47.9051|1.8651|GYMNASE DES 3 FONTAINES|Avenue Pierre Mendès France|extérieur|t|FACADE|24 h sur 24
+47.9051|1.9485|FEDERATION AGIRC ARRCO ORLEANS|78 avenue Charles Peguy Site de Malakoff Humanis|intérieur|f||
+47.9051|1.9486|FEDERATION AGIRC ARRCO ORLEANS|78 avenue Charles Peguy Site de Malakoff Humanis|intérieur|f||
+47.9053|1.9226|Association Lion de Saint Marc - 1 rue du Pressoir Neuf - dans le hall d'entrée|1 rue du Pressoir Neuf|intérieur|t|dans le hall d'entrée - selon présence et évènements|
+47.9055|1.9139||10bis Rue Ferdinand buisson|intérieur|t|Couloir labo|
+47.9060|1.8974|APPART CITY - ORLEANS|4 rue de Lahire|intérieur|f||
+47.9060|1.9056|SNC HOTEL HOTEL DORLEANS|83 boulevard Alexandre Martin Novotel Orleans Centre Gare|intérieur|f||
+47.9061|1.8615|GLS Orleans - 12 rue Jean Nicot - Parc d'Activité d'Ingré|12 rue Jean Nicot|intérieur|f|Accueil - L au V 4h/21h|lun-ven 4 h-21 h
+47.9061|2.0339|Centrakor Stores - 20 rue François Arago - ZA Val Affaires|20 rue François Arago|intérieur|f|Caisse - L au S : 9h30 - 19h00|lun-sam 9 h 30-19 h
+47.9063|1.8987|DAE_club centre|31 Boulevard Rocheplatte|intérieur|t||
+47.9063|1.9113||10 Rue jules Lemaitre|extérieur|t|A l'entrée sud du parc|
+47.9065|1.9534|Bouygues Batiment Centre Sud Ouest 022X - 115 avenue Charles Peguy - Accès bâtiment porte sur la droite / Au fond du couloir - Porte de droite / Dans le placard en face de la porte d'entrée / Tous en bas du placard|115 avenue Charles Peguy|intérieur|t|Accès bâtiment porte sur la droite / Au fond du couloir - Porte de droite / Dans|
+47.9065|2.0344||10 ZAC Chevy belles rives|intérieur|t|A l'accueil du magasin|
+47.9069|1.9012||137 28 bd rocheplatte|intérieur|t|Face à l'accueil|
+47.9070|1.8682|SAS OUEST HARMONIE - MAXI BAZAR SAINT JEAN DE LA RUELLE|1 avenue Pierre Mendes France Cc les 3 Fontaines|intérieur|f||
+47.9070|1.8922|PST45 - 41 rue Xaintrailles - Bureau entrée|41 rue Xaintrailles|intérieur|f|Bureau entrée - L au V 8h15/12h 13h30/17h15|lun-ven 8 h 15-12 h et 13 h 30-17 h 15
+47.9071|1.9053|Keolis Orleans Metropole Mobilites - Place Albert 1er - Centre Bus Orléans|Place Albert 1er|extérieur|t|Kiosque d'information KEOLIS sur le quai 1 du tramway de la ligne A - 7j/7 24h/2|24 h sur 24
+47.9075|1.9041|INFOTEL ORLEANS|2 Avenue de Paris|intérieur|f|Immeuble Le Primat|lun-ven 9 h-17 h
+47.9077|2.1271|Accueil administratif|1 Zone Industrielle Terre de Flein|intérieur|f|Dans le couloir au rez-de-chaussée du bâtiment administratif|24 h sur 24
+47.9078|2.0451||Rue louis Armand|intérieur|t|A gauche en entrant|
+47.9081|1.8603|SAV DARTY ORLEANS|17 rue de la Batardiere|intérieur|t||
+47.9081|1.8636|UPS Orléans||intérieur|f||
+47.9081|1.9441|Keolis Orleans Metropole Mobilites - 64 rue Pierre Louguet - Bureau administratif|64 rue Pierre Louguet|intérieur|t|Bureau administratif - L au V 8h/19h|lun-ven 8 h-19 h
+47.9082|2.1012|Stade de Foot|72 Avenue d’Orléans|extérieur|t|DAE situé sur le mur des vestiaires du stade de Foot Hermine HEUZE|
+47.9085|1.8760|RESTAURANT SCOLAIRE PAUL DOUMER|55 Rue Paul Doumer|intérieur|t|SALLE PRINCIPALE|
+47.9086|2.1294|Poste de garde|1 Zone Industrielle Terre de Flein|intérieur|f|Se présenter au poste de garde|24 h sur 24
+47.9090|1.9057|EASY LIFE D.E.A|4999 3 rue saint yves|intérieur|t|entr?e du magasin|
+47.9090|1.9057||4999 3 rue St yves|intérieur|t|Dans les bureaux|
+47.9091|1.9410|Keolis Orleans Metropole Mobilites - 2 rue de la Burelle - Dépôt tram B|2 rue de la Burelle|intérieur|f|Dépôt tram B - 7j/7 4h/00h|
+47.9092|1.9435|Keolis Orleans Metropole Mobilites - Boulevard Marie Stuart - Bureau prise de service|106 Boulevard Marie Stuart|intérieur|f|Bureau prise de service - L au D 4h/1h|
+47.9094|1.9027|EASY AUTO AVEC METRONOME|6 Rue Patay|intérieur|f|3e étage_x000D_ L'accueil|
+47.9094|1.9028|Malakoff Humanis Assurance - 4 Rue de Patay - Accueil Bureau|4 Rue de Patay|intérieur|f|Accueil Bureau - L au V 8h30 17h|lun-ven 8 h 30-17 h
+47.9094|1.9056|SNCF Gare d'Orléans|Avenue de Paris|extérieur|t||
+47.9097|1.9038|APEC ORLEANS|35 avenue de Paris 2eme Etage|intérieur|f||
+47.9097|1.9039|MAIF ORLEANS|33 avenue de Paris|intérieur|f||
+47.9098|1.9006||49 faubourg Barrier|intérieur|t|? c?t? des caisses sortie faubourg|
+47.9099|1.8576|TECHNI-MURS 45|10 Rue de la Mouchetière|intérieur|f||
+47.9104|1.9694|NOVADENT SAS SSDENTAL|13|intérieur|t|DAE disponible au RDC de l'accueil|
+47.9105|1.9468|gymnase|40 Avenue Denis Papin|intérieur|f||
+47.9106|1.8874|EASY LIFE D.E.A|6 Rue de la croix Fauchet|intérieur|f|A l'entrée du mess|
+47.9109|2.1379|ENSEIGNES DU LOIRET - 9 rue Aristide Briand - ZAC des Loges|9 rue Aristide Briand|intérieur|f|dans le sanitaire de l’ancien bâtiment - L au V 8h30-12h30/13h30-16h|lun-ven 8 h 30-12 h 30 et 13 h 30-16 h
+47.9110|1.9577|EASY AUTO METRONOME|55 rue Jean Zay|intérieur|f|reserve|
+47.9111|1.9418|HS1|1 Rue de la Burelle|intérieur|t|Entreprise fermée le week-end et les jours fériés mais présence d'un gardien.|24 h sur 24
+47.9112|1.9489|lycée Gaudier Brzeska|195 avenue gay lussac|intérieur|t||
+47.9113|1.8527|ELEC-AUTOMATISME-ST JEAN DE RUELLE|7 rue Jean Nicot Zi d Ingre|intérieur|f||
+47.9115|1.8730|CENTRE SUZANNE LACORE|39 rue Jules Lenormand|extérieur|t|FACADE RESTAURANT|
+47.9117|1.8771|KIOSQUE DES DOMINICAINES|61 Rue Charles Beauhaire|extérieur|t|FACADE|24 h sur 24
+47.9119|1.9483|Hall Atelier E|40 Avenue Denis Papin|intérieur|f||
+47.9120|1.8858|GEODIS D&E VAL DE LOIRE OCEAN CNSO ORLEANS|20 Rue Croix Fauchet|intérieur|f||lun-jeu 8 h-15 h 30 ; ven 8 h-18 h
+47.9120|1.9389|HS1|96bis Rue d’Ambert|intérieur|t|Entreprise fermée le week-end et les jours fériés mais présence d'un gardien.|24 h sur 24
+47.9123|1.9189||12 Boulevard Marie Stuart|intérieur|t|Hall d'entré état major|lun-ven 9 h-18 h
+47.9124|1.9189||9 Boulevard Marie Stuart|intérieur|f|espace commun rez-de-chaussée|lun-ven 9 h-18 h
+47.9124|1.9313|Foyer Les Tisons AJ - 2 rue de Reims - à coté de la Fontaine décorative, en face de la cuisine|2 rue de Reims|intérieur|f|à coté de la Fontaine décorative, en face de la cuisine - L au V 9h/17h|lun-ven 9 h-17 h
+47.9126|1.9779|/ CO PROPRIETE|41 Avenue Pierre Mendès-France|intérieur|f||
+47.9127|1.9422|Keolis Orleans Metropole Mobilites - 29 rue de la burelle - Dépôt bus Ambert|29 rue de la burelle|intérieur|t|Dépôt bus Ambert - 7j/7 24h/24|24 h sur 24
+47.9128|1.8743|HOTEL DE VILLE|71 Rue Charles Beauhaire|extérieur|t|FACADE|24 h sur 24
+47.9129|1.8732|ECOLE ELEMENTAIRE LE NORMAND|2 Rue Jules Lenormand|intérieur|f|BUREAU DIRECTION|
+47.9131|1.8789|CONSERVATOIRE|29 rue Bernard Million|extérieur|t|FACADE|24 h sur 24
+47.9132|1.8945|ARS CENTRE VAL DE LOIRE|131 rue du Faubourg Bannier Cite Administrative Coligny-Bp74409|intérieur|f||
+47.9137|1.8795|SITE DES CORBOLOTTES|10 Rue Charles de Gaulle|extérieur|t|FACADE|24 h sur 24
+47.9139|1.9243||10 Avenue des Droits de l’Homme|intérieur|f|Dans le hall, au centre de la concession|lun-ven 9 h-12 h et 14 h-19 h ; sam 9 h-12 h et 14 h-18 h
+47.9139|1.9552|ENGIE GRT GAZ - ORLEANS - RCA45M1|73 avenue Ampere|intérieur|f||
+47.9142|1.9233|AUTOMATIQUE|10 Av des droits de l’homme|intérieur|f|Bureau des chefs d'équipes|
+47.9145|1.9136|Aqualige - 26 rue de la chaude Tuile - Hall d'accueil - a côté de la porte|26 rue de la chaude Tuile|intérieur|f|Hall d'accueil - a côté de la porte - Ma J V heures ouvrables selon RDV|
+47.9145|2.5238||6 Rue genevieres|extérieur|t|Sur la facade à gauche de l entrée|
+47.9146|1.9448|AXIMA|20 rue Bernard Palissy|intérieur|f||
+47.9151|1.8803|Atlantique Automatismes Incendie - 37 rue Bernard Million - Hall|37 rue Bernard Million|intérieur|f|Hall - L au V 8h30/17h30|lun-ven 8 h 30-17 h 30
+47.9152|1.8995||124 Rue du Faubourg Bannier|intérieur|f|Dans le hall côté rue|lun-ven 9 h-18 h
+47.9152|2.1022|Presbytère|Place de l’église|extérieur|t|DAE positionné sous le porche du presbytère, à gauche du banc et visible du park|
+47.9153|1.8957|ARS CENTRE VAL DE LOIRE|131 rue du Faubourg Bannier Cite Administrative Coligny-Bp74409|intérieur|f||
+47.9154|1.9020|AUTOMATIQUE|31 2 rue pierre gilles de gennes|intérieur|f|A l acceuil|
+47.9154|1.9070||72bis 36 rue xaintrailles|intérieur|f|A droite en entrant|
+47.9154|1.9244||14 Avenue des Droits de l’Homme|intérieur|f|À l'accueil|lun-ven 9 h-18 h
+47.9156|1.8721|CLOS DE LA JEUNETTE|3 Place Edith Piaf|intérieur|f|COULOIR INTERIEUR|
+47.9158|1.8761|IRJS - RAYMOND BARBEROT|73 rue de Bagneux|intérieur|f||
+47.9158|1.8989||131 Rue du Faubourg Bannier|intérieur|t||
+47.9158|1.9022|La Compagnie de Formation Pigier Orleans - 3 Rue Gilles de Gennes - Bâtiment B|3 Rue Gilles de Gennes|intérieur|f|Bureau accueil - L au V 8h-18h|lun-ven 8 h-18 h
+47.9162|1.9047|RESIDENCES JEUNES ACACIAS COLOMBIER|28 rue Jacquard|intérieur|f||
+47.9162|1.9271|IMPRO - 63 rue du Petit Pont - IMPRO|63 rue du Petit Pont|intérieur|f|entrée principale du batiment, accueil groupe enfants, à coté du bureau des éduc|lun-ven 9 h-17 h
+47.9162|1.9772||105 117 av Pierre mendes france|intérieur|t|Dans le hall a droite|
+47.9162|2.1021|Groupe Scolaire Adrienne BOLLAND|10 Rue Adrienne Bolland|intérieur|f|DAE situé dans l'école Primaire, après l'entrée, à gauche au fond, dans le coulo|
+47.9163|1.8727|EHPAD Raymond Poulin|Place Edith Piaf|intérieur|f||lun-dim 8 h-19 h
+47.9163|1.9501|SAINT JEAN DE BRAYE|27 Avenue André Marie Ampère|extérieur|t||
+47.9166|1.8360|FOYER DES ANCIENS - INGRE|31 route d Orleans Chateau Bel Air|extérieur|t||24 h sur 24
+47.9168|1.9238|AUTOMATIQUE|11 av des droits de l’homme|intérieur|t|Couloir de droite en entrant|
+47.9169|1.8360|ECOLE DE MUSIQUE - INGRE|31 route d Orleans Chateau de Bel Air|extérieur|t||24 h sur 24
+47.9169|2.1034|Salle des Fêtes|21 Av P Alexis Ponson du Terrail|extérieur|t|DAE Situé à droite de la porte d'entrée de la salle des fêtes en accès libre|
+47.9170|1.8380|ELB - INGRE|35 route d Orleans|extérieur|t||24 h sur 24
+47.9177|1.8701|Onet Services Orleans - 10 rue Lucien Bois - Porte A|10 rue Lucien Bois|intérieur|f|sur le palier face à l'escalier - L au V heures ouvrables|
+47.9178|1.9053|SAVS d'Orleans - 8 rue Odile Renault - Hall d'entrée|8 rue Odile Renault|intérieur|f|Hall d'entrée - L au V selon présence du personnel|
+47.9182|1.9710|SJDB-Administratif|1 rue Blaise Pascal|intérieur|t|A l'entrée sur la droite.|lun-ven 9 h-18 h
+47.9182|1.9710|SJDB-Atelier|1 rue Blaise Pascal|intérieur|t||lun-dim 9 h-17 h
+47.9184|1.7929|Adapei 45 - Les Papillons Blancs du Loiret - 190 quarter rue de Coutes - Bureau Surveillants de Nuit|190 quarter rue de Coutes|intérieur|f|Bureau Surveillants de Nuit - 7j/7 24h/24|24 h sur 24
+47.9184|1.9249|AFTEC ACCUEIL ORLEANS|22 Avenue des Droits de l’Homme|intérieur|t|Il faut sonner pour entrer dans le batiment, le DAE se trouve juste en Face de l|
+47.9187|1.8385|GYMNASE JEAN ZAY - INGRE|Rue du Val d Orleans|extérieur|t||24 h sur 24
+47.9187|1.8386|ALSH - INGRE|Lieu dit Plaine de Bel Air|extérieur|t||24 h sur 24
+47.9189|1.9264||11 Rue Francois hauchecorne|extérieur|t|A l'entrée du parc|24 h sur 24
+47.9191|1.8239|FOOT CHEVALIER - INGRE|Chemin du Moulin|extérieur|t||24 h sur 24
+47.9191|1.8302|ECOLE VICTOR HUGO - INGRE|8 rue Andre Foucault|extérieur|t||24 h sur 24
+47.9194|1.8760|LES P'TITS CHANTEURS D'ASNIERES - DSP|44bis ESPACE Y. ET J. AMOUREUX 21 RUE EUGENE EBOUE|intérieur|f||
+47.9194|1.9186|EASY|2 Rue Auguste de Saint-Hilaire|intérieur|f||
+47.9195|1.8752|ESPACE JEUNES HENRI BARBUSSE|34 rue Rol Tanguy|intérieur|f||
+47.9197|1.8394|TENNIS - INGRE|Rue du Val d Orleans|extérieur|t||24 h sur 24
+47.9198|1.9245|Giropharm Orléans|19 Avenue des Droits de l’Homme|intérieur|t|il se trouve tout de suite à gauche de l'entrée des locaux sur un bureau en dess|lun-ven 9 h-18 h
+47.9199|1.8994|Basic-Fit Orléans Av de la Liberation 4580|23-25 Av de la Liberation|intérieur|f||
+47.9201|1.8238|ANNEXE 3 - INGRE|24 rue de Coutes|extérieur|t||24 h sur 24
+47.9202|1.8286|ANNEXE 2 MAIRE - INGRE|1 avenue de la Grenaudiere|extérieur|t||24 h sur 24
+47.9202|1.8804|ECOLE ELEMENTAIRE LOUIS ARAGON|1 Rue des Opalines|intérieur|f|COULOIR INTERIEUR|
+47.9203|1.8834|DALKIA - ST JEAN DE LA RUELLE|22 rue des Chaises|intérieur|f||
+47.9204|1.8277|POLICE MUNICIPALE|8 rue de l’Ecole Maternelle|intérieur|f||
+47.9205|1.8767|ecole|8 Rue des Diamants|intérieur|t||
+47.9210|1.8287|SALLE DES FETES - INGRE|2 rue du Chateau d Eau|extérieur|t||24 h sur 24
+47.9212|1.8773|GROUPE SCOLAIRE LANGEVIN / PERRIN|20 14-16 avenue des Tuileries|intérieur|f||
+47.9216|1.9248|SDC 1 rue de Greffoir - 3 rue du Greffoir - Immeuble Infinity|3 rue du Greffoir|intérieur|f|Hall dégagement en RDC - L au V 9h/12h 14h/18h|lun-ven 9 h-12 h et 14 h-18 h
+47.9217|1.9862|TECHNIVAP ORLEANS|23 allee du Grand Coquille|intérieur|f||
+47.9218|2.9298|CC de la Clery du Betz et de l'Ouan - 690 route de Châtillon Coligny - Piscine Communautaire|690 route de Châtillon Coligny|intérieur|f|Stocké dans 1 valise d'intervention - Ma 12h/13h15 17h/20h Me 14h/19h J 12h/13h1|mar 12 h-13 h 15 et 17 h-20 h ; mer 14 h-19 h ; jeu 12 h-13 h 15 et 17 h-20 h ; ven 17 h-19 h 45 ; sam 10 h-12 h et 14 h 30-17 h 45 ; dim 9 h-12 h
+47.9218|2.9300|CC de la Clery du Betz et de l'Ouan - 690 route de Châtillon Coligny - Piscine Communautaire|690 route de Châtillon Coligny|intérieur|f|valise secours au bord du bassin - L Ma J 12h/13h Me 13h/16h V 17h/20h S 14h30/1|lun-mar 12 h-13 h ; mer 13 h-16 h ; jeu 12 h-13 h ; ven 17 h-20 h ; sam 14 h 30-18 h ; dim 9 h-12 h
+47.9219|1.8364|GYMNASE COUDRAYE- INGRE|5 avenue de la Coudraye|extérieur|t||24 h sur 24
+47.9220|1.9016|MECE FLEURY|3 Rue André Dessaux|intérieur|f|Dans le bâtiment de Maisons Ericlor|lun-jeu 9 h-18 h ; ven 9 h-16 h
+47.9221|1.9509|SEMOY|440 Rue de l’Orme Gâteau|intérieur|f||
+47.9221|1.9868||41 Allée du Grand Coquille|intérieur|f||
+47.9225|1.8448|CTM INGRE|5 rue de la Driotte|extérieur|t||24 h sur 24
+47.9226|1.9425|PST45 - 9 rue Gustave Eiffel - Cuisine|9 rue Gustave Eiffel|intérieur|f|Cuisine - L au V 8h15/12h 13h30/17h15|lun-ven 8 h 15-12 h et 13 h 30-17 h 15
+47.9226|2.9316|CC de la Clery du Betz et de l'Ouan - 236 route de Melleroy - Gymnase de Château Renard|236 route de Melleroy|intérieur|f|hall d'entrée - selon évènements|
+47.9228|1.8796|MAISON POUR TOUS NORD|Rue des Turquoises|extérieur|t|FACADE|
+47.9228|1.9470|POXERHEART DEA G5 SS|44 Rue des Frères Lumière|intérieur|t|Situé face à l'accueil Croixalmetal|
+47.9232|1.9524||Rue de l’Orme Gâteau|intérieur|t|Agence|lun-ven 9 h-18 h
+47.9233|2.0083||4 Rue de Verdun|intérieur|t|Coin bureau|
+47.9235|1.9408|GOBABYGYM ORLEANS|2 rue Gustave Eiffel|intérieur|f||
+47.9236|1.8452|AUCHAN INGRE|160 Rue du Val d’Orleans|intérieur|t||
+47.9240|1.9023||3a Place Rivierre Casalis|intérieur|t|à droite de la porte d'entrée|lun-ven 9 h-18 h
+47.9240|1.9507|GST RENOVATION|455 Rue Léonard de Vinci|intérieur|t||
+47.9241|1.9017|CCI45|43 Rue Danton|intérieur|t||
+47.9241|1.9385||45 Avenue des Droits de l’Homme|intérieur|t|Au crédit agricole|
+47.9243|1.9018||1 Place rivierre casalis|intérieur|t|Sur la droite de l'accueil|
+47.9246|1.9015||2 Rue Simone Veil|intérieur|t||24 h sur 24
+47.9247|1.9498|AFTRAL - Semoy|285 Rue Léonard de Vinci - Zac des Chatelliers|intérieur|t||
+47.9248|1.9561|SEMOY|1375 Route de Saint-Jean de Braye|intérieur|t||
+47.9251|1.9923|PARFUMS CHRISTIAN DIOR Bât B Administratif 1 er étage|185 Avenue de Verdun|intérieur|t|BAT B DROITE ASCENSSEUR 1ER EAGE|
+47.9251|1.9923|PARFUMS CHRISTIAN DIOR Bât B Administratif 6e étage|185 Avenue de Verdun|intérieur|t|ETAGE 6 BAT B DROITE ASCENSSEUR|24 h sur 24
+47.9251|1.9923|PARFUMS CHRISTIAN DIOR Bâtiment qualité|185 Avenue de Verdun|intérieur|t|Entrée Bat. qualité|
+47.9251|1.9923|PARFUMS CHRISTIAN DIOR CID|185 Avenue de Verdun|intérieur|t|Accueil CID|
+47.9251|1.9923|PARFUMS CHRISTIAN DIOR COSMETIC PARCK|185 Avenue de Verdun|intérieur|t||
+47.9251|1.9923|PARFUMS CHRISTIAN DIOR Galerie de liaison entre Bât A et G|185 Avenue de Verdun|intérieur|t|Entrée RDC|
+47.9251|1.9923|PARFUMS CHRISTIAN DIOR INFIRMERIE|185 Avenue de Verdun|intérieur|t|Entrée infrmerie|
+47.9251|1.9923|PARFUMS CHRISTIAN DIOR Salle Polyvalente|185 Avenue de Verdun|intérieur|t|entrée couloir|24 h sur 24
+47.9255|1.9500|Cegelec Orleans Tertiaire - 50 rue du Champ Prieur - Hall d'entrée|50 rue du Champ Prieur|intérieur|f|Hall d'entrée - L au V 7h/17h|lun-ven 7 h-17 h
+47.9257|1.8402|ECOLE MATERNELLE MOULIN - INGRE|66 rue de la Justice|extérieur|t||24 h sur 24
+47.9258|1.8416|ECOLE ELEMENTAIRE MOULIN - INGRE|66 rue de la Justice|extérieur|t||24 h sur 24
+47.9267|1.9027||45 Rue guignegault|intérieur|f|Sur la grande serre_x000D_ Face sud|
+47.9267|1.9067|SNCF Gare de Fleury les Aubrais|14 Rue Lamartine|intérieur|t||
+47.9272|1.7849|LA CANAUDIERE|La Canaudière|intérieur|t|1: hall d'entrée salle de location - 2: accueil enfants accès côté jardin|
+47.9288|1.5837|Communauté de Communes des Terres du Val de Loire Ecole des Hirondelles|8 Rue du Moulin|intérieur|t||
+47.9290|2.0014|+/ IBM|110 Boulevard de la Salle|intérieur|f||
+47.9291|1.9250|LYCEE JEAN LURCAT|Rue du Perron|intérieur|f|Hall du bâtiment F|lun-ven 8 h-18 h
+47.9292|2.9258|EASY LIFE D.E.A|Allée de la gravière|extérieur|t|A l?accueil|
+47.9295|1.9058|HS-1 / SNCF RESEAU|2 Rue Pierre Semard|intérieur|f||
+47.9295|1.9200|/ NORAUTO|5 Rue Frédéric Chopin|intérieur|f||
+47.9297|1.9248|LYCEE JEAN LURCAT|4 Rue du Perron|intérieur|f|Dans le hall d'accueil|lun-ven 8 h-18 h
+47.9300|1.8874|GYMNASE GUY VERGRACHT SARAN|286b rue Georges Sand|intérieur|f||
+47.9311|1.8992|/ CEPC|69 Rue Victor Hugo|intérieur|f||
+47.9313|1.9208|FAM FLEURY LES AUBRAIS|23 rue de la Foret|intérieur|f||24 h sur 24
+47.9315|2.9283|CC de la Clery du Betz et de l'Ouan - 28 place du Vieux Marché - Cinema le VOX|28 place du Vieux Marché|intérieur|f|Situé au rez de chaussée au pied de l’escalier donnant accès aux bureaux - Me J |mer-sam 17 h 30-22 h ; dim 17 h 30-19 h
+47.9319|2.1368|EHPAD PETIT PIERRE - FAY AUX LOGES|14 rue Pierre Avezard|intérieur|f||
+47.9322|1.9495|Mairie de Semoy - 20 place François Mitterrand - Mairie|20 place François Mitterrand|intérieur|f|Hall accueil mairie - Lundi au Jeudi 9h/12h30 15h/18h Vendredi 9h/12h30 15h/17h |
+47.9322|1.9497|Mairie de Semoy - 10 Place François Mitterand - Maison des Associations|10 Place François Mitterand|intérieur|f|Proche Entrée - Lundi,vendredi,samedi,dimanche+ évènements Heures ouvrables|
+47.9325|1.9504|Mairie de Semoy - 2 Place François Mitterand - Bibliothèque|2 Place François Mitterand|intérieur|f|proche entrée - L au S 10h/18h|
+47.9327|1.9500|Mairie de Semoy - 65 rue du Bourg - Annexe Mairie|65 rue du Bourg|intérieur|f|centre du bâtiment - L au V 9h/12h 14h/17h30|
+47.9328|1.9501|Mairie de Semoy - 81 rue du Bourg - Ecole primaire du Bourg|81 rue du Bourg|intérieur|f|Proche d'entrée - Lun,Mar,Jeu,Ven 9h/16h30|
+47.9329|1.8337|PISCINE - VEIGNE|La Plage|intérieur|f||
+47.9330|1.8338|SPORTIME -NOVA GYM|82 rue Nationale|intérieur|f||
+47.9331|1.9479|Mairie de Semoy - 107 rue du Champ Luneau - Ecole Maternelle|107 rue du Champ Luneau|intérieur|f|Proche Entrée - L-V : 7h30-18h15 Me : 7h30-12h30|
+47.9331|1.9479|Mairie de Semoy - 107 rue du Champ Luneau - Ecole primaire du champ Luneau|107 rue du Champ Luneau|intérieur|f|Proche entrée - L et V : 8h30-15h00 Ma et J : 8h30-16h30 Me : 8h30-11h30|
+47.9337|1.8902|INTERMARCHE SARAN||intérieur|t||
+47.9339|1.9465|Mairie de Semoy - Rue du Champ Luneau - Centre Culturel|310 Rue du Champ Luneau|intérieur|f|Hall d'entrée - 7j/7 24h/24|24 h sur 24
+47.9342|1.9509|Foyer Les Tisons Appts - 85 rue de la Fosse aux Cures - App 5 - dans le couloir de l'entrée, à coté du bureau des éducateurs|85 rue de la Fosse aux Cures|intérieur|f|App 5 - dans le couloir de l'entrée, à coté du bureau des éducateurs - 7j/7 24h/|24 h sur 24
+47.9345|1.9113|ADAPEI 45 - 69 rue de Verdun - ADAPEI 45|69 rue de Verdun|intérieur|f|Hall d'accueil - L au V 8h30/12h30 13h30/17h|lun-ven 8 h 30-12 h 30 et 13 h 30-17 h
+47.9347|1.8833|BESSON CHAUSSURES ORLEANS|17 Zac des Cent Arpants|intérieur|t|a l entrée du magasin|
+47.9359|1.8410||10 30 Rue des Gallardières|intérieur|t|Entrée visiteur|
+47.9361|1.8458|CEVA Contract Logistics France - Rue des Gallardieres - Zac des Varannes Batiment 2|Rue des Gallardieres|intérieur|t|Au RDC, entres les 2 cellules Bizline et John Deere - L au V 6h/21h|lun-ven 6 h-21 h
+47.9361|1.9508|BRAUN ETANCHEITE|110 Rue de la Folie|intérieur|f||
+47.9361|1.9508|Braun Etancheite - 110 rue de la Folie - Entrée des bureaux|110 rue de la Folie|intérieur|f|Entrée des bureaux - L au J 8h-12h/14h-18h V 8h-12h/14h-17h|lun-jeu 8 h-12 h et 14 h-18 h ; ven 8 h-12 h et 14 h-17 h
+47.9362|1.8861|SECOURS POPULAIRE|653 rue Passe Debout|intérieur|f||
+47.9369|1.8203|Jardin des âges|32 BIS Rue de Corroy|intérieur|t|Couloir d'accès à la salle séniors|lun-ven 8 h-18 h
+47.9369|1.8389|ZIEGLER FRANCE SA - 7 rue des Guettes - ORLEANS|7 rue des Guettes|intérieur|f|dans le bureau - L au V 8h/18h|
+47.9375|1.8344|EASY LIFE D.E.A|20 17 bd de CHATEAUDUN|intérieur|t|A l?entrée du bâtiment de l?accueil|
+47.9380|1.8847|Sandvik Tooling France SAS Division Coromant - 63 rue Maryse Hilsz - cuisine|63 rue Maryse Hilsz|intérieur|f|cuisine - L au V 8h30-12h30 / 13h30-17h|lun-ven 8 h 30-12 h 30 et 13 h 30-17 h
+47.9381|1.8847|Sandvik Tooling France SAS Division Coromant - 63 rue Maryse Hilsz - Accueil|63 rue Maryse Hilsz|intérieur|f|Accueil - L au V 8h/12h 13h/17h|lun-ven 8 h-12 h et 13 h-17 h
+47.9383|2.0112|Société LEMKEN - Bureaux|750 Rue du Grand Bouland|intérieur|f||lun-ven 9 h-17 h
+47.9383|2.2668|EASY AUTO METRONOME|1b 23 RUE GAMBETTA|intérieur|t|BUREAU|
+47.9387|1.8867||203 Rue Maryse Hilsz|intérieur|t||lun-ven 9 h-18 h
+47.9387|1.9444|Mairie de Semoy - Rue de la Gourdonnerie - Nouveaux Vestiaires Foot|226 Rue de la Gourdonnerie|intérieur|f|Local Arbitre - 7j/7 selon évènements|
+47.9387|2.9801|CC de la Clery du Betz et de l'Ouan - 3 rue du Moulin - hall d'entrée|3 rue du Moulin|intérieur|f|hall d'entrée - selon évènements|
+47.9388|1.9494|Mairie de Semoy - 40 Allée Gaston Rebuffat - Accueil collectif des mineurs|40 Allée Gaston Rebuffat|intérieur|f|Proche entrée - Me : 11h30-18h30 L-V 7h30-18h30 pendant les vacances scolaires|
+47.9388|1.9494|Mairie de Semoy - Allee Gaston Rebuffat - Gymnase / Dojo|40 Allee Gaston Rebuffat|intérieur|f|Hall d'entrée - 7j/7 selon évènements|
+47.9389|1.9355|EASY / WARNING GROUP|1 Rue Antonin Magne|intérieur|f||
+47.9393|1.8407|ENEDIS - DIR2S|1 rue des Chantemelles|intérieur|f||
+47.9394|1.9262|Mairie de Semoy - Rue Pierre de Coubertin - Complexe Sportif|3 Rue Pierre de Coubertin|intérieur|f|Hall entrée complexe - 7j/7 selon évènements|
+47.9396|1.9341|ESAT Lignerolles - 110 rue de Curembourg - Hall d'accueil|110 rue de Curembourg|intérieur|f|Hall d'accueil - L V 8h30/16h Ma Me J 8h30/17h|lun 8 h 30-16 h ; mar-jeu 8 h 30-17 h ; ven 8 h 30-16 h
+47.9399|1.8355|CEVA Contract Logistics France - 19 rue des Varennes - BAT 6|19 rue des Varennes|intérieur|f|Dans le hall réception chauffeur - L au J 8h30/17h30 V 8h30/17h|lun-jeu 8 h 30-17 h 30 ; ven 8 h 30-17 h
+47.9399|1.8420|Espace Chantemelles|1 Rue des Chantemelles|intérieur|f||
+47.9400|1.8202|Ecole élémentaire J Prévert|Place Clément Marot|intérieur|t|1 à gauche dans le halle d'entrée - 2 au restaurant scolaire|lun-mar 8 h 20-11 h 45 et 13 h 25-16 h 20 ; jeu-ven 8 h 20-11 h 45 et 13 h 25-16 h 20
+47.9401|1.8199|Bibliothèque|Place Clément Marot|intérieur|t|Hall d'entrée à gauche|lun 14 h-18 h ; mer 9 h-18 h ; ven 13 h 30-17 h 30 ; sam 9 h 30-12 h 30
+47.9405|1.8134|Ecole de musique|2 Rue Jean-Antoine de Baïf|intérieur|t|Hall d'entrée à gauche - accessible lors de l'accueil du public|
+47.9414|1.8188|Ecole maternelle St Exupéry|5 Rue des Trois Cornets|intérieur|t|1 à droite dans le couloir après le hall d'entrée - 2 dans le restaurant scolair|lun-mar 8 h 20-11 h 40 et 13 h 30-16 h 30 ; jeu-ven 8 h 20-11 h 40 et 13 h 30-16 h 30
+47.9417|1.8141|FOOT D'HONNEUR|Chemin des Plantes|intérieur|t|Couloir d'accès aux vestiaires - Accessible lors de l'accueil du public|
+47.9418|1.8174|Salle François Rabelais||intérieur|f|Hall d'entrée - mur de droite - bar de la salle|
+47.9419|1.8123|CTM|6 Chemin des Carrières|intérieur|f|Hall d'entrée|lun-jeu 7 h 45-16 h 30 ; ven 7 h 45-16 h
+47.9419|1.8141|DARGERY|Chemin des Plantes|intérieur|t|Hall d'entrée à gauche - accessible lors de l'accueil du public|
+47.9419|1.9554|entrée vestiaires FAB|2 Rue du Pressoir Vert|intérieur|f||24 h sur 24
+47.9420|1.8182|Accueil Mairie d'Ormes|147 Rue Nationale|intérieur|t|Dans l'entrée, sur le mur à gauche de l'accueil|lun-jeu 8 h 30-12 h et 13 h 30-17 h 30 ; ven 8 h 30-12 h et 13 h 30-17 h
+47.9422|1.8180|Place Robert Mauger|Place Robert Mauger|extérieur|t|Sur le mur du fond de la place, face à l'entrée de l'APS|24 h sur 24
+47.9423|1.8154|DOTREMONT|Chemin des Plantes|intérieur|t|Couloir entre les 2 gymnases - accessible lors de l'accueil du public|
+47.9423|1.8173|Eglise d'Ormes|153 Rue Nationale|intérieur|t|Dans la sacristie|
+47.9426|1.9495|OCO|20 Rue du Pressoir Vert|extérieur|f|ACCES PAR LE N°5 RUE DE MARIGNY 45400 SEMOY VIA LE POSTE DE GARDE|lun-ven 9 h-17 h
+47.9426|1.9539|accueil MERCK Semoy|2 Rue du Pressoir Vert|intérieur|f||24 h sur 24
+47.9428|1.8847|RCRS N° 51 SARAN BOP ZONAL|1437 Ancienne route de Chartres|intérieur|f||
+47.9434|1.8811|RCRS N° 51 SARAN BOP ZONAL|1437 Ancienne route de Chartres|intérieur|f||
+47.9437|1.9183|GIFI FLEURY LES AUBRAIS|13 rue de Montaran|intérieur|t|a l entrée du magasin|
+47.9438|1.8241|GEODIS Logistique Exploitation|25 rue du Paradis|intérieur|f||
+47.9438|1.9201|RESIDENCE MOULIN DE LA CERISAIE|9 rue de la Cerisaie rn 20|extérieur|t||24 h sur 24
+47.9440|1.9006|GYMNASE J. BREL SARAN|349 allee Jacques Brel|intérieur|f||
+47.9443|1.9280||1 Rue de la Forêt|intérieur|t||
+47.9447|1.8393|Amazon France Transport - 9 Rue de Monbary - AMAZON DWV1|9 Rue de Monbary|intérieur|f|Accueil - 24h/24 7j/7|24 h sur 24
+47.9448|1.8296|ID LOGISTICS ORMES - QUAI DE CHARGEMENT 22|29 Rue du Paradis|intérieur|t||lun-ven 9 h-17 h
+47.9448|1.9152|AFTRAL - Fleury-les-Aubrais|30 Rue de Montaran|intérieur|t||
+47.9449|1.8395|Amazon France Transport - 9 Rue de Monbary - AMAZON DWV1|9 Rue de Monbary|intérieur|f|2ème porte Accès Loading - 24h/24 7j/7|24 h sur 24
+47.9449|1.8395|Amazon France Transport - 9 Rue de Monbary - AMAZON DWV1|9 Rue de Monbary|intérieur|f|Infirmerie quai - 24h/24 7j/7|24 h sur 24
+47.9450|1.8264|KUEHNE NAGEL ROAD - ORMES|25 rue du Paradis|intérieur|f||
+47.9454|1.9175|Boulangeries BG - 5 Rue Frédéric Irene Joliot Curie - Marie blachère|5 Rue Frédéric Irene Joliot Curie|intérieur|t|A côté de la vitrine de la tarte - L au S 7h30/19h30|lun-sam 7 h 30-19 h 30
+47.9457|1.8862|STADE DU BOIS JOLI SARAN|96 avenue du Stade|extérieur|t||24 h sur 24
+47.9458|1.9316|Moy Park Beef Orléans|6 Rue des Pins|intérieur|t|Dans l'infirmerie au fond du couloir|24 h sur 24
+47.9459|2.6904|EASY LIFE D.E.A|9 21 rue de la Fontenelle|extérieur|t|Devant l'entr?e de la salle|24 h sur 24
+47.9463|1.8911|GRAND FRAIS GESTION|113 977 Route Nationale 20|intérieur|t||
+47.9463|1.8961|Pathé Saran|1010 Rue Nationale 20|intérieur|t|Dans le hall|
+47.9463|1.9247|SOCOLOIR|1 Rue des Foulons|intérieur|f||
+47.9466|1.8884|HALLES DES SPORTS SARAN|115 allee Roland Rabartin|intérieur|f||
+47.9466|1.8910|GRAND FRAIS SARAN|977 route Nationale 20|intérieur|f||
+47.9467|1.8640|DAE_TOTAL ENERGIES RENOUVELABLES FRANCE_SARAN|163 rue des Sables de Sary|intérieur|f||
+47.9468|2.0153|Kverneland Groupe France SAS - 275 allée du Ruet - Accueil|275 allée du Ruet|intérieur|f|Accueil - L au V 8h15/12h15 13h45/17h15 17h le vendredi|
+47.9470|1.8860|STADE COLETTE BESSON SARAN|96 avenue du Stade|intérieur|f||
+47.9471|1.8629|PST45 - 235 rue des Sables de Sary - Salle bureautique|235 rue des Sables de Sary|intérieur|f|Salle bureautique - L au V 8h15/12h 13h30/17h15|lun-ven 8 h 15-12 h et 13 h 30-17 h 15
+47.9472|1.9174|Basic-Fit Fleury-les-Aubrais Frederic et Irene Joliot Curie 4593|Rue Frederic et Irene Joliot Curie|intérieur|f||
+47.9472|1.9274|ESAT Restauration - 7 rue des Foulons - A coté de la salle de réunion|7 rue des Foulons|intérieur|f|A coté de la salle de réunion - L au J 8h/16h V 8h/15h30|lun-jeu 8 h-16 h ; ven 8 h-15 h 30
+47.9474|1.9203|GMF Assurances - 345 rue Marcellin Berthelot - Entrée administrative en entrant à droite|345 rue Marcellin Berthelot|intérieur|f|Entrée administrative en entrant à droite - L au V 9h/12h 13h30/16h|lun-ven 9 h-12 h et 13 h 30-16 h
+47.9477|1.9154|Orleans Enrobes - 200 impasse de la Foulonnerie - réfectoire|200 impasse de la Foulonnerie|intérieur|f|réfectoire - L au V 6h30/16h|lun-ven 6 h 30-16 h
+47.9485|1.6202|Communauté de Communes des Terres du Val de Loire Ecole des Pensées|30 Rue du parc|intérieur|t||
+47.9485|1.6208|Communauté de Communes des Terres du Val de Loire Gymnase d’Epieds|13 Rue des Pensées|intérieur|f||
+47.9490|1.8434|KONE ORMES|6 Rue des Châtaigniers|intérieur|f||lun-ven 8 h 30-12 h 30 et 13 h 30-18 h
+47.9491|1.8871|DOJO DE SARAN|315 rue Pablo Picasso|intérieur|f||
+47.9492|1.8864|CENTRE NAUTIQUE INTERNE SARAN|146 rue Maurice Claret|intérieur|f||
+47.9494|1.6222|Communauté de Communes des Terres du Val de Loire Terrain football Chesneau Epieds en Beauce|8 Rue des mécontents|intérieur|f||
+47.9495|1.8682|SESSAD Saran - 113 rue des Sablons - Entrée du bâtiment, face au secrétariat, à coté de l'armoire électrique|113 rue des Sablons|intérieur|f|Entrée du bâtiment, face au secrétariat, à coté de l'armoire électrique - L au V|lun-ven 9 h-17 h
+47.9495|1.8934|GMF Assurances - 70 rue de Montaran - Acceuil|70 rue de Montaran|intérieur|f|Acceuil - L au V 8h/17h|lun-ven 8 h-17 h
+47.9495|1.8934|GMF Assurances - 70 rue de Montaran - Bât B - 2ème étage|70 rue de Montaran|intérieur|f|Bât B - 2ème étage - L au V 8h/17h|lun-ven 8 h-17 h
+47.9495|1.8934|GMF Assurances - 70 rue de Montaran - Entrée restaurant|70 rue de Montaran|intérieur|f|Entrée restaurant - L au V 8h/17h|lun-ven 8 h-17 h
+47.9495|1.8934|GMF Assurances - 70 rue de Montaran - Escalier 1 - 1er étage|70 rue de Montaran|intérieur|f|Escalier 1 - 1er étage - L au V 8h/17h|lun-ven 8 h-17 h
+47.9495|1.8934|GMF Assurances - 70 rue de Montaran - Escalier 1 - RDC|70 rue de Montaran|intérieur|f|Escalier 1 - RDC - L au V 8h/17h|lun-ven 8 h-17 h
+47.9495|1.8934|GMF Assurances - 70 rue de Montaran - Hall d'entrée bâtiment C2 - C3|70 rue de Montaran|intérieur|f|Hall d'entrée bâtiment C2 - C3 - L au V 8h/18h|lun-ven 8 h-18 h
+47.9498|1.8424|PRIMEVER ORLEANS - BUREAU D'EXPLOITATION|4 Rue des Châtaigniers|intérieur|t||lun-ven 9 h-17 h
+47.9499|1.8202|Maison de la Polyculture|19 Rue des Chabasses|intérieur|t|Sur la baie d'entrée à droite|mer 14 h-17 h
+47.9499|1.9244|AUTOMATIQUE|380 rue marcelin berthelot|intérieur|f|B?timent b|
+47.9501|1.8858|CENTRE NAUTIQUE SARAN|146 rue Maurice Claret|extérieur|t||24 h sur 24
+47.9502|1.6169|Communauté de Communes des Terres du Val de Loire Ecole Maternelle|26 Rue du Petit Chasseur|intérieur|t||
+47.9511|1.8417|RESCUE SAM 4.0|2 Rue des Châtaigniers|intérieur|t||lun-ven 7 h-20 h
+47.9514|1.9036|Foyer de Vie - 848 rue du Chêne Maillard - Accès Internat|848 rue du Chêne Maillard|intérieur|f|Accès Internat - 7j/7 24h/24|24 h sur 24
+47.9517|1.8745|MAIRIE DE SARAN|Place de la Liberte|intérieur|f||
+47.9527|2.0526|SALLE POLYVALENTE VENNECY|2 rue de l’Avenir|extérieur|t||24 h sur 24
+47.9529|1.8529|GEODIS Exploitation|514 Rue Jean Bertin|intérieur|f||
+47.9530|1.8529|GEODIS 1er étage|514 Rue Jean Bertin|intérieur|f||
+47.9531|1.6153|Communauté de Communes des Terres du Val de Loire Ecole des Maisons Blanches|2 Rue des Germines|intérieur|t||
+47.9535|1.8458|EASY LIFE D.E.A|1495 Je du champ rouge|intérieur|t|Au PCF s?curit?|
+47.9535|1.8458|EASY LIFE D.E.A|1495 Rue du champ rouge|intérieur|t|Salle de r?union rdc. ? gauche au fond|
+47.9535|2.8444||26 Avenue Principale|intérieur|f||
+47.9544|1.8955|Malakoff Humanis Campus - 304 rue Gabriel Debacq - Bât Eden / Rdc Entrée|304 rue Gabriel Debacq|intérieur|f|Bât Eden / Rdc Entrée - L au V 7h30/19h|lun-ven 7 h 30-19 h
+47.9547|2.0552|MAIRIE DE VENNECY|13 rue de Neuville|extérieur|t||24 h sur 24
+47.9549|1.8956|Malakoff Humanis Campus - 303 rue Gabriel Debacq - Bât Lavoisier / Salle de soins|303 rue Gabriel Debacq|intérieur|f|Bât Lavoisier / Salle de soins - L au V 7h30/18h|lun-ven 7 h 30-18 h
+47.9550|1.8828||420 Allée des Narcisses|intérieur|t||
+47.9553|2.2956|Departement du Loiret - 65 route de la vallée - A l'intérieur des Locaux|65 route de la vallée|intérieur|f|A l'intérieur des Locaux - Accessible uniquement sur appel 7j/7 24h/24|24 h sur 24
+47.9553|2.2957|Departement du Loiret - 65 route de la vallée - A l'intérieur des locaux|65 route de la vallée|intérieur|f|A l'intérieur des locaux - Accessible sur appel uniquement 7j/7 24h/24|24 h sur 24
+47.9556|1.8988|Malakoff Humanis Campus - 700 rue de la Tuilerie - Bât Tuilerie / Escalier central 1er étage|700 rue de la Tuilerie|intérieur|f|Bât Tuilerie / Escalier central 1er étage - L au V 7h30/18h|lun-ven 7 h 30-18 h
+47.9560|1.8953|Malakoff Humanis Campus - 303 rue Gabriel Debacq - Bât Debacq / Couloir Aile A / face au bureau DETI|303 rue Gabriel Debacq|intérieur|f|Bât Debacq / Couloir Aile A / face au bureau DETI - L au V 7h30/18h|lun-ven 7 h 30-18 h
+47.9570|1.8910|DARTY SARAN|108 rue de la Tuilerie rn 20|intérieur|t||
+47.9570|1.8951|Malakoff Humanis Campus - 303 rue Gabriel Debacq - Bât Restaurant / hall d'entrée|303 rue Gabriel Debacq|intérieur|f|Bât Restaurant / hall d'entrée - L au V 7h30/18h|lun-ven 7 h 30-18 h
+47.9572|2.0136|SALLE POLYVALENTE DES ETANGS|50 rue de la Gare|intérieur|f||
+47.9572|2.0142|MAIRIE DE MARIGNY LES USAGES|10 place de l’Eglise|intérieur|f||
+47.9578|1.8430|Amazon France Logistique_ORY1_Infirmerie|1401 rue du Champ Rouge|intérieur|f||24 h sur 24
+47.9579|2.0141|VESTIAIRE DE FOOTBALL|1100 rue de la Gare|intérieur|f||
+47.9607|1.8819|MAISONS DU MONDE-SARAN-ORLEANS 437|Lieu dit "les Cents Arpents" Retail Park Carrefour Ms11|intérieur|f||
+47.9618|1.8468|Amazon France Logistique_ORY1_Accueil|1401 Rue du Champ Rouge|intérieur|t||24 h sur 24
+47.9626|1.8812|Basic-Fit Saran 4182|2601 Route Nationale 20|intérieur|f||
+47.9637|1.8870|SUPERMARCHE ASIA ORIENT|85 Rue des Frères Lumière|intérieur|f|ACCUEIL|lun-sam 9 h-19 h 30 ; dim 9 h-13 h
+47.9638|2.7370|GRAND FRAIS|32 Rue de la Rose Blanche|intérieur|t||
+47.9642|2.7367|GRAND FRAIS AMILLY|8 rue de la Rose Blanche|intérieur|f||
+47.9656|1.8859|l'orange bleue saran|266 Rue André-Marie Ampère|intérieur|t||
+47.9659|1.8459|Amazon France Transport SAS - 150 rue des Vergers - AMAZON ORY8|150 rue des Vergers|intérieur|f|Bridge - Inaccessible aux secours|
+47.9659|1.8459|Amazon France Transport SAS - 150 rue des Vergers - AMAZON ORY8|150 rue des Vergers|intérieur|f|GATEHOUSE - Inaccessible aux secours|
+47.9659|1.8459|Amazon France Transport SAS - 150 rue des Vergers - AMAZON ORY8|150 rue des Vergers|intérieur|f|MEZZANINE RME - Inaccessible aux secours|
+47.9659|1.8459|Amazon France Transport SAS - 150 rue des Vergers - AMAZON ORY8|150 rue des Vergers|intérieur|f|OPEN SPACE ETAGE - Inaccessible aux secours|
+47.9659|1.8459|Amazon France Transport SAS - 150 rue des Vergers - AMAZON ORY8|150 rue des Vergers|intérieur|f|SHIPPING - Inaccessible aux secours|
+47.9659|1.8459|Amazon France Transport SAS - 150 rue des Vergers - AMAZON ORY8|150 rue des Vergers|intérieur|f|infirmerie - Inaccessible aux secours|
+47.9663|2.7882|ETF - Agence Catenaires et Energie - 1470 rue du Maréchal Juin - Entrée de l’atelier face porte B|1470 rue du Maréchal Juin|intérieur|f|Entrée de l’atelier face porte B - L au V 8h/12h 13h/17h|
+47.9694|2.7577|ANTENNE IRJS - AMILLY|55 rue de la Tuilerie|intérieur|f||
+47.9697|2.7888|Axa France Iard - 920 rue Saint Gabriel - Accueil|920 rue Saint Gabriel|intérieur|f|Accueil - selon présence|
+47.9710|2.0512|SEMTI|15 ZA des Esses Galerne|intérieur|f|S'adresser à l'accueil.|lun-jeu 7 h-18 h ; ven 7 h-12 h 30
+47.9724|2.1034|POLE ENFANCE DE TRAINOU|243 rue des 3 Croix|intérieur|f||
+47.9725|2.7503||625 Rue de la Coopérative|intérieur|t|Agence|lun-ven 9 h-18 h
+47.9732|2.1060|ECOLE ELEMENTAIRE|605 rue de la Republique|intérieur|f||
+47.9737|2.1047|SALLE SERGE SILVA|753 rue de la Republique|intérieur|f||
+47.9737|2.7335|DARTY MONTARGIS|1563 avenue d’Antibes Zac Pailleterie|intérieur|t||
+47.9741|2.1051|POLE SANTE|72 rue du Stade|intérieur|f||
+47.9743|2.7311|SARL LBF - AU BUREAU|1207 avenue d Antibes|intérieur|f||
+47.9744|2.7756|Astreapharma AMILLY|196 Rue du Maréchal Juin|intérieur|t|Au poste d'accueil du site|24 h sur 24
+47.9750|2.1029|LA POSTE|4 place de l’Eglise|extérieur|t||24 h sur 24
+47.9752|2.7330|MAISONS DU MONDE - AMILLY 365|1336 avenue d Antibes|intérieur|f||
+47.9757|2.1012|GYMNASE|203 rue du Stade|intérieur|f||
+47.9757|2.7335|MONTARGIS AMILLY|1283 Avenue d’Antibes|intérieur|t||
+47.9758|2.7171|VILLEMANDEUR|8 Rue Pierre Nobel|intérieur|f||
+47.9758|2.7215|RUBIX ESPACE R|20 Rue de la Baraudière|intérieur|f||lun-jeu 8 h-12 h et 13 h 30-17 h ; ven 8 h-12 h et 13 h 30-16 h 30
+47.9758|2.7338||1283 Av d’Antibes|intérieur|t|Dans le recoins a droite en entrant|
+47.9760|2.1015|BIBLIOTHEQUE|1094 rue de la Republique|intérieur|f||
+47.9762|2.7154|ALEXIS ROBERT BRICOLAGE|1 Rue Pierre Nobel|intérieur|f|ACCUEIL|lun-sam 8 h-12 h et 13 h 30-19 h
+47.9764|1.8605|HRC Gidy - Aire Orléans - Saran - Gidy - A10|Aire Orléans - Saran - Gidy|intérieur|f|Bureau technique du restaurant en direction de Bordeaux - 7j/7 24h/24|24 h sur 24
+47.9768|1.8601|HRC Gidy - Aire Orléans - Saran - Gidy - A10|Aire Orléans - Saran - Gidy|intérieur|t|En entrant dans le bâtiment , à droite, face à la boutique PAUL, direction Paris|
+47.9775|2.7131|INSTITUT DE DEVELOPPEMENT DES ENTREPRENEURS - IDE|11 rue Nicephore Niepce|intérieur|f||
+47.9775|2.7359||633 Rue de Saint-Firmin-des-Vignes 45200 Amilly|intérieur|t||
+47.9776|2.7190|Ineo Reseaux Centre Atlantique - 9 rue Edouard Branly - A coté salle de réunion|9 rue Edouard Branly|intérieur|f|A coté salle de réunion - L au V 8h/12h 13h30/16h30|lun-ven 8 h-12 h et 13 h 30-16 h 30
+47.9789|2.7287|GIFI MONTARGIS Amilly|791 rue de l’Europe|intérieur|t|a l entrée du magasin|
+47.9789|2.7661|Foyer des Terres Blanches - 242 rue Lino Ventura - Hall d’entrée|242 rue Lino Ventura|intérieur|f|Hall d’entrée - 7j/7 24h/24|24 h sur 24
+47.9791|2.7296|Natureo Amilly - 850 rue de l'Europe - Au niveau des caisses|850 rue de l’Europe|intérieur|f|Au niveau des caisses - L au S 9h30/19h30|lun-sam 9 h 30-19 h 30
+47.9791|2.7338|AMILLY|70 Rue des Aubepines|intérieur|t|DAE à l'entrée du magasin|
+47.9818|2.7327|MNH ( MUTUELLE NATIONALE DES HOSPITALIERS )|331 Avenue d’Antibes|intérieur|f|L'APPAREIL SE SITUE AU RDC DU BATIMENT A|
+47.9823|2.7213|Gymnase des pellerins|4 Rue Maryse Bastié|intérieur|f||
+47.9826|1.5766|MAIRIE DE VEIGNE|17 place du Marechal Leclerc|intérieur|f||
+47.9836|2.6860|SALLE DE LISLEDON|Rue de la Surandière|intérieur|t||
+47.9843|2.7333|MNH|331 Avenue d’Antibes|intérieur|f|l'appareil se situe au bâtiment b|
+47.9843|2.7344|MNH (MUTUELLE NATIONALE DES HOSPITALIERS ) ACCUEIL|624 avenue d’Antibes|intérieur|f|L'APPAREIL SE SITUE AU BATIMENT C|
+47.9856|2.7354|Suez Eau France Nantes - 213 rue du Christ - RDC Accueil client|213 rue du Christ|intérieur|f|RDC Accueil client - L Me 8h30/12h 13h45/16h15 Ma J V 8h30/12h|lun 8 h 30-12 h et 13 h 45-16 h 15 ; mar 8 h 30-12 h ; mer 8 h 30-12 h et 13 h 45-16 h 15 ; jeu-ven 8 h 30-12 h
+47.9861|2.6937|PST45 - 73 rue Chambon - Salle courrier|73 rue Chambon|intérieur|f|Salle courrier - L au V 8h15/12h 13h30/17h15|lun-ven 8 h 15-12 h et 13 h 30-17 h 15
+47.9867|2.6949|STADE DE PLATEVILLE|67 Rue Chambon|intérieur|f||
+47.9868|2.0443|Mairie de Rebrechien - 38 place de l'Eglise - Salle Area Bacchi|38 place de l’Eglise|extérieur|t|Sur la façade - 7j/7 24h/24|24 h sur 24
+47.9875|2.4469|Mairie de Bellegarde - Avenue Nicolas Braque - Salle des Fêtes|10 Avenue Nicolas Braque|intérieur|f|Entrée salle des fêtes - selon événements 8h/22h|
+47.9880|2.4393||9 Les 4 vents|intérieur|t|Dans la salle de cours|
+47.9880|2.4393||9 Site lp agricole|intérieur|t|Entrée annexe dans le halls|
+47.9881|2.7099|MAISON DES ENFANT SDU CHAILTOIY|12 Rue Jodon|intérieur|f||
+47.9885|2.7128|Gymnase Daudet|17 Rue Alphonse Daudet|intérieur|f||
+47.9885|2.7163|ECOLE DU BUISSON|2 Rue René Grognet|intérieur|t||
+47.9886|2.7138|MAIRIE DE VILLEMANDEUR-SALLE DE BOXING ET JUDO|17 rue Alphonse Daudet|intérieur|f||
+47.9890|2.7097|CENTRE CULTUREL|10ter Rue Jodon|intérieur|t||
+47.9890|2.7174|MAISON DE SANTE|2 rue Maurice Prévost|intérieur|t||
+47.9891|2.4397||14 Rue des Pervenches|intérieur|f|DAE disponible sous appel du contact défini. Téléphone présent à l'accueil de l'|
+47.9891|2.7086|MAIRIE DE VILLEMANDEUR-ECOLE DES CATALPAS|15 bis rue Chaintreau|intérieur|f||
+47.9895|2.7103|MAIRIE DE VILLEMANDEUR-SALLE D'ARTS MARTIAUX|10 rue Jodon|intérieur|f||
+47.9897|2.0452|ECOLES DE REBRECHIEN|4 rue Marguerite de Guitaut|extérieur|t||24 h sur 24
+47.9897|2.0466|Mairie de Rebrechien - rue Marguerite de GUITAUT - Hall Salle Polyvalente/Gymnase|20 rue Marguerite de GUITAUT|intérieur|f|hall d'entrée du gymnase / salle polyvalente - Selon événements|
+47.9897|2.7110|MAIRIE DE VILLEMANDEUR-SALLE DE TENNIS|17 rue Alphonse Daudet|intérieur|f||
+47.9903|2.7120|centre de santé mandorais|35 Rue Alphonse Daudet|intérieur|f||
+47.9904|2.7104|MAIRIE|1bis Avenue de la Libération|intérieur|t||
+47.9905|2.4401||69 Rue de la Republique|intérieur|t||
+47.9905|2.7085|EGLISE|2 Rue Henri Chaintreau|intérieur|t||
+47.9908|2.7325|ATTILA GESTION|69 71-73 rue Andre Coquillet|intérieur|f||
+47.9910|2.4501|Mairie de Bellegarde - Avenue d'Havixbeck - Gymnase|3 Avenue d’Havixbeck|intérieur|f|Hall d'entrée gymnase - 7J/7 8h/22h|lun-dim 8 h-22 h
+47.9911|2.7097|EASY AUTO METRONOME|10b 10 avenue de la libération|intérieur|f|ACCUEIL|
+47.9911|2.7119|FITECO Montargis|3bis Avenue Henri Barbusse|intérieur|t||lun-jeu 8 h 30-12 h 30 et 14 h-17 h ; ven 8 h 30-12 h 30 et 14 h-16 h
+47.9913|1.8359|CC de La Beauce Loiretaine - Rue du stade - Gymnase de GIDY|2 Rue du stade|intérieur|f|gymnase - L au V 8h/17h|lun-ven 8 h-17 h
+47.9913|1.8360|CC de La Beauce Loiretaine - Rue du stade - Gymnase de GIDY|Rue du stade|intérieur|f|gymnase - selon évènements hors vacances scolaires|
+47.9916|2.7049|ADAPEI 45 Villemandeur - 12 rue de la Grimbonnerie - Foyer de la Grimbonnerie|12 rue de la Grimbonnerie|intérieur|f|Hall d’entrée - 7j/7 8h/20h|lun-dim 8 h-20 h
+47.9917|2.4432|Mairie de Bellegarde - 9 rue Chanoine Danton - Entrée centre culturel|9 rue Chanoine Danton|intérieur|f|Entrée centre culturel - L au V 9h/17h|lun-ven 9 h-17 h
+47.9927|2.7310|MOREAU INCENDIE|29 Rue Pierre et Marie Curie|intérieur|f|Entrer dans la cour puis dans le bâtiment principal. Le DAE se trouve sur une ét|
+47.9937|2.0798|Super U Loury|728 Avenue du Lion d’Or|intérieur|t|DAE situé à l'accueil du magasin|
+47.9938|2.7229||114quater Rue la Libération|intérieur|f|Hall d'entrée du bâtiment 7, accès bureaux de la compagnieœ|
+47.9940|2.5563|MAIRIE DE VILLEMOUTIERS - salle des fêtes|4 rue du Prieuré|extérieur|t|Extérieur côté parking de la salle polyvalente|24 h sur 24
+47.9944|2.0795|SUPER U LOURY|728 Avenue du Lion d’Or|intérieur|f||
+47.9946|2.7023|MAIRIE DE VILLEMANDEUR-SALLE DE PETANQUE|63/65 Rue du Stade|intérieur|f||
+47.9955|2.6804|ICT France - 100 rue des Camélias - ZI Arboria II|100 rue des Camélias|intérieur|f|Bâtiment Administratif - L au V 8h30-17h|lun-ven 8 h 30-17 h
+47.9955|2.6804|ICT France - 100 rue des Camélias - ZI Arboria II|100 rue des Camélias|intérieur|f|bâtiment B - 7j/7 24h/24|24 h sur 24
+47.9955|2.6804|ICT France - 100 rue des Camélias - ZI Arboria II|100 rue des Camélias|intérieur|f|bâtiment D - 7j/7 24h/24|24 h sur 24
+47.9956|2.6801|ICT France - 100 rue des Camélias - Z.I. Arboria II|100 rue des Camélias|intérieur|f|A l'infirmerie - 7j/7 24h/24|24 h sur 24
+47.9958|2.7230|AFPA MONTARGIS|88 avenue de Lattre de Tassigny|intérieur|f||
+47.9975|2.7410|EASY LIFE AVEC METRONOME|28 rue de la ghaussee|intérieur|t|Accueil|
+47.9976|2.4371|Mairie Quiers-sur-Bezonde|116 Rue de la Mairie|extérieur|t||24 h sur 24
+47.9978|2.7569|DAME MONTARGIS - 631 rue de la Cheminée Peynault - face à l'entrée|631 rue de la Cheminée Peynault|intérieur|f|face à l'entrée - L au V 8h30/16h|lun-ven 8 h 30-16 h
+47.9979|2.7734|médecine nucélaire|658a Rue des Bourgoins|intérieur|f|Entre dans le centre, passer les 2 portes en face de l'entrée, dans le couloir a|lun-ven 8 h-19 h
+47.9983|2.7441||10 1 place des beneditine|intérieur|t|Accueil|24 h sur 24
+47.9988|1.7809|Mairie de Bricy - 50 place de la Mairie - façade bâtiment mairie à proximité de la croix en bois|50 place de la Mairie|extérieur|t|façade bâtiment mairie à proximité de la croix en bois - 7J/7 24H/24|24 h sur 24
+47.9988|1.7809|Mairie de Bricy - Place de la Mairie - Façade mairie|50 Place de la Mairie|extérieur|t|Façade mairie - 24/7|
+47.9989|2.7716|Radiothérapie|658 Rue des Bourgoins|intérieur|f|A l'entrée du centre, aller sur la droite, passer devant la TV et ouvrir la port|lun 8 h-17 h 15 ; mar 8 h-17 h 30 ; mer-ven 8 h-18 h
+48.0002|2.7142||23 rue Léonard de Vinci|intérieur|t|logo|
+48.0006|2.7150||23 rue Léonard de Vinci|intérieur|t|Devant la loge|
+48.0011|2.7134||25 23 rue Léonard de vinci|intérieur|t|Internat|
+48.0011|2.7766|/ ITM|2066 rue du docteur Schweitzer|intérieur|f|A l'entrée du bâtiment|
+48.0014|2.7765|HS1|2057 2066 rue docteur schweitzer|intérieur|t|A l?accueil|
+48.0026|1.6317|Colas France Etab d'Orleans - 117 rue de la Mairie - Dans base de vie bungalow réfectoire|117 rue de la Mairie|intérieur|t|Dans base de vie bungalow réfectoire - L au V 8h/17h|lun-ven 8 h-17 h
+48.0034|2.7290||10 rue du Port|intérieur|f|Dans le bureau derri?re l'accueil visible depuis l'entr?e|
+48.0039|2.5451|GAMM VERT LADON|225 Rue du Moulin Routhion|intérieur|t||
+48.0039|2.7371||34 Avenue du Général de Gaulle|intérieur|t|Accueil|24 h sur 24
+48.0043|2.7436|Basic-Fit Montargis Avenue Louis Chautemps 4652|4 Avenue Louis Chautemps|intérieur|f||
+48.0043|2.9652|MAIRIE|10 Rue des Ecoles|extérieur|t||24 h sur 24
+48.0043|2.9653|Mairie de Chuelles|10 Rue des Ecoles|extérieur|t||24 h sur 24
+48.0047|2.7478|DAME MONTARGIS - 49 rue Jacques Frayer - Dans l'entrée du batiment|49 rue Jacques Frayer|intérieur|f|Dans l'entrée du batiment - L au V 16h/8h30|lun-ven 0 h-8 h 30 et 16 h-23 h 59
+48.0055|2.7459|DAME MONTARGIS - 30 rue Duchesne Rabier - dans l'entrée du batiment J bureau médical|30 rue Duchesne Rabier|intérieur|f|dans l'entrée du batiment J bureau médical - L au V 8h30/18h|lun-ven 8 h 30-18 h
+48.0059|2.7208|EASY AUTO METRONOME|9 Rue 23 août 1944|intérieur|t|Face a l'entrée|
+48.0067|2.7477||1 Rue Jacques frayer|intérieur|t|À droite en rentrant dans l?établissement à côté du panneau de l?entrée|
+48.0069|2.9669||345 Chemin des Comtois|intérieur|f|Accueil|lun-sam 7 h 30-17 h
+48.0110|2.7546|LEGT EN FORET - 45 avenue Louis Maurice Chautemps - Sous le préau, entre le bâtiment B et le restaurant scolaire|45 avenue Louis Maurice Chautemps|extérieur|t|Sous le préau, entre le bâtiment B et le restaurant scolaire - L au V 7h30/18h30|lun-ven 7 h 30-18 h 30
+48.0126|2.7395||6 Avenue du Général Leclerc 45120 Châlette-sur-Loing|intérieur|t||
+48.0150|2.7310|CMS Ambroise CROIZAT|2 Rue Marceau|intérieur|t|En haut des escaliers, dans le couloir de gauche sur la droite.|
+48.0191|2.3980|Mairie de Montliard|1 Route de Bellegarde|extérieur|t|Dans la cour de la Mairie et de la salle des fêtes sur le mur à gauche de l'entr|24 h sur 24
+48.0226|2.7309|CENTRE AQUATIQUE CLAUDE BLIN|4 Rue du Loing|intérieur|f|INFIRMERIE / BASSIN EN FONCTION DES ACTIVITES DE LA PISCINE|
+48.0228|2.7307|CENTRE AQUATIQUE CLAUDE BLIN|4 Rue du Loing|intérieur|f|ACCUEIL|lun 11 h 30-13 h 30 et 16 h 30-20 h ; mar 11 h 30-13 h 30 et 16 h 30-19 h ; mer 12 h-20 h ; jeu-ven 11 h 30-13 h 30 et 16 h 30-20 h ; sam 14 h-18 h ; dim 9 h-13 h
+48.0235|2.8982|Mairie de Thorailles|1 Le Bourg|extérieur|t|Situé devant la porte de la mairie|24 h sur 24
+48.0240|2.4447|Mairie de Fréville-du-Gâtinais|4 Place Louis Croum|extérieur|t|à côté du portillon sur le mur dans la cour de la salle des fêtes|24 h sur 24
+48.0253|2.2609|Institut de Physique du Globe Paris - Carrefour des 8 routes - Observatoire magnétique|1 Carrefour des 8 routes|intérieur|f|Hall d'entrée du batiment - 7j/7 24h/24|24 h sur 24
+48.0267|1.8764|VYV 3 Centre Val de Loire - 9 rue de la Gare - EHPAD Chevilly|9 rue de la Gare|intérieur|f|Accueil - 7j/7 24h/24|24 h sur 24
+48.0274|1.8713|CC de La Beauce Loiretaine - Rue du stade - Gymnase de chevilly|1 Rue du stade|intérieur|f|gymnase - 7j/7 +selon événements 8h/17h|lun-dim 8 h-17 h
+48.0275|1.8713|CC de La Beauce Loiretaine - Rue du stade - Gymnase de chevilly|1 Rue du stade|intérieur|f|gymnase - selon évènements hors vacances scolaires|
+48.0311|1.8718|CC de La Beauce Loiretaine - 6 rue de l’Hermitage - dans le bureau|6 rue de l’Hermitage|intérieur|f|dans le bureau - L au V selon présence|
+48.0384|3.0536|CC de la Clery du Betz et de l'Ouan - 38 rue des Ormes - hall d'entrée côté dojo|38 rue des Ormes|intérieur|f|hall d'entrée côté dojo - selon évènements|
+48.0394|3.0253|HS-1|230 Rue de la cave haute|intérieur|f||
+48.0401|1.9840|SALLE RIVE DU NAN|15 route d’Orleans|extérieur|t||24 h sur 24
+48.0405|2.0257|ABRI BUS DE BOUGY LEZ NEUVILLE|1 place des Marronniers|extérieur|t||24 h sur 24
+48.0405|3.0574|CC de la Clery du Betz et de l'Ouan - 31 31-33 place Armand Chesneau - Ruche Economique|31-33 place Armand Chesneau|intérieur|f|Situé au rez de chaussée, à proximité de l’ascenseur et de la cuisine - Ma au S |mar-sam 8 h 30-13 h et 14 h-19 h ; dim 9 h 30-12 h 30
+48.0408|2.7470|CEPOY - Vestiaire foot|16bis Rue de la Gare|extérieur|t||24 h sur 24
+48.0408|2.7470|Commune de CEPOY|11 Avenue du Château|extérieur|t||24 h sur 24
+48.0409|1.9807|ECOLE MATERNELLE|105 chemin du Grillon|extérieur|t||24 h sur 24
+48.0415|3.0226|Ets Yvon Boyer - 200 impasse des Artisans - Dans le réfectoire|200 impasse des Artisans|intérieur|f|Dans le réfectoire - L au V 8h/17h|lun-ven 8 h-17 h
+48.0418|3.0694|AGROM TRANSPORT|Rue de l’artisanat|intérieur|t|HALL D'ACCUEIL|lun-ven 9 h-18 h
+48.0427|2.6348|Brabant Chimie - Rue de la Gare - Brabant Chimie|15 Rue de la Gare|intérieur|f|Salle de réunion - L au V 8h/17h30|lun-ven 8 h-17 h 30
+48.0441|2.7365|CEPOY - SALLE CITE BAURET|15 Cité Bauret|extérieur|t||24 h sur 24
+48.0443|2.7405|Commune de CEPOY- ARRIERE MAIRIE|11 Avenue du Château|extérieur|t||24 h sur 24
+48.0444|2.7404|CEPOY - Mairie|Avenue du Château 45120 Cepoy|extérieur|t||24 h sur 24
+48.0455|1.6923|INTERMARCHE PATAY|3 Rue des Beaumonts|intérieur|t||
+48.0471|1.6933|EHPAD TRIANON|30 Rue Trianon|intérieur|f|Défibrillateur Semi Automatique|24 h sur 24
+48.0517|2.5368|EHPAD DE L'HOSTELLERIE DU CHATEAU|6 rue du Chateau|intérieur|f|L'APPAREIL SE SITUE DANS LE COULOIR|
+48.0532|1.6948|CC de La Beauce Loiretaine - Rue Pierre de Coubertin - Gymnase de PATAY|1 Rue Pierre de Coubertin|intérieur|f|hall d'entrée - selon évènements|
+48.0533|1.6955|CC de La Beauce Loiretaine - Rue Pierre de Coubertin - Bassin d'apprentissage|1 Rue Pierre de Coubertin|intérieur|f|bureau du maître nageur - L au V 8h30/16h45|lun-ven 8 h 30-16 h 45
+48.0533|1.6957|CC de La Beauce Loiretaine - Rue Pierre de Coubertin - Bassin d'apprentissage|1 Rue Pierre de Coubertin|intérieur|f|bureau du maître nageur - selon évènements hors vacances scolaire|
+48.0535|2.9628|MAIRIE DE CHANTECOQ|52 Rue de l’Alleaume|extérieur|t|à côté de la porte d'entrée de la Mairie|24 h sur 24
+48.0542|1.7924|CC de La Beauce Loiretaine - 345 chemin des Ouches - Hôtel communautaire|345 chemin des Ouches|intérieur|f|dans le hall d'entrée - L au V 8h30/16h45|lun-ven 8 h 30-16 h 45
+48.0545|1.7927|CC de La Beauce Loiretaine - 345 chemin des Ouches - Hôtel communautaire|345 chemin des Ouches|intérieur|f|dans le hall d'entrée - L au V 8h30/16h45|lun-ven 8 h 30-16 h 45
+48.0564|2.2956|CHAMBON LA FORET - Mairie|1 Rue du Sculpteur Oscar Roty|extérieur|t||24 h sur 24
+48.0572|2.2913|CHAMBON LA FORET - Salle des fêtes|1 Route de Rilly|intérieur|f||lun-ven 9 h-17 h
+48.0619|2.7155|Garderie Rue du bourg|12 Rue du Bourg|extérieur|t||24 h sur 24
+48.0632|2.0544|BASSIN D'APPRENTISSAGE FIXE|10 rue Just Roux|intérieur|f||
+48.0666|2.7414|SNCF Gare de Montargis|Avenue de la gare|intérieur|t||
+48.0673|2.1333|CHILLEURS AUX BOIS - GYMNASE|1 Rue du Gymnase|intérieur|f||lun-ven 9 h-17 h
+48.0678|2.4309|TRIBUNE FOOTBALL DE BEAUNE LA ROLANDE|21 Mail Sud|intérieur|f||
+48.0685|2.4195|Micro Controle Spectra Physics Beaune La Rolande - 7 rue des PLantes - MKS|7 rue des PLantes|intérieur|f|Restaurant - L au V 8h/17h sauf jours fériés|lun-ven 8 h-17 h
+48.0686|2.0490|BASSIN D'APPRENTISSAGE FIXE|10 rue Just Roux|intérieur|f||
+48.0686|2.4195|Micro Controle Spectra Physics Beaune La Rolande - 7 rue des PLantes - MKS|7 rue des PLantes|intérieur|f|Infirmerie - L au V 8h/17h sauf jours fériés|lun-ven 8 h-17 h
+48.0688|2.0653|Super U Neuville aux Bois|3 Rue des Selliers|intérieur|t||
+48.0688|2.4313|MAISON DE LA SANTE - BEAUNE LA ROLANDE|8 rue du Stade|intérieur|f||
+48.0691|2.4230|SARL LEBRUN|19 rue Diu Silo|intérieur|f||
+48.0694|2.4329|SALLE DU MAIL BEAUNE LA ROLANDE|14 Mail Est|intérieur|f||
+48.0696|2.4295|MAIRIE DE BEAUNE LA ROLANDE|8b Place de l’Hôtel de Ville|intérieur|f||
+48.0696|2.4359|GYMNASE DE BEAUNE LA ROLANDE|5 Rue des Ecoles|intérieur|f||
+48.0702|2.4309|PLACE DU MARCHE BEAUNE LA ROLANDE|16ter PLACE DU MARCHE|intérieur|f||
+48.0709|2.1335|CHILLEURS AUX BOIS - MAIRIE|40 Grande Rue|extérieur|t||24 h sur 24
+48.0710|2.5497|Corbeilles|3 Ruelle de la Motte|intérieur|t||lun 10 h-13 h et 14 h-19 h ; mar-ven 9 h-13 h et 14 h 30-19 h ; sam 9 h-13 h
+48.0717|2.1350|CHILLEURS AUS BOIS - Pharmacie|3 Place de Romand 45170 Chilleurs-aux-Bois|extérieur|t||24 h sur 24
+48.0719|2.1356|CHILLEURS AUX BOIS - EGLISE|6 Rue de l’Eglise|intérieur|f||lun-ven 9 h-17 h
+48.0719|2.5486|Bibliothèque|16 Rue de Beaune|extérieur|t||24 h sur 24
+48.0721|2.4355||7 rue des déportés|intérieur|f|Accès élèves|
+48.0729|2.4186|ESPACE CAMILLE SUTTIN|Rue des Grands Champs|intérieur|f||
+48.0735|2.5535||6 Rue des Ecoles|extérieur|t||24 h sur 24
+48.0737|2.3806|COMMUNE DE BATILLY EN GATINAIS|6 place de la Mairie|extérieur|t||24 h sur 24
+48.0751|2.5536|CC DES QUATRE VALLEES - Rue du Puis du Chiard - bassin piscine|16 Rue du Puis du Chiard|intérieur|f|bassin piscine - L au S 9h/19h|lun-sam 9 h-19 h
+48.0773|2.6290|Foyer CARNOT OUZOUER SUR LOIRE|147 Rue Henry MILLET|extérieur|t|Porte d'entrée principale du bâtiment|24 h sur 24
+48.0805|2.0489|Serma Technologies - 63 rue Saint Germain - Dans la partie bureau|63 rue Saint Germain|intérieur|f|Dans la partie bureau - L au V 8h30h-12h30/13h30-17h00|lun-ven 8 h 30-12 h 30 et 13 h 30-17 h
+48.0811|1.8533|ARTENAY|215 impasse des meuniers|intérieur|f||
+48.0816|1.8651||130 ZAC poupry|intérieur|t|A l'accueil|
+48.0841|1.8763|CC de La Beauce Loiretaine - 17 mail ouest - Gymnase de artenay|17 mail ouest|intérieur|f|hall d'entrée - 7j/7 8h30/16h45|lun-dim 8 h 30-16 h 45
+48.0841|2.4713|ENI-AGIP Beaune la Rolande - Aire du Loiret - A19 - derrière la caisse carburant|Aire du Loiret - A19|intérieur|t|derrière la caisse carburant - 7j/7 24h/24|24 h sur 24
+48.0842|1.8762|CC de La Beauce Loiretaine - 17 mail ouest - Gymnase de artenay|17 mail ouest|intérieur|f|hall d'entrée - selon évènements hors vacances scolaires|
+48.0858|1.9517|COMMUNE DE TRINAY|80 rue d’Artenay|extérieur|t||24 h sur 24
+48.0892|2.9789|Centre Intercommunal d'Action Sociale de la Clery Betz Ouanne - 1 impasse des Daciers - MARPA Sainte Rose|1 impasse des Daciers|intérieur|f|sur le mur du couloir, face au bureau - 7j/7 7h30/20h30|lun-dim 7 h 30-20 h 30
+48.0899|2.8084||68 Route de Griselles 45210 Ferrières-en-Gâtinais|intérieur|t||
+48.0903|2.7904|EPNAK|4 Place Saint-macé|intérieur|f||
+48.0931|2.8014||Rue de la croix poirier|intérieur|f|Au fond du magasin a coté de la poissonnerie.|
+48.0945|2.8059|SOCIETE STIF SARL|Rue Pierre Massenat Za du Bois Carre|intérieur|f||
+48.0960|2.8014|Comptoir Produits Chimique Entretien - Rue du Petit Crachis - ZI|3 Rue du Petit Crachis|intérieur|f|Accueil - L au J 8h/17h V 8h/16h|lun-jeu 8 h-17 h ; ven 8 h-16 h
+48.1016|2.2441|Bouzonville-aux-Bois - Mairie|6 Rue de la Jacquinerie|extérieur|t||24 h sur 24
+48.1032|2.6144|Mairie de Courtempierre - Rue de la Mairie - Le Bourg|1 Rue de la Mairie|extérieur|t|devant la mairie - 7J/7 24h/24|24 h sur 24
+48.1039|2.2419|+Plus ZOLL du Camping Le Clos Des Tourterelles|29 Rue des Rendillons|intérieur|f|Dans l'accueil du camping - ZOLL DAE Plus entièrement automatique - N° Série: X1|24 h sur 24
+48.1051|2.5960|MAIRIE DE SCEAUX DU GATINAIS|5 place de la Mairie|extérieur|t||24 h sur 24
+48.1065|2.6229|SICOGESP|1 place de la Mairie|intérieur|f||
+48.1074|2.0083|ECOLE|10 place du Marche|extérieur|t||24 h sur 24
+48.1077|2.0077|CHAMPART|30 place du Champart|extérieur|t||24 h sur 24
+48.1077|2.0084|POMPIERS|22 rue Fleurie|extérieur|t||24 h sur 24
+48.1116|1.9393||6 Rue du Stade|extérieur|t|à gauche du portail|24 h sur 24
+48.1182|2.1907|FM LOGISTIC ESCRENNES|1 Zac Saint Eutrope B7|intérieur|f||
+48.1209|2.1945|PAD|7 Rue de Beauce|intérieur|t||
+48.1211|2.1946||7 Rue de Beauce|intérieur|t||
+48.1224|2.7374||670 Route du Martroy|extérieur|t|Côté cour, au pignon du gîte|24 h sur 24
+48.1245|2.0668|Mairie de Crottes en Pithiverais|4 Rue de la Mairie|extérieur|t||
+48.1270|2.2479|MAISON FAMILIALE RURALE DU PITHIVERAIS|17 rue du Chateau|intérieur|f||
+48.1347|2.8607||2 Chemin des Fontaines|extérieur|t|sur la place de la mairie|24 h sur 24
+48.1398|2.7725|DORDIVES - MAISON DE L'ENFANCE|28 Rue de l’Ouche|extérieur|t||24 h sur 24
+48.1451|2.7679|DORDIVES - SALLE DES FETES|9 Rue de l’Eglise|extérieur|t||24 h sur 24
+48.1455|2.7665|DORDIVES - BIBLIOTHEQUE|14 Rue de la Capioterie|extérieur|t||24 h sur 24
+48.1470|2.9235|LE BIGNON MIRABEAU - EGLISE/ARRET BUS|23 Place Mirabeau|extérieur|t||24 h sur 24
+48.1556|2.2277||9 Route de la Garenne|intérieur|t|Agence|lun-ven 9 h-18 h
+48.1558|1.9294|COMMUNE DE TIVERNON - EGLISE|4 Pl du Chanoine Louis Pelissier|extérieur|t||24 h sur 24
+48.1577|2.2004|Guignesoleil|81 Rue des Noisetiers|intérieur|t|Le DAE est situé dans le batiment C (batiment en face de l'entrée), accroché sur|
+48.1630|2.1063|Mairie de Chatillon le roi|29 Rue du Château|extérieur|t||
+48.1678|2.0526|Bazoches HIRSCH|ZI de l’embarcadere|intérieur|f||lun-ven 9 h-17 h
+48.1691|2.0519|Bazoches ISOSSOL|Zi de l’Embarcadere|intérieur|f||lun-ven 9 h-17 h
+48.1704|2.2503|EASY D.S.A|3 10 Boulevard Beauvallet|intérieur|t|URGENCE|
+48.1704|2.2503|EASY SEMI AUTOMATIQUE|3 10 Boulevard Beauvallet|intérieur|t|IMAGERIE SCANNER|
+48.1704|2.2503|EASY SEMI AUTOMATIQUE|3 10 Boulevard Beauvallet|intérieur|t|RÉSIDENCE SAFRAN|
+48.1704|2.2568|SESSAD Pithiviers - 19 Faubourg du Gatinais - Hall accueil|19 Faubourg du Gatinais|intérieur|f|Hall accueil - L au V selon la présence du personnel|
+48.1705|2.2502|EASY D.S.A|3 10 Boulevard Beauvallet|intérieur|t|MEDECINE 3EME ETAGE|
+48.1705|2.2502|EASY D.S.A|3 10 Boulevard Beauvallet|intérieur|t|SSR 2EME ETAGE|
+48.1716|2.2665|Domaine de Chantaloup - 35 rue de Chantaloup - A droite porte salle du personnel|35 rue de Chantaloup|intérieur|f|A droite porte salle du personnel - 7j/7 24h/24|24 h sur 24
+48.1718|2.2557||17 Rue des hautes pâtures|intérieur|t|Derri?re les caisses|
+48.1724|2.2551|GIFI PITHIVIERS|1 Zac de Senives|intérieur|t|a l entrée du magasin|
+48.1734|2.2417||1 place de la gare|intérieur|t|Salle pédagogique|
+48.1819|2.1109|mairie de Greneville en Beauce|1 Place des Marronniers|extérieur|t||24 h sur 24
+48.1840|2.2571|IME Joinville - 13 rue de Moncharville - IME Joinville|13 rue de Moncharville|intérieur|f|Face bureau accueil - La u V 9h/16h|
+48.1856|2.2467|BEAUVALLET RESTAURATION|190 rue Raoul Follereau|intérieur|f||
+48.1858|2.2525|PST45 - 135 rue Louise Michel - ZAC de Senives|135 rue Louise Michel|intérieur|f|Réfectoire - L au V 8h15/12h 13h30/17h15|lun-ven 8 h 15-12 h et 13 h 30-17 h 15
+48.1870|2.3757|MAIRIE DE LA NEUVILLE SUR ESSONNE|20 rue du Mesnil|extérieur|t||24 h sur 24
+48.1885|2.2442|Centrakor Stores - 1 rue René Cassin - Zone industrielle et Commercial|1 rue René Cassin|intérieur|t|Caisse - L au S 9h30/19h D 10h/12h30 13h30/18h|lun-sam 9 h 30-19 h
+48.1888|2.2477|Decathlon Pithiviers|5 Rue René Cassin|intérieur|t|Ouverture magasin du lundi au samedi entre 09H30 et 19H00, le défibrillateur est|
+48.1889|2.2462|MAG4501 PITHIVIERS|Rue Rene Cassin|intérieur|t||
+48.1902|2.2468||5 Avenue du 11 Novembre 1918 45300 Pithiviers|intérieur|t||
+48.2007|2.4688|Maire de Puiseaux - Route de Chicago - Stade de Foot|36 Route de Chicago|extérieur|f|Façade buvette - Ma me J V Selon événements|
+48.2007|2.4712|Maire de Puiseaux - Route de Montargis - Terrain de Tennis|26 Route de Montargis|extérieur|f|Façade du club de tennis - 7J/7 24H/24|24 h sur 24
+48.2015|2.4594|Maire de Puiseaux - Route de Grangermont - Service Technique|9ter Route de Grangermont|intérieur|f|Armoire pharmacie atelier - L 8h12h M M J V 8h/12h 13h30/17h|lun 8 h-12 h ; mar-ven 8 h-12 h et 13 h 30-17 h
+48.2044|2.4737|Maire de Puiseaux - Place Saint-Jean - Bibliothèque|6 Place Saint-Jean|extérieur|t|Façade bibliothèque - 24h24 7j/7|24 h sur 24
+48.2050|2.4710|Maire de Puiseaux - 1 Place du Maltroi - Façade mairie|1 Place du Maltroi|extérieur|t|Façade mairie - 7j/7 24h/24|24 h sur 24
+48.2081|2.4676|Maire de Puiseaux - Rue Nieder Roden - Salle des fêtes - Entrée|7 Rue Nieder Roden|intérieur|t|Salle des fêtes - Entrée - Selon évènements|
+48.2088|2.1514|salle polyvalente Guigneville||extérieur|t||
+48.2098|2.0154||4 Av d arconville|intérieur|t|Dans le hall_x000D_ sur la gauche|
+48.2438|2.3924|Mairie Labrosse|16 Rue d’Augerville|extérieur|t||24 h sur 24
+48.2752|2.1071|Entrée usine historique|6 Route de Boissy le Girard|intérieur|t||
+48.2758|2.1108|Borne jaune||intérieur|f||
+48.2759|2.1074|Atelier vanille|19 Rue des Carpes|extérieur|t||
+48.2910|2.3996|SAS MALESHERBES DISTRIBUTION-CENTRE E.LECLERC|30 rue du Vauluizar|intérieur|f||
+48.2911|2.3996|SAS MALESHERBES DISTRIBUTION-CENTRE E.LECLERC|1 rue du Vauluizar|intérieur|f||
+48.2912|2.3990|YPOSKESI|26 rue Henri Desbrueres Bat 1|intérieur|f||
+48.2921|2.2076|power heart AED G3|7 Rue de l’Europe|intérieur|t||lun 9 h-18 h ; mar-ven 7 h-18 h
+48.2960|2.3929|PST45 - 27 avenue du Général Patton - Cuisine|27 avenue du Général Patton|intérieur|f|Cuisine - L au V 8h15/12h 13h30/17h15|lun-ven 8 h 15-12 h et 13 h 30-17 h 15
+48.2981|2.3863|Parexlanko U45|47 Avenue du General Patton|intérieur|t|DAE accessible au Bâtiment n°5 (Usine de production, face à l'entrée C). Possibi|
+48.3095|2.3219|Mairie Nangeville - Zoll|6 Rue Saint Martin des Tours|extérieur|t||24 h sur 24

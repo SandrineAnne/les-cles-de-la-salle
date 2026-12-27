@@ -1,0 +1,28 @@
+# Une même salle connue sous deux noms, vérifiée à l’œil (même rue, même nom) : code|nom gardé|nom réuni|nouveau nom. Le début du nom suffit. Dans le doute, deux salles restent séparées.
+45026|Salle des fêtes|Salle des fêtes de Bazoches|
+45145|Salle René|Salle Polyvalente|
+45035|Grande salle|Salle des fêtes|
+45046|Salle polyvalente|Salle polyvalente et socio|
+45051|Salle polyvalente|Salle polyvalente de Bray|
+45053|Centre socio culturel Pierre|Centre socio culturel|
+45055|Salle des fêtes Lucien|Salle des fêtes|
+45063|Salle polyvalente|Salle des Fêtes|
+45067|Centre associatif et culturel – |Centre associatif et culturel|Centre associatif et culturel de la Groue
+45092|Salle polyvalente|Salle polyvalente Chevillon|
+45109|Salle polyvalente Emile|Salle des Fêtes|
+45155|Salle des fêtes Palissy|Salle des fêtes|Salle des fêtes Bernard-Palissy
+45169|Salle des fêtes jean|Salle des fêtes|Salle des fêtes Jean Zay
+45179|Salle des Arts Doux|Salle polyvalente- La Lisotte|Salle des Arts Doux (La Lisotte)
+45203|Salle des fêtes Alain|Salle des fêtes|
+45212|Salle André|salle polyvalente|
+45227|Salle polyvalente Francis|Salle polyvalente|
+45235|Salle des Fêtes Fran|Salle Francois Rabelais|
+45247|Salle polyvalente Jean Corbin|Salle Jean Corbin|
+45252|Espace de Gaulle|Salle polyvalente|
+45252|Groupement|Groupement|Centre social Camille Claudel
+45254|Salle Lucien|Salle polyvalente|
+45274|Espace Pierre-Lanson|Espace Pierre Lanson|
+45282|Salle des fêtes|Salle des fêtes / m|
+45293|salle polyvalente|Salle des fetes|
+45310|Salle culturelle, grande|Salle culturelle|
+45308|Centre culturel des|Centre culturel|

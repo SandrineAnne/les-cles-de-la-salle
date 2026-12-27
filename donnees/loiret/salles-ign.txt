@@ -1,0 +1,119 @@
+# Bâtiments « salle polyvalente » de la BD Topo de l’IGN, décembre 2026 : code|nom|latitude|longitude. Utilisés seulement là où aucune salle n’est connue.
+45009|Salle du Champart|48.1073|2.0073
+45019|Salle polyvalente|47.8886|1.6271
+45020|Salle la Grange|47.8435|1.6514
+45020|Salle polyvalente|47.8431|1.6523
+45024|Salle Polyvalente Gérard Dumard|47.8122|1.6737
+45025|Salle polyvalente|48.1659|2.0424
+45030|Salle du Parville|48.0679|2.4323
+45033|Salle polyvalente|48.1497|2.4455
+45034|Espace de la Caillaudière|47.9225|2.0148
+45035|Salle polyvalente|48.0359|2.3801
+45037|Salle polyvalente|48.2563|1.9831
+45042|Salle polyvalente|47.8182|2.4059
+45045|Salle polyvalente|48.0953|2.2864
+45046|Salle polyvalente|47.9800|1.7836
+45049|Salle polyvalente|47.8506|2.3773
+45050|Salle polyvalente|48.1165|2.3651
+45051|Salle polyvalente|47.8283|2.3701
+45055|Salle Polyvalente Lucien Perdereau|48.0005|1.7798
+45055|Salle le Temple|47.9992|1.7794
+45058|Salle Marcelline|48.0592|1.9175
+45058|Salle polyvalente|48.0603|1.9149
+45062|Salle Louise Dubel|47.9857|1.8839
+45062|Salle Polyvalente l’Orée des Marronniers|47.9849|1.8816
+45065|Salle polyvalente|48.2616|2.2745
+45068|Salle de Vésine|48.0179|2.7155
+45068|Salle du Château Blanc|48.0027|2.7197
+45068|Salle polyvalente|48.0065|2.7084
+45081|Salle polyvalente|47.9288|1.5841
+45082|Espace Florian|47.8672|2.2201
+45089|Espace George Sand|47.9006|2.0234
+45093|Salle polyvalente|48.0275|1.8712
+45098|Espace Loire|47.8157|1.7536
+45099|Salle polyvalente|48.0100|1.7385
+45103|Salle du Colombier|48.0736|2.5537
+45103|Salle du Gâtinais|48.0712|2.5503
+45103|Salle du Pont de l’Arche|48.0737|2.5481
+45104|Salle polyvalente|48.0455|2.6983
+45109|Salle polyvalente|47.9294|1.6630
+45116|Salle polyvalente|47.8282|1.5745
+45122|Salle polyvalente|47.7626|2.5261
+45123|Salle polyvalente|47.8572|2.0996
+45127|Salle polyvalente|48.1450|2.7676
+45130|Salle polyvalente|47.7979|1.7157
+45134|Salle polyvalente|47.9483|1.6207
+45142|Salle polyvalente|47.9261|2.1422
+45145|Salle René Larcheron|48.0942|2.7907
+45145|Salle de l’Abbaye|48.0902|2.7896
+45146|Espace Madeleine Sologne|47.7213|1.9333
+45155|Salle B.Palissy|47.6860|2.6269
+45161|Salle polyvalente|48.0797|2.8286
+45166|Salle polyvalente|48.0183|1.7950
+45173|Salle Berry|47.8653|2.1236
+45173|Salle polyvalente|47.8657|2.1210
+45178|Salle du Tivoli|48.0041|2.5352
+45179|la Lisotte|47.7645|1.6916
+45182|Salle polyvalente|47.6832|1.7811
+45187|Salle Blanche de Castille|47.8846|2.5119
+45188|Salle polyvalente|47.9983|2.0853
+45191|Centre Marcel Girard|48.2935|2.4142
+45191|Salle Georges Morel|48.2934|2.4149
+45195|Salle polyvalente|48.1039|2.1885
+45196|Salle des Garennes|47.8455|1.7951
+45199|Salle polyvalente|47.8974|2.9540
+45203|Salle des Fêtes|47.8254|1.6973
+45212|Salle polyvalente|47.9071|2.8009
+45222|Salle Lilian Rolfe|48.1095|2.7569
+45222|Salle Maurice et Jeanne Verdier|48.1094|2.7570
+45222|Salle polyvalente|48.1091|2.7548
+45224|Salle polyvalente|48.0683|2.0490
+45227|Salle Polyvalente Francis Ragu|47.7133|2.5863
+45228|Salle Jacques Poisson|48.0223|2.3273
+45234|Salle polyvalente|47.8344|1.9318
+45240|Salle Yvonne et Jean Lesecq|48.2110|2.0164
+45240|Salle polyvalente|48.2110|2.0172
+45241|l’Espace Oratorien|47.8319|2.1791
+45248|Salle Communale Yves Carreau|48.0479|1.6942
+45248|Salle polyvalente|48.0477|1.6964
+45252|Salle polyvalente|48.1767|2.2528
+45253|Salle polyvalente|48.1645|2.2033
+45258|Salle polyvalente|48.2078|2.4672
+45259|Salle polyvalente|47.9996|2.4368
+45261|Salle polyvalente|47.9873|2.0454
+45261|Salle polyvalente|47.9900|2.0467
+45262|Salle polyvalente|48.0588|1.7319
+45269|Salle François Villon|47.8603|1.7540
+45270|Espace Robert Souesme|47.8118|2.3096
+45272|Salle Polyvalente|47.8320|1.9637
+45273|Salle Polyvalente des Fontaines|47.8713|2.1269
+45275|Salle polyvalente|47.9669|2.9102
+45284|Salle polyvalente|47.9123|1.9723
+45289|Salle Rive du Nan|48.0401|1.9841
+45289|Salle polyvalente|48.0409|1.9842
+45290|Salle polyvalente|47.8563|2.2664
+45290|Salle polyvalente|47.8591|2.2773
+45293|Salle polyvalente|47.9913|2.6183
+45296|Salle polyvalente|47.9997|1.7035
+45297|Salle polyvalente|47.7752|2.3711
+45298|Espace Léo Lagrange|47.8846|1.8728
+45299|Salle polyvalente|47.9805|1.6806
+45300|Salle polyvalente|47.8461|2.0356
+45302|Salle des Fêtes|47.9507|1.8752
+45307|Salle polyvalente|48.0664|2.8942
+45309|Salle polyvalente|47.6789|2.1472
+45310|Salle Culturelle|48.2936|2.2095
+45310|Salle polyvalente|48.2950|2.2022
+45311|Salle polyvalente|47.8348|2.2255
+45313|Salle Olivier Thomas|48.0538|1.7912
+45313|Salle polyvalente|48.0537|1.7918
+45326|Salle polyvalente|48.0025|1.6313
+45327|Salle polyvalente|47.9746|2.1017
+45331|Salle polyvalente|47.7122|2.2105
+45333|Salle polyvalente|47.9531|2.0530
+45337|Salle polyvalente|48.0097|1.5517
+45341|Salle polyvalente|48.0440|1.6501
+45344|Salle polyvalente|47.8015|1.5976
+45345|Salle polyvalente|47.9460|2.6906
+45346|Salle Pasteur|47.9395|2.2661
+45346|Salle polyvalente|47.9413|2.2633

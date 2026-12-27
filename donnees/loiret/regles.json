@@ -1,0 +1,66 @@
+[
+ {
+  "dep": "45",
+  "sujet": "Buvette : heure de fermeture",
+  "regle": "Une buvette temporaire ferme à 1 h du matin, dans toutes les communes du Loiret.",
+  "faire": "Écrire cette heure dans l’arrêté qui autorise la buvette.",
+  "texte": "Arrêté préfectoral du 22 mars 2023, article 1er",
+  "lien": "https://www.loiret.gouv.fr/sites/default/files/contenu/telechargement/67748/531857/file/AP%20fixant%20horaires%20ouverture-fermeture%20d%C3%A9bits%20de%20boissons_22-03-2023.pdf"
+ },
+ {
+  "dep": "45",
+  "sujet": "Fête d’association, noce ou banquet qui dure",
+  "regle": "Le maire peut autoriser une fermeture tardive, jusqu’à 5 h du matin, au cas par cas.",
+  "faire": "Demander l’avis de la gendarmerie ou de la police, puis prendre un arrêté pour cette seule date.",
+  "texte": "Arrêté préfectoral du 22 mars 2023, article 9",
+  "lien": "https://www.loiret.gouv.fr/sites/default/files/contenu/telechargement/67748/531857/file/AP%20fixant%20horaires%20ouverture-fermeture%20d%C3%A9bits%20de%20boissons_22-03-2023.pdf"
+ },
+ {
+  "dep": "45",
+  "sujet": "Foire, fête locale ou spectacle d’un soir",
+  "regle": "Le maire peut autoriser une ouverture jusqu’à 3 h du matin, dix jours par an au plus.",
+  "faire": "Demander l’avis de la gendarmerie ou de la police, puis prendre un arrêté motivé.",
+  "texte": "Arrêté préfectoral du 22 mars 2023, article 8",
+  "lien": "https://www.loiret.gouv.fr/sites/default/files/contenu/telechargement/67748/531857/file/AP%20fixant%20horaires%20ouverture-fermeture%20d%C3%A9bits%20de%20boissons_22-03-2023.pdf"
+ },
+ {
+  "dep": "45",
+  "sujet": "Nuits sans heure de fermeture",
+  "regle": "Nuits du 24 au 25 décembre, du 31 décembre au 1er janvier, du 21 au 22 juin, du 13 au 14 et du 14 au 15 juillet.",
+  "faire": "Aucune autorisation spéciale à prendre pour l’horaire. Le bruit reste à surveiller.",
+  "texte": "Arrêté préfectoral du 22 mars 2023, article 3",
+  "lien": "https://www.loiret.gouv.fr/sites/default/files/contenu/telechargement/67748/531857/file/AP%20fixant%20horaires%20ouverture-fermeture%20d%C3%A9bits%20de%20boissons_22-03-2023.pdf"
+ },
+ {
+  "dep": "45",
+  "sujet": "Bruit de voisinage",
+  "regle": "Un bruit qui gêne par sa durée, sa répétition ou son intensité est interdit, de jour comme de nuit.",
+  "faire": "Rappeler la règle dans la convention. Le maire peut prendre un arrêté plus strict.",
+  "texte": "Arrêté préfectoral du 1er mars 1999 sur les bruits de voisinage",
+  "lien": "https://www.loiret.gouv.fr/actions-de-letat/environnement-eau-chasse-peche/nuisances-sonores/bruit-de-voisinage"
+ },
+ {
+  "dep": "45",
+  "sujet": "Visite de la commission de sécurité",
+  "regle": "Salle polyvalente ou des fêtes : tous les 3 ans en 1re, 2e et 3e catégorie, tous les 5 ans en 4e. Pas de visite périodique en 5e catégorie sans couchage.",
+  "faire": "Vérifier la date du dernier avis et préparer le registre de sécurité.",
+  "texte": "Guide de la préfecture pour les maires, juillet 2026, fiche 1.4",
+  "lien": "https://www.loiret.gouv.fr/sites/default/files/contenu/telechargement/81536/623701/file/PREF45_PUB_GUIDE-MAIRES-ERP_20260716.pdf"
+ },
+ {
+  "dep": "45",
+  "sujet": "Gymnase ou école pour une fête",
+  "regle": "Une salle utilisée pour autre chose que son activité habituelle demande un dossier « GN 6 », en mairie deux mois avant.",
+  "faire": "Transmettre le dossier au secrétariat de la commission de sécurité, puis décider d’après son avis.",
+  "texte": "Guide de la préfecture pour les maires, juillet 2026, fiche 1.6",
+  "lien": "https://www.loiret.gouv.fr/sites/default/files/contenu/telechargement/81536/623701/file/PREF45_PUB_GUIDE-MAIRES-ERP_20260716.pdf"
+ },
+ {
+  "dep": "45",
+  "sujet": "Ouvrir ou fermer une salle",
+  "regle": "La préfecture fournit un modèle d’arrêté d’ouverture et un modèle d’arrêté de fermeture.",
+  "faire": "Télécharger les deux modèles sur le site de la préfecture.",
+  "texte": "Préfecture du Loiret, page du 17 juillet 2026",
+  "lien": "https://www.loiret.gouv.fr/actions-de-letat/securite-et-risques/securite-civile-risques-et-protection-des-populations/les-etablissements-recevant-du-public-erp/guide-lusage-des-maires"
+ }
+]

@@ -1,0 +1,601 @@
+{
+ "dep": {
+  "01": [
+   "Ain",
+   "Lyon",
+   "Lyon"
+  ],
+  "02": [
+   "Aisne",
+   "Amiens",
+   "Amiens"
+  ],
+  "03": [
+   "Allier",
+   "Clermont-Ferrand",
+   "Clermont-Ferrand"
+  ],
+  "04": [
+   "Alpes-de-Haute-Provence",
+   "Marseille",
+   "Aix-Marseille"
+  ],
+  "05": [
+   "Hautes-Alpes",
+   "Marseille",
+   "Aix-Marseille"
+  ],
+  "06": [
+   "Alpes-Maritimes",
+   "Nice",
+   "Nice"
+  ],
+  "07": [
+   "Ardèche",
+   "Lyon",
+   "Grenoble"
+  ],
+  "08": [
+   "Ardennes",
+   "Châlons-en-Champagne",
+   "Reims"
+  ],
+  "09": [
+   "Ariège",
+   "Toulouse",
+   "Toulouse"
+  ],
+  "10": [
+   "Aube",
+   "Châlons-en-Champagne",
+   "Reims"
+  ],
+  "11": [
+   "Aude",
+   "Montpellier",
+   "Montpellier"
+  ],
+  "12": [
+   "Aveyron",
+   "Toulouse",
+   "Toulouse"
+  ],
+  "13": [
+   "Bouches-du-Rhône",
+   "Marseille",
+   "Aix-Marseille"
+  ],
+  "14": [
+   "Calvados",
+   "Caen",
+   "Normandie"
+  ],
+  "15": [
+   "Cantal",
+   "Clermont-Ferrand",
+   "Clermont-Ferrand"
+  ],
+  "16": [
+   "Charente",
+   "Poitiers",
+   "Poitiers"
+  ],
+  "17": [
+   "Charente-Maritime",
+   "Poitiers",
+   "Poitiers"
+  ],
+  "18": [
+   "Cher",
+   "Orléans",
+   "Orléans-Tours"
+  ],
+  "19": [
+   "Corrèze",
+   "Limoges",
+   "Limoges"
+  ],
+  "21": [
+   "Côte-d'Or",
+   "Dijon",
+   "Dijon"
+  ],
+  "22": [
+   "Côtes-d'Armor",
+   "Rennes",
+   "Rennes"
+  ],
+  "23": [
+   "Creuse",
+   "Limoges",
+   "Limoges"
+  ],
+  "24": [
+   "Dordogne",
+   "Bordeaux",
+   "Bordeaux"
+  ],
+  "25": [
+   "Doubs",
+   "Besançon",
+   "Besançon"
+  ],
+  "26": [
+   "Drôme",
+   "Grenoble",
+   "Grenoble"
+  ],
+  "27": [
+   "Eure",
+   "Rouen",
+   "Normandie"
+  ],
+  "28": [
+   "Eure-et-Loir",
+   "Orléans",
+   "Orléans-Tours"
+  ],
+  "29": [
+   "Finistère",
+   "Rennes",
+   "Rennes"
+  ],
+  "2A": [
+   "Corse-du-Sud",
+   "Bastia",
+   "Corse"
+  ],
+  "2B": [
+   "Haute-Corse",
+   "Bastia",
+   "Corse"
+  ],
+  "30": [
+   "Gard",
+   "Nîmes",
+   "Montpellier"
+  ],
+  "31": [
+   "Haute-Garonne",
+   "Toulouse",
+   "Toulouse"
+  ],
+  "32": [
+   "Gers",
+   "Pau",
+   "Toulouse"
+  ],
+  "33": [
+   "Gironde",
+   "Bordeaux",
+   "Bordeaux"
+  ],
+  "34": [
+   "Hérault",
+   "Montpellier",
+   "Montpellier"
+  ],
+  "35": [
+   "Ille-et-Vilaine",
+   "Rennes",
+   "Rennes"
+  ],
+  "36": [
+   "Indre",
+   "Limoges",
+   "Orléans-Tours"
+  ],
+  "37": [
+   "Indre-et-Loire",
+   "Orléans",
+   "Orléans-Tours"
+  ],
+  "38": [
+   "Isère",
+   "Grenoble",
+   "Grenoble"
+  ],
+  "39": [
+   "Jura",
+   "Besançon",
+   "Besançon"
+  ],
+  "40": [
+   "Landes",
+   "Pau",
+   "Bordeaux"
+  ],
+  "41": [
+   "Loir-et-Cher",
+   "Orléans",
+   "Orléans-Tours"
+  ],
+  "42": [
+   "Loire",
+   "Lyon",
+   "Lyon"
+  ],
+  "43": [
+   "Haute-Loire",
+   "Clermont-Ferrand",
+   "Clermont-Ferrand"
+  ],
+  "44": [
+   "Loire-Atlantique",
+   "Nantes",
+   "Nantes"
+  ],
+  "45": [
+   "Loiret",
+   "Orléans",
+   "Orléans-Tours"
+  ],
+  "46": [
+   "Lot",
+   "Toulouse",
+   "Toulouse"
+  ],
+  "47": [
+   "Lot-et-Garonne",
+   "Bordeaux",
+   "Bordeaux"
+  ],
+  "48": [
+   "Lozère",
+   "Nîmes",
+   "Montpellier"
+  ],
+  "49": [
+   "Maine-et-Loire",
+   "Nantes",
+   "Nantes"
+  ],
+  "50": [
+   "Manche",
+   "Caen",
+   "Normandie"
+  ],
+  "51": [
+   "Marne",
+   "Châlons-en-Champagne",
+   "Reims"
+  ],
+  "52": [
+   "Haute-Marne",
+   "Châlons-en-Champagne",
+   "Reims"
+  ],
+  "53": [
+   "Mayenne",
+   "Nantes",
+   "Nantes"
+  ],
+  "54": [
+   "Meurthe-et-Moselle",
+   "Nancy",
+   "Nancy-Metz"
+  ],
+  "55": [
+   "Meuse",
+   "Nancy",
+   "Nancy-Metz"
+  ],
+  "56": [
+   "Morbihan",
+   "Rennes",
+   "Rennes"
+  ],
+  "57": [
+   "Moselle",
+   "Strasbourg",
+   "Nancy-Metz"
+  ],
+  "58": [
+   "Nièvre",
+   "Dijon",
+   "Dijon"
+  ],
+  "59": [
+   "Nord",
+   "Lille",
+   "Lille"
+  ],
+  "60": [
+   "Oise",
+   "Amiens",
+   "Amiens"
+  ],
+  "61": [
+   "Orne",
+   "Caen",
+   "Normandie"
+  ],
+  "62": [
+   "Pas-de-Calais",
+   "Lille",
+   "Lille"
+  ],
+  "63": [
+   "Puy-de-Dôme",
+   "Clermont-Ferrand",
+   "Clermont-Ferrand"
+  ],
+  "64": [
+   "Pyrénées-Atlantiques",
+   "Pau",
+   "Bordeaux"
+  ],
+  "65": [
+   "Hautes-Pyrénées",
+   "Pau",
+   "Toulouse"
+  ],
+  "66": [
+   "Pyrénées-Orientales",
+   "Montpellier",
+   "Montpellier"
+  ],
+  "67": [
+   "Bas-Rhin",
+   "Strasbourg",
+   "Strasbourg"
+  ],
+  "68": [
+   "Haut-Rhin",
+   "Strasbourg",
+   "Strasbourg"
+  ],
+  "69": [
+   "Rhône",
+   "Lyon",
+   "Lyon"
+  ],
+  "70": [
+   "Haute-Saône",
+   "Besançon",
+   "Besançon"
+  ],
+  "71": [
+   "Saône-et-Loire",
+   "Dijon",
+   "Dijon"
+  ],
+  "72": [
+   "Sarthe",
+   "Nantes",
+   "Nantes"
+  ],
+  "73": [
+   "Savoie",
+   "Grenoble",
+   "Grenoble"
+  ],
+  "74": [
+   "Haute-Savoie",
+   "Grenoble",
+   "Grenoble"
+  ],
+  "75": [
+   "Paris",
+   "Paris",
+   "Paris"
+  ],
+  "76": [
+   "Seine-Maritime",
+   "Rouen",
+   "Normandie"
+  ],
+  "77": [
+   "Seine-et-Marne",
+   "Melun",
+   "Créteil"
+  ],
+  "78": [
+   "Yvelines",
+   "Versailles",
+   "Versailles"
+  ],
+  "79": [
+   "Deux-Sèvres",
+   "Poitiers",
+   "Poitiers"
+  ],
+  "80": [
+   "Somme",
+   "Amiens",
+   "Amiens"
+  ],
+  "81": [
+   "Tarn",
+   "Toulouse",
+   "Toulouse"
+  ],
+  "82": [
+   "Tarn-et-Garonne",
+   "Toulouse",
+   "Toulouse"
+  ],
+  "83": [
+   "Var",
+   "Toulon",
+   "Nice"
+  ],
+  "84": [
+   "Vaucluse",
+   "Nîmes",
+   "Aix-Marseille"
+  ],
+  "85": [
+   "Vendée",
+   "Nantes",
+   "Nantes"
+  ],
+  "86": [
+   "Vienne",
+   "Poitiers",
+   "Poitiers"
+  ],
+  "87": [
+   "Haute-Vienne",
+   "Limoges",
+   "Limoges"
+  ],
+  "88": [
+   "Vosges",
+   "Nancy",
+   "Nancy-Metz"
+  ],
+  "89": [
+   "Yonne",
+   "Dijon",
+   "Dijon"
+  ],
+  "90": [
+   "Territoire de Belfort",
+   "Besançon",
+   "Besançon"
+  ],
+  "91": [
+   "Essonne",
+   "Versailles",
+   "Versailles"
+  ],
+  "92": [
+   "Hauts-de-Seine",
+   "Cergy-Pontoise",
+   "Versailles"
+  ],
+  "93": [
+   "Seine-Saint-Denis",
+   "Montreuil",
+   "Créteil"
+  ],
+  "94": [
+   "Val-de-Marne",
+   "Melun",
+   "Créteil"
+  ],
+  "95": [
+   "Val-d'Oise",
+   "Cergy-Pontoise",
+   "Versailles"
+  ],
+  "971": [
+   "Guadeloupe",
+   "Basse-Terre",
+   "Guadeloupe"
+  ],
+  "972": [
+   "Martinique",
+   "Schœlcher",
+   "Martinique"
+  ],
+  "973": [
+   "Guyane",
+   "Cayenne",
+   "Guyane"
+  ],
+  "974": [
+   "La Réunion",
+   "Saint-Denis",
+   "Réunion"
+  ],
+  "976": [
+   "Mayotte",
+   "Mamoudzou",
+   "Mayotte"
+  ]
+ },
+ "vac": "Aix-Marseille\tVacances de Noël\t2026-12-19\t2027-01-04\nAix-Marseille\tVacances d'Hiver\t2027-02-20\t2027-03-08\nAix-Marseille\tVacances de Printemps\t2027-04-17\t2027-05-03\nAix-Marseille\tVacances d'Été\t2027-07-03\t2027-09-02\nAix-Marseille\tVacances de la Toussaint\t2027-10-23\t2027-11-08\nAix-Marseille\tVacances de Noël\t2027-12-18\t2028-01-03\nAix-Marseille\tVacances d'Hiver\t2028-02-05\t2028-02-21\nAix-Marseille\tVacances de Printemps\t2028-04-08\t2028-04-24\nAmiens\tVacances de Noël\t2026-12-19\t2027-01-04\nAmiens\tVacances d'Hiver\t2027-02-20\t2027-03-08\nAmiens\tVacances de Printemps\t2027-04-17\t2027-05-03\nAmiens\tVacances d'Été\t2027-07-03\t2027-09-02\nAmiens\tVacances de la Toussaint\t2027-10-23\t2027-11-08\nAmiens\tVacances de Noël\t2027-12-18\t2028-01-03\nAmiens\tVacances d'Hiver\t2028-02-05\t2028-02-21\nAmiens\tVacances de Printemps\t2028-04-08\t2028-04-24\nBesançon\tVacances de Noël\t2026-12-19\t2027-01-04\nBesançon\tVacances d'Hiver\t2027-02-13\t2027-03-01\nBesançon\tVacances de Printemps\t2027-04-10\t2027-04-26\nBesançon\tVacances d'Été\t2027-07-03\t2027-09-02\nBesançon\tVacances de la Toussaint\t2027-10-23\t2027-11-08\nBesançon\tVacances de Noël\t2027-12-18\t2028-01-03\nBesançon\tVacances d'Hiver\t2028-02-19\t2028-03-06\nBesançon\tVacances de Printemps\t2028-04-22\t2028-05-09\nBordeaux\tVacances de Noël\t2026-12-19\t2027-01-04\nBordeaux\tVacances d'Hiver\t2027-02-13\t2027-03-01\nBordeaux\tVacances de Printemps\t2027-04-10\t2027-04-26\nBordeaux\tVacances d'Été\t2027-07-03\t2027-09-02\nBordeaux\tVacances de la Toussaint\t2027-10-23\t2027-11-08\nBordeaux\tVacances de Noël\t2027-12-18\t2028-01-03\nBordeaux\tVacances d'Hiver\t2028-02-19\t2028-03-06\nBordeaux\tVacances de Printemps\t2028-04-22\t2028-05-09\nClermont-Ferrand\tVacances de Noël\t2026-12-19\t2027-01-04\nClermont-Ferrand\tVacances d'Hiver\t2027-02-13\t2027-03-01\nClermont-Ferrand\tVacances de Printemps\t2027-04-10\t2027-04-26\nClermont-Ferrand\tVacances d'Été\t2027-07-03\t2027-09-02\nClermont-Ferrand\tVacances de la Toussaint\t2027-10-23\t2027-11-08\nClermont-Ferrand\tVacances de Noël\t2027-12-18\t2028-01-03\nClermont-Ferrand\tVacances d'Hiver\t2028-02-19\t2028-03-06\nClermont-Ferrand\tVacances de Printemps\t2028-04-22\t2028-05-09\nCorse\tVacances de Noël\t2026-12-19\t2027-01-04\nCorse\tVacances d'Hiver\t2027-02-13\t2027-03-01\nCorse\tVacances de Printemps\t2027-04-10\t2027-04-26\nCréteil\tVacances de Noël\t2026-12-19\t2027-01-04\nCréteil\tVacances d'Hiver\t2027-02-06\t2027-02-22\nCréteil\tVacances de Printemps\t2027-04-03\t2027-04-19\nCréteil\tVacances d'Été\t2027-07-03\t2027-09-02\nCréteil\tVacances de la Toussaint\t2027-10-23\t2027-11-08\nCréteil\tVacances de Noël\t2027-12-18\t2028-01-03\nCréteil\tVacances d'Hiver\t2028-02-12\t2028-02-28\nCréteil\tVacances de Printemps\t2028-04-15\t2028-05-02\nDijon\tVacances de Noël\t2026-12-19\t2027-01-04\nDijon\tVacances d'Hiver\t2027-02-13\t2027-03-01\nDijon\tVacances de Printemps\t2027-04-10\t2027-04-26\nDijon\tVacances d'Été\t2027-07-03\t2027-09-02\nDijon\tVacances de la Toussaint\t2027-10-23\t2027-11-08\nDijon\tVacances de Noël\t2027-12-18\t2028-01-03\nDijon\tVacances d'Hiver\t2028-02-19\t2028-03-06\nDijon\tVacances de Printemps\t2028-04-22\t2028-05-09\nGrenoble\tVacances de Noël\t2026-12-19\t2027-01-04\nGrenoble\tVacances d'Hiver\t2027-02-13\t2027-03-01\nGrenoble\tVacances de Printemps\t2027-04-10\t2027-04-26\nGrenoble\tVacances d'Été\t2027-07-03\t2027-09-02\nGrenoble\tVacances de la Toussaint\t2027-10-23\t2027-11-08\nGrenoble\tVacances de Noël\t2027-12-18\t2028-01-03\nGrenoble\tVacances d'Hiver\t2028-02-19\t2028-03-06\nGrenoble\tVacances de Printemps\t2028-04-22\t2028-05-09\nGuadeloupe\tVacances de Noël\t2026-12-19\t2027-01-04\nGuadeloupe\tVacances de Carnaval\t2027-02-06\t2027-02-22\nGuadeloupe\tVacances de Pâques\t2027-03-25\t2027-04-12\nGuyane\tVacances de Noël\t2026-12-19\t2027-01-04\nGuyane\tVacances de Carnaval\t2027-02-06\t2027-02-18\nGuyane\tVacances de Pâques\t2027-03-25\t2027-04-12\nLille\tVacances de Noël\t2026-12-19\t2027-01-04\nLille\tVacances d'Hiver\t2027-02-20\t2027-03-08\nLille\tVacances de Printemps\t2027-04-17\t2027-05-03\nLille\tVacances d'Été\t2027-07-03\t2027-09-02\nLille\tVacances de la Toussaint\t2027-10-23\t2027-11-08\nLille\tVacances de Noël\t2027-12-18\t2028-01-03\nLille\tVacances d'Hiver\t2028-02-05\t2028-02-21\nLille\tVacances de Printemps\t2028-04-08\t2028-04-24\nLimoges\tVacances de Noël\t2026-12-19\t2027-01-04\nLimoges\tVacances d'Hiver\t2027-02-13\t2027-03-01\nLimoges\tVacances de Printemps\t2027-04-10\t2027-04-26\nLimoges\tVacances d'Été\t2027-07-03\t2027-09-02\nLimoges\tVacances de la Toussaint\t2027-10-23\t2027-11-08\nLimoges\tVacances de Noël\t2027-12-18\t2028-01-03\nLimoges\tVacances d'Hiver\t2028-02-19\t2028-03-06\nLimoges\tVacances de Printemps\t2028-04-22\t2028-05-09\nLyon\tVacances de Noël\t2026-12-19\t2027-01-04\nLyon\tVacances d'Hiver\t2027-02-13\t2027-03-01\nLyon\tVacances de Printemps\t2027-04-10\t2027-04-26\nLyon\tVacances d'Été\t2027-07-03\t2027-09-02\nLyon\tVacances de la Toussaint\t2027-10-23\t2027-11-08\nLyon\tVacances de Noël\t2027-12-18\t2028-01-03\nLyon\tVacances d'Hiver\t2028-02-19\t2028-03-06\nLyon\tVacances de Printemps\t2028-04-22\t2028-05-09\nMartinique\tVacances de Noël\t2026-12-19\t2027-01-04\nMartinique\tVacances de Carnaval\t2027-02-06\t2027-02-22\nMartinique\tVacances de Pâques\t2027-03-24\t2027-04-01\nMayotte\tVacances de Noël\t2026-12-12\t2027-01-11\nMayotte\tVacances de Carnaval\t2027-02-20\t2027-03-08\nMayotte\tVacances de Printemps\t2027-04-30\t2027-05-18\nMayotte\tVacances d'Été\t2027-07-10\t2027-08-23\nMayotte\tVacances de la Toussaint\t2027-10-09\t2027-10-25\nMayotte\tVacances de Noël\t2027-12-11\t2028-01-10\nMayotte\tVacances de Carnaval\t2028-02-19\t2028-03-06\nMayotte\tVacances de Printemps\t2028-04-29\t2028-05-15\nMayotte\tVacances d'Été\t2028-07-08\t2028-08-21\nMayotte\tVacances de la Toussaint\t2028-10-07\t2028-10-23\nMayotte\tVacances de Noël\t2028-12-09\t2029-01-08\nMayotte\tVacances de Carnaval\t2029-02-17\t2029-03-05\nMayotte\tVacances de Printemps\t2029-04-28\t2029-05-14\nMontpellier\tVacances de Noël\t2026-12-19\t2027-01-04\nMontpellier\tVacances d'Hiver\t2027-02-06\t2027-02-22\nMontpellier\tVacances de Printemps\t2027-04-03\t2027-04-19\nMontpellier\tVacances d'Été\t2027-07-03\t2027-09-02\nMontpellier\tVacances de la Toussaint\t2027-10-23\t2027-11-08\nMontpellier\tVacances de Noël\t2027-12-18\t2028-01-03\nMontpellier\tVacances d'Hiver\t2028-02-12\t2028-02-28\nMontpellier\tVacances de Printemps\t2028-04-15\t2028-05-02\nNancy-Metz\tVacances de Noël\t2026-12-19\t2027-01-04\nNancy-Metz\tVacances d'Hiver\t2027-02-20\t2027-03-08\nNancy-Metz\tVacances de Printemps\t2027-04-17\t2027-05-03\nNancy-Metz\tVacances d'Été\t2027-07-03\t2027-09-02\nNancy-Metz\tVacances de la Toussaint\t2027-10-23\t2027-11-08\nNancy-Metz\tVacances de Noël\t2027-12-18\t2028-01-03\nNancy-Metz\tVacances d'Hiver\t2028-02-05\t2028-02-21\nNancy-Metz\tVacances de Printemps\t2028-04-08\t2028-04-24\nNantes\tVacances de Noël\t2026-12-19\t2027-01-04\nNantes\tVacances d'Hiver\t2027-02-20\t2027-03-08\nNantes\tVacances de Printemps\t2027-04-17\t2027-05-03\nNantes\tVacances d'Été\t2027-07-03\t2027-09-02\nNantes\tVacances de la Toussaint\t2027-10-23\t2027-11-08\nNantes\tVacances de Noël\t2027-12-18\t2028-01-03\nNantes\tVacances d'Hiver\t2028-02-05\t2028-02-21\nNantes\tVacances de Printemps\t2028-04-08\t2028-04-24\nNice\tVacances de Noël\t2026-12-19\t2027-01-04\nNice\tVacances d'Hiver\t2027-02-20\t2027-03-08\nNice\tVacances de Printemps\t2027-04-17\t2027-05-03\nNice\tVacances d'Été\t2027-07-03\t2027-09-02\nNice\tVacances de la Toussaint\t2027-10-23\t2027-11-08\nNice\tVacances de Noël\t2027-12-18\t2028-01-03\nNice\tVacances d'Hiver\t2028-02-05\t2028-02-21\nNice\tVacances de Printemps\t2028-04-08\t2028-04-24\nNormandie\tVacances de Noël\t2026-12-19\t2027-01-04\nNormandie\tVacances d'Hiver\t2027-02-20\t2027-03-08\nNormandie\tVacances de Printemps\t2027-04-17\t2027-05-03\nNormandie\tVacances d'Été\t2027-07-03\t2027-09-02\nNormandie\tVacances de la Toussaint\t2027-10-23\t2027-11-08\nNormandie\tVacances de Noël\t2027-12-18\t2028-01-03\nNormandie\tVacances d'Hiver\t2028-02-05\t2028-02-21\nNormandie\tVacances de Printemps\t2028-04-08\t2028-04-24\nOrléans-Tours\tVacances de Noël\t2026-12-19\t2027-01-04\nOrléans-Tours\tVacances d'Hiver\t2027-02-20\t2027-03-08\nOrléans-Tours\tVacances de Printemps\t2027-04-17\t2027-05-03\nOrléans-Tours\tVacances d'Été\t2027-07-03\t2027-09-02\nOrléans-Tours\tVacances de la Toussaint\t2027-10-23\t2027-11-08\nOrléans-Tours\tVacances de Noël\t2027-12-18\t2028-01-03\nOrléans-Tours\tVacances d'Hiver\t2028-02-05\t2028-02-21\nOrléans-Tours\tVacances de Printemps\t2028-04-08\t2028-04-24\nParis\tVacances de Noël\t2026-12-19\t2027-01-04\nParis\tVacances d'Hiver\t2027-02-06\t2027-02-22\nParis\tVacances de Printemps\t2027-04-03\t2027-04-19\nParis\tVacances d'Été\t2027-07-03\t2027-09-02\nParis\tVacances de la Toussaint\t2027-10-23\t2027-11-08\nParis\tVacances de Noël\t2027-12-18\t2028-01-03\nParis\tVacances d'Hiver\t2028-02-12\t2028-02-28\nParis\tVacances de Printemps\t2028-04-15\t2028-05-02\nPoitiers\tVacances de Noël\t2026-12-19\t2027-01-04\nPoitiers\tVacances d'Hiver\t2027-02-13\t2027-03-01\nPoitiers\tVacances de Printemps\t2027-04-10\t2027-04-26\nPoitiers\tVacances d'Été\t2027-07-03\t2027-09-02\nPoitiers\tVacances de la Toussaint\t2027-10-23\t2027-11-08\nPoitiers\tVacances de Noël\t2027-12-18\t2028-01-03\nPoitiers\tVacances d'Hiver\t2028-02-19\t2028-03-06\nPoitiers\tVacances de Printemps\t2028-04-22\t2028-05-09\nReims\tVacances de Noël\t2026-12-19\t2027-01-04\nReims\tVacances d'Hiver\t2027-02-20\t2027-03-08\nReims\tVacances de Printemps\t2027-04-17\t2027-05-03\nReims\tVacances d'Été\t2027-07-03\t2027-09-02\nReims\tVacances de la Toussaint\t2027-10-23\t2027-11-08\nReims\tVacances de Noël\t2027-12-18\t2028-01-03\nReims\tVacances d'Hiver\t2028-02-05\t2028-02-21\nReims\tVacances de Printemps\t2028-04-08\t2028-04-24\nRennes\tVacances de Noël\t2026-12-19\t2027-01-04\nRennes\tVacances d'Hiver\t2027-02-20\t2027-03-08\nRennes\tVacances de Printemps\t2027-04-17\t2027-05-03\nRennes\tVacances d'Été\t2027-07-03\t2027-09-02\nRennes\tVacances de la Toussaint\t2027-10-23\t2027-11-08\nRennes\tVacances de Noël\t2027-12-18\t2028-01-03\nRennes\tVacances d'Hiver\t2028-02-05\t2028-02-21\nRennes\tVacances de Printemps\t2028-04-08\t2028-04-24\nRéunion\tVacances d'Été austral\t2026-12-19\t2027-02-01\nRéunion\tVacances après 3ème période\t2027-03-16\t2027-03-30\nRéunion\tVacances après 4ème période\t2027-05-05\t2027-05-19\nStrasbourg\tVacances de Noël\t2026-12-19\t2027-01-04\nStrasbourg\tVacances d'Hiver\t2027-02-20\t2027-03-08\nStrasbourg\tVacances de Printemps\t2027-04-17\t2027-05-03\nStrasbourg\tVacances d'Été\t2027-07-03\t2027-09-02\nStrasbourg\tVacances de la Toussaint\t2027-10-23\t2027-11-08\nStrasbourg\tVacances de Noël\t2027-12-18\t2028-01-03\nStrasbourg\tVacances d'Hiver\t2028-02-05\t2028-02-21\nStrasbourg\tVacances de Printemps\t2028-04-08\t2028-04-24\nToulouse\tVacances de Noël\t2026-12-19\t2027-01-04\nToulouse\tVacances d'Hiver\t2027-02-06\t2027-02-22\nToulouse\tVacances de Printemps\t2027-04-03\t2027-04-19\nToulouse\tVacances d'Été\t2027-07-03\t2027-09-02\nToulouse\tVacances de la Toussaint\t2027-10-23\t2027-11-08\nToulouse\tVacances de Noël\t2027-12-18\t2028-01-03\nToulouse\tVacances d'Hiver\t2028-02-12\t2028-02-28\nToulouse\tVacances de Printemps\t2028-04-15\t2028-05-02\nVersailles\tVacances de Noël\t2026-12-19\t2027-01-04\nVersailles\tVacances d'Hiver\t2027-02-06\t2027-02-22\nVersailles\tVacances de Printemps\t2027-04-03\t2027-04-19\nVersailles\tVacances d'Été\t2027-07-03\t2027-09-02\nVersailles\tVacances de la Toussaint\t2027-10-23\t2027-11-08\nVersailles\tVacances de Noël\t2027-12-18\t2028-01-03\nVersailles\tVacances d'Hiver\t2028-02-12\t2028-02-28\nVersailles\tVacances de Printemps\t2028-04-15\t2028-05-02",
+ "es": 30538,
+ "esCommunes": 14388,
+ "vote": 9509,
+ "acceslibre": 3276,
+ "enrichies": 1910,
+ "daeFrance": 167167,
+ "dae": 78707,
+ "sallesDae": 26620,
+ "services": 9607,
+ "comptablesMultiples": 20137,
+ "associations": 25319,
+ "communes": 34875,
+ "salles": 42863,
+ "avecSalle": 18242,
+ "geo": 33930,
+ "acces": 28225,
+ "lu": "2026-12-27",
+ "sources": [
+  [
+   "Recensement des équipements sportifs (Data ES)",
+   "Ministère des Sports",
+   "Licence Ouverte 2.0",
+   "2026-12-27",
+   "Salles : nom, adresse, surface, catégorie de sécurité, accessibilité, coordonnées, année, chauffage",
+   "https://equipements.sports.gouv.fr"
+  ],
+  [
+   "Bureaux de vote et adresses du répertoire électoral",
+   "Insee",
+   "Licence Ouverte 2.0",
+   "2026-12-27",
+   "Salles qui servent de bureau de vote, liste de 2023",
+   "https://www.data.gouv.fr/datasets/bureaux-de-vote-et-adresses-de-leurs-electeurs"
+  ],
+  [
+   "Acceslibre",
+   "Ministère chargé de la Transition écologique",
+   "Licence Ouverte 2.0",
+   "2026-12-27",
+   "Accessibilité des salles : stationnement, entrée, sanitaires",
+   "https://acceslibre.beta.gouv.fr"
+  ],
+  [
+   "Géo’DAE, base nationale des défibrillateurs",
+   "Ministère de la Santé",
+   "Licence Ouverte 2.0",
+   "2026-12-27",
+   "Défibrillateur le plus proche de chaque salle",
+   "https://geodae.atlasante.fr"
+  ],
+  [
+   "Annuaire de l’administration",
+   "Direction de l’information légale et administrative (DILA)",
+   "Licence Ouverte 2.0",
+   "2026-12-27",
+   "Mairie, comptable public, préfecture, police municipale, pompiers, tribunal : téléphone, courriel, horaires",
+   "https://lannuaire.service-public.gouv.fr"
+  ],
+  [
+   "Compétence territoriale gendarmerie et police nationales",
+   "Ministère de l’Intérieur",
+   "Licence Ouverte 2.0",
+   "2026-12-27",
+   "Brigade ou commissariat compétent dans la commune, horaires des brigades",
+   "https://www.data.gouv.fr/datasets/competence-territoriale-gendarmerie-et-police-nationales"
+  ],
+  [
+   "Découpage administratif",
+   "Insee, IGN, Direction interministérielle du numérique",
+   "Licence Ouverte 2.0",
+   "2026-12-27",
+   "Population, intercommunalité, centre de la commune",
+   "https://geo.api.gouv.fr"
+  ],
+  [
+   "Calendrier scolaire",
+   "Ministère de l’Éducation nationale",
+   "Licence Ouverte 2.0",
+   "2026-12-27",
+   "Vacances de la zone",
+   "https://data.education.gouv.fr"
+  ],
+  [
+   "Répertoire national des associations",
+   "Ministère de l’Intérieur",
+   "Licence Ouverte 2.0",
+   "2026-12-27",
+   "Noms des associations, pour le Loiret seulement",
+   "https://www.data.gouv.fr/datasets/repertoire-national-des-associations"
+  ]
+ ]
+}

@@ -1,0 +1,152 @@
+# Les prix relevés sur les sites des mairies du Loiret, une salle par ligne. Un prix qui n’est pas ici n’est jamais deviné.
+# Chaque mois, robot/tarifs.py relit chaque page : un prix qui n’y figure plus est retiré de l’outil et signalé, en attendant une relecture.
+# Une page a changé ? Corriger la ligne ici, puis enregistrer : le site se refait tout seul.
+# Plusieurs adresses, séparées par une espace, quand les prix sont répartis : la première est celle que l’outil affiche.
+# Une adresse précédée de « ! » est une image ou un ancien fichier Excel : le robot vérifie seulement qu’elle répond, une personne relit.
+# Un prix calculé s’écrit avec son calcul : « 310=250+60 » affiche 310 € et fait vérifier 250 et 60 sur la page.
+# code|page lue|salle|places|m2|habitant 1 jour|habitant 2 jours ou week-end|extérieur 1 jour|extérieur 2 jours ou week-end|associations|garantie|valable|à savoir
+45001|http://www.adon.fr/tarifs|Salle polyvalente|||80|125|160|250|||Depuis le 01/12/2017|Chauffage 60 € d’octobre à avril
+45005|https://www.andonville.fr/salles/salle-gilbert-genty/|Salle Gilbert-Genty|||175|300|300|550||500 €|Lu en décembre 2026|Chauffage 60 € d’octobre à avril
+45009|https://www.ascheres.fr/salle-du-champart-location-salle-45-loiret|Salle du Champart||||580||1240||1 600 €|Lu en décembre 2026|Prix d’été. D’octobre à avril : 690 € et 1 570 €
+45014|https://www.aulnay-la-riviere.fr/location-salle-aulnay-la-riviere-45 https://www.aulnay-la-riviere.fr/userfile/documents/FICHE%20RESERVATION%20SALLE%20DES%20AULNES%20%28004%29%202.pdf|Salle des Aulnes|110||||||Gratuit pour les associations de la commune|1 000 €, extérieurs 1 500 €|2026|Deux documents de la mairie donnent des tarifs différents : demander en mairie
+45020|https://www.lebardon.fr/location-de-salles/|Salle polyvalente|300|||||||||
+45020|https://www.lebardon.fr/location-de-salles/|La Grange|80|||||||||
+45024|https://www.commune-baule.fr/au-quotidien/location-de-salles|Espace Gérard-Dumard|300|||424||954||1 000 €|Délibération du 11/05/2023|Prix d’été. De novembre à mars : 530 € et 1 060 €. Journée en plus : 106 à 212 €
+45029|https://www.beaulieu-sur-loire.fr/fr/rb/2404989/locations-de-salle-1|Salle des fêtes|80|||||||||
+45031|https://www.bellegarde-45.fr/la-mairie/les-services-municipaux/location-de-salle|Salle des fêtes||||570||940||1 000 €|Lu en décembre 2026|Prix par mariage ou manifestation. Réunion ou exposition : 200 € et 280 €. Chauffage 170 €, nettoyage 300 €. Habitants de l’ancien canton
+45031|https://www.bellegarde-45.fr/la-mairie/les-services-municipaux/location-de-salle|Salle de l’Amitié|||100||150|||1 000 €|Lu en décembre 2026|Prix d’une réunion à la journée. Autre manifestation : 150 € et 220 €. Chauffage 60 €, nettoyage 50 €
+45034|https://boignysurbionne.fr/salle-du-patio/|Salle du Patio|||300|450|750|1200|100 € la journée|1 000 €|Lu en décembre 2026|Fêtes de famille réservées aux habitants
+45035|https://www.boiscommun.fr/vie-pratique/location-de-salles/|Petite salle||100||200||330||400 € et 200 € pour le ménage|Lu en décembre 2026|Prix d’été. D’octobre à avril : 290 € et 430 €
+45035|https://www.boiscommun.fr/vie-pratique/location-de-salles/|Grande salle||500||315||520||700 € et 300 € pour le ménage|Lu en décembre 2026|Prix d’été. D’octobre à avril : 400 € et 665 €
+45035|https://www.boiscommun.fr/vie-pratique/location-de-salles/|Salle de Chemault||||130||270||360 € et 100 € pour le ménage|Lu en décembre 2026|Prix d’été. D’octobre à avril : 225 € et 360 €
+45036|https://www.boismorand.fr/commune/salles-communales/|Salle polyvalente|199||||||||2026|199 personnes debout, 120 assises. Rénovée en octobre 2026
+45040|https://www.bonny-sur-loire.fr/mairie/vos-demarches/location-de-salle|Salle polyvalente, grande salle et salle 1|||247|391|||||Lu en décembre 2026|Prix d’été, sans distinction d’habitant sur la page. De novembre à avril : 369 € et 610 €
+45046|https://boulaylesbarres.fr/salle-polyvalente/|Salle polyvalente|232|||||||||
+45051|https://mairiebraysaintaignan.fr/louer-une-salle/|Salle polyvalente||||520||870||1 000 €|2026|La page ne précise pas la durée
+45051|https://mairiebraysaintaignan.fr/louer-une-salle/|Salle Chaîneau||||300||460||600 €|2026|La page ne précise pas la durée
+45051|https://mairiebraysaintaignan.fr/louer-une-salle/|Salle des fêtes de Saint-Aignan||||300||460||700 €|2026|La page ne précise pas la durée
+45053|https://www.villedebriare.fr/culture-fetes/les-salles-municipales/|Salle Marcel-Gaime|120|||250||500|||Délibération 2023-70|Chauffage 40 € par jour d’octobre à mai
+45053|https://www.villedebriare.fr/culture-fetes/les-salles-municipales/|Salle Jean-Jaurès|160|||500||1000|||Délibération 2023-70|Cuisine en plus : 48 € et 70 €
+45055|https://bricy.fr/location-dune-salle-municipale/|Salle des fêtes Lucien-Perdereau|150|190|230|335|600|900||500 €, extérieurs 700 €|Lu en décembre 2026|Chauffage au relevé
+45056|https://www.bromeilles.fr/commune/vie-de-ma-commune/la-salle-polyvalente-7674|Salle polyvalente||||120||230||350 € et 75 € pour le ménage|Lu en décembre 2026|Prix pour 48 heures
+45058|https://bucyleroi.org/wp-content/uploads/2021/08/location-sdf-commun-juin-2021.pdf|Salle polyvalente||||150||300|||Contrat de juin 2021|Énergie en plus
+45060|https://www.labussiere45.fr/location-salle|Salle polyvalente|120||166|249|351|529|||2027|Prix sans la cuisine. Avec : 243 €, 368 €, 513 € et 768 €
+45061|https://www.ville-cepoy.fr/location-de-salle/|Salle de l’Isle|250|||1000||2500|200 €, une gratuité par an|1 500 €|2027|1 500 € pour les habitants de l’agglomération montargoise
+45061|https://www.ville-cepoy.fr/location-de-salle/|Salle Jonquille|55|||300||400|||Lu en décembre 2026|
+45062|https://www.ville-cercottes.fr/salle-polyvalente-route-de-gidy https://www.ville-cercottes.fr/wp-content/uploads/2025/08/3.B-2025-REGLEMENT-salle-LOree-Tarif-en-vigueur-au-01-09-2025.pdf|Salle de l’Orée des Marronniers|||300|800|550|1900||1 700 € et 700 € pour le ménage|Depuis le 01/09/2025|Deux jours : samedi et dimanche. Deux jours en semaine : 600 € et 1 900 €
+45062|https://www.ville-cercottes.fr/wp-content/uploads/2025/08/2.AB-REGLEMENT-SALLE-DUBEL-MAJ-Octobre24-.pdf|Salle Louise-Dubel|||120|190|280|460||300 € et 150 € pour le ménage|Délibération du 03/10/2024|
+45087|https://chatillon-sur-loire.com/mairie/salles-municipales/|Salle polyvalente du centre socio-culturel||200|||||Gratuit pour les associations de la commune|||
+45091|https://www.mairie-chevannes45.fr/userfile/documents/CONVENTION%20D%E2%80%99UTILISATION%20DE%20LA%20SALLE%20DES%20FETES%20-%20CHEVANNES%20%282%29.pdf|Salle des fêtes|80|||230||||1 000 € et 150 € pour le ménage|Délibération du 22/10/2026|Réservée aux habitants. Avec la vaisselle : 260 €
+45093|https://www.chevilly.fr/salle-des-fetes-chevilly|Salle des fêtes|299|300||450||||1 000 €|Depuis le 01/09/2025|Réservée aux habitants et aux associations de la commune
+45093|https://www.chevilly.fr/salles-municipales-chevilly-45|Salle du 60 rue de Paris|99|122||250||||1 000 €|Depuis le 01/09/2025|Réservée aux habitants
+45093|https://www.chevilly.fr/salles-municipales-chevilly-45|Salle des Chapelles|49||||||||Depuis le 01/09/2025|Réservée aux habitants
+45096|https://www.leschoux45.fr/ma-commune/tarifs-municipaux/|Salle polyvalente|||150|||||1 000 €|Lu en décembre 2026|Jour en plus : 50 €
+45098|https://www.clery-saint-andre.com/salle-municipale|Espace Loire|250||486|486|755|755||500 €|Lu en décembre 2026|Même prix pour une journée ou un week-end. Chauffage 74 € d’octobre à mars
+45102|https://www.conflans-sur-loing.fr/fr/rr/513372/14471/salle-communale-polyvalente-maurice-saillant|Salle Maurice-Saillant|50|||||||||
+45103|http://www.corbeillesengatinais.fr/la-mairie/2017-07-06-16-40-47/la-location-des-salles|Salle du Gâtinais|112|127|170|245|265|350||152 €|Délibération du 03/12/2025|Prix d’été. D’octobre à avril : 205 €, 320 €, 300 € et 420 €
+45103|http://www.corbeillesengatinais.fr/la-mairie/2017-07-06-16-40-47/la-location-des-salles|Salle du Colombier|40|60|105|135|165|185||152 €|Délibération du 03/12/2025|Prix d’été. D’octobre à avril : 135 €, 195 €, 185 € et 245 €
+45107|https://mairiedecoudroy.fr/wp-content/uploads/2025/05/tarification-_SDF.pdf|Salle Maryse-Bastié|||120|240|150|340||1 000 €|Délibération 2025-2|Électricité en plus : 25 à 80 €
+45113|https://courtemaux.fr/vie-pratique/salle-communale/|Salle communale||||200||300||500 €|Lu en décembre 2026|
+45118|https://www.crottes-teillay.fr/accueil/locations-et-tarifs-divers/|Salle de réunion|||120||||||2023|Réservée aux habitants. D’octobre à avril : 150 €
+45121|https://dammariesurloing.fr/vivre-a-dammarie/salle-polyvalente/|Salle polyvalente|200|||||||500 € et 100 € pour le ménage|Lu en décembre 2026|140 personnes pour un repas
+45123|https://darvoy.fr/vivre-a-darvoy/mon-quotidien/je-loue-une-salle-ou-du-materiel/|Salle des fêtes||||500||1100|Extérieures : 600 €|1 000 € et 300 € pour le ménage|Lu en décembre 2026|Prix d’été. Du 15 octobre au 15 avril : 700 € et 1 300 €
+45129|https://douchy-montcorbon.fr/fr/rr/2109174/21933/salle-des-fetes-de-la-commune-deleguee-de-montcorbon|Salle des fêtes de Montcorbon|||160|253|160|385|152 € le week-end||2026|Prix d’été. D’octobre à avril : 200 €, 345 €, 200 € et 487 €
+45130|https://mairie-dry.fr/fr/rb/623001/salle-des-fetes-9|Salle des fêtes||||300||600||500 €|2024|Chauffage 70 € en hiver
+45131|https://www.echilleuses.fr/ma-commune/vie-de-ma-commune/salle-polyvalente-et-salle-annexe-7484|Salle polyvalente|90||100|200|150|300||500 € et 100 € pour le ménage|Lu en décembre 2026|
+45131|https://www.echilleuses.fr/echilleuses/fichiers/contrat-de-location-salle-annexe_1.pdf|Salle annexe|20||50|75||||500 € et 100 € pour le ménage|Lu en décembre 2026|Réservée aux habitants
+45136|https://commune-ervauville.fr/fr/rb/1630462/location-de-la-salle-polyvalente-3|Salle polyvalente||||360||580||500 €|2026|
+45142|https://www.mairie-fayauxloges.fr/la-mairie-et-vous/demarches-administratives/salle-des-fetes|Salle polyvalente|320|840|463|694|999|1500|174 € la journée|1 500 € et 344 € pour le ménage|Lu en décembre 2026|Week-end complet : 810 € et 1 746 €. Chauffage 109 € par jour
+45148|https://www.mairie-fontenaysurloing.fr/articles/salle-des-fetes/ !https://www.mairie-fontenaysurloing.fr/wp-content/uploads/sites/30/2026/12/Tarifs-LOCATION-SDF-au-1er-janvier-2027.xls|Salle des fêtes|||150|230|250|400||500 €|2027|Prix d’été, sans la cuisine. Avec : 230 €, 360 €, 330 € et 530 €. En hiver : 180 €, 290 €, 280 € et 460 €
+45150|https://www.frevilledugatinais.fr/vie-pratique/location-de-la-salle-des-fetes-8951|Salle des fêtes|100|115||200||350|Gratuit pour une réunion|500 € et 200 € pour le ménage|Délibération du 10/12/2024|
+45153|https://germigny-des-pres.fr/location-de-salles/|Foyer rural|100|||350||590|Gratuit|780 € et 70 € pour le ménage|Lu en décembre 2026|
+45154|https://www.gidy.fr/fr/rr/1639302/salles-municipales-63|Salle du Gideum|200|||||||||
+45154|https://www.gidy.fr/fr/rr/1639302/salles-municipales-63|Salle de Malvoviers|100|||||||||
+45159|https://www.grangermont.fr/ma-commune/vie-de-ma-commune/salle-polyvalente-9481|Salle polyvalente|70||120|175|190|275||650 € et 100 € pour le ménage|Lu en décembre 2026|Prix d’été. En hiver : 160 €, 235 €, 230 € et 335 €. Extérieurs parrainés par un habitant
+45164|https://mairie-guilly.com/wp-content/uploads/sites/7/2026/11/SALLE-DES-FETES-location-contrat-2027.pdf|Salle des fêtes|||250|310=250+60|340|400=340+60||700 €|2027|Deux jours : le prix d’un jour, plus 60 €
+45173|https://www.jargeau.fr/reservation-de-salles/|Salle polyvalente|331||366|612|727|935|Gratuit pour les associations de la commune|500 €|2026|331 personnes debout, 220 assises. Dès le vendredi : 725 € et 1 142 €
+45173|https://www.jargeau.fr/reservation-de-salles/|Salle Berry 1|51||161||295||Gratuit pour les associations de la commune|500 €|2026|51 personnes debout, 30 assises
+45175|https://www.jouy-le-potier.fr/location-de-salle/|Salle de La Fraternelle|100||300|500|||Une gratuité par an|Égale au prix|Lu en décembre 2026|Réservée aux habitants
+45175|https://www.jouy-le-potier.fr/location-de-salle/|Centre de loisirs|110||600|800|750|1000|Une gratuité par an|Égale au prix|Lu en décembre 2026|Hors vacances scolaires
+45179|https://www.laillyenval.fr/vivre-à-lailly/locations-de-salles-et-materiels/salles-communales|Salle des Arts Doux|||250|500|1050|1770|80 €, deux gratuités par an ; extérieures 320 €|1 515 € et 400 € pour le ménage|Lu en décembre 2026|Cuisine en plus : 80 €
+45180|https://www.langesse.fr/ma-commune/salle-communale/|Salle communale|50|||||||||
+45185|https://www.lombreuil.fr/fr/rb/169691/tarif-location-salle-communale|Salle communale|50|||||||300 € et 100 € pour le ménage|Lu en décembre 2026|
+45188|https://www.ville-loury.fr/Location+de+salles/23/D/2667/182/A2|Salle polyvalente|300|470|300|590|900|1890|||Lu en décembre 2026|Prix d’été. En hiver : 400 €, 790 €, 1 000 € et 2 100 €
+45188|https://www.ville-loury.fr/Location+de+salles/23/D/2668/182/A2|Petite salle polyvalente|70|90|125|315|230|420|||Lu en décembre 2026|Prix d’été. En hiver : 180 €, 735 €, 285 € et 840 €
+45191|https://www.lemalesherbois.fr/wp-content/uploads/2026/12/Formulaire_reservation_salles_novembre_2026.pdf|Salle Georges-Morel|200|||||||||
+45191|https://www.lemalesherbois.fr/location-de-salle/|Salle Maurice-Genevoix|100|141||||||||
+45191|https://www.lemalesherbois.fr/wp-content/uploads/2026/12/Formulaire_reservation_salles_novembre_2026.pdf|Salle 1 de Manchecourt|200|||||||||
+45191|https://www.lemalesherbois.fr/wp-content/uploads/2026/12/Formulaire_reservation_salles_novembre_2026.pdf|Salle 2 de Manchecourt|150|||||||||
+45191|https://www.lemalesherbois.fr/wp-content/uploads/2026/12/Formulaire_reservation_salles_novembre_2026.pdf|Salle des fêtes d’Orveau-Bellesauve|100||||||||Novembre 2026|Fermée à la location jusqu’à nouvel ordre
+45194|https://www.ville-mardie.fr/associations-sports-culture-loisirs/equipements-municipaux/salles-communales/salle-france-routy|Salle France-Routy|210|340|318|517|637|1028||Le double du prix|2026|
+45194|https://www.ville-mardie.fr/associations-sports-culture-loisirs/equipements-municipaux/salles-communales/salle-edgard-veau|Salle Edgard-Veau|60|81|228|386|456|773||Le double du prix|2026|
+45194|https://www.ville-mardie.fr/associations-sports-culture-loisirs/equipements-municipaux/salles-communales/salle-de-pont-aux|Salle de Pont-aux-Moines|60|150|207|358|414|716||Le double du prix|2026|
+45194|https://www.ville-mardie.fr/associations-sports-culture-loisirs/equipements-municipaux/salles-communales/annexe-ptit-theatre|Annexe du P’tit Théâtre|40|40|170|286||572||Le double du prix|2026|
+45196|https://www.mareauauxpres.com/location-des-salles-de-la-commune/|Salle polyvalente|600|||||||||600 personnes debout, 414 assises
+45196|https://www.mareauauxpres.com/location-des-salles-de-la-commune/|Salle Raboliot|50|||||||||
+45196|https://www.mareauauxpres.com/location-des-salles-de-la-commune/|Salle des Marronniers|50|||||||||
+45196|https://www.mareauauxpres.com/location-des-salles-de-la-commune/|La Halle|120|||||||||
+45212|https://montcresson.com/la-salle-des-fetes/|Salle André-Bouvet|200||180|300|300|600|160 € la journée, 230 € le week-end||Lu en décembre 2026|
+45215|https://www.montliard.fr/vie-pratique/la-salle-des-fetes-8743|Salle des fêtes|80|||300||400|Gratuit pour une réunion|500 € et 200 € pour le ménage|Depuis le 01/03/2025|
+45217|https://www.morvilleenbeauce.fr/medias/files/contrat-de-location-reglement-interieur-valides.pdf|Salle polyvalente||||120||250|||2026|La page ne précise pas la durée
+45224|https://www.ville-neuvilleauxbois.fr/location-de-salles/|Salle des fêtes|460||689|1207|1481|2590||750 € et 750 € pour le ménage|Lu en décembre 2026|
+45224|https://www.ville-neuvilleauxbois.fr/location-de-salles/|Salle Madelin|50||333|583|531|929||320 € et 320 € pour le ménage|Lu en décembre 2026|
+45226|https://neuvy-en-sullias.fr/location-salle-barnums-r-de-loisirs-tables-et-chaises/|R’ de Loisirs|120||230|345|445|660|Extérieures : 333 € et 504 €|500 €|2027|D’avril à septembre. Habitants du Val de Sully : 333 € et 504 €
+45228|https://www.nibelle.fr/ma-commune/les-services-municipaux/la-salle-des-fetes-jacques-poisson-6481|Salle Jacques-Poisson|||180|310|310|450||380 €|Lu en décembre 2026|Chauffage 25 € par jour d’octobre à avril
+45229|https://www.nogentsurvernisson.fr/location-de-la-salle-du-chateau|Salle du Château|80||145|215|370|550|150 €|660 € et 150 € pour le ménage|2026|
+45230|https://www.noyers.fr/userfile/fichier-telechargement/1660574270-REGLEMENT-RELATIF-A-LA-LOCATION-bis.pdf|Salle Florimond-Raffard|200|250||||||||200 personnes debout, 140 assises
+45232|https://www.olivet.fr/fr/salle-des-fetes|Salle des fêtes|100|||||||||
+45233|https://ondreville-sur-essonne.fr/wp-content/uploads/2021/03/Tarifs_location_salle_des_fetes.pdf|Salle Maurice-Jamet|||156|236|230|350|Gratuit, extérieures 200 € et 300 €|1 000 €|Document de mars 2021|Prix d’été. En hiver : 185 €, 260 €, 280 € et 390 €
+45239|https://www.oussoyengatinais.fr/vivre-a-oussoy-en-gatinais/location-de-salle/|Salle polyvalente|80||100|200|140|240|Gratuit sans recettes, sinon 50 €||Lu en décembre 2026|Prix d’été. En hiver : 120 €, 220 €, 160 € et 260 €
+45254|https://www.poillylezgien.com/decouvrir-la-commune/equipements-municipaux/salle-communales/|Salle Lucien-Villoing|230|||||||||
+45254|https://www.poillylezgien.com/decouvrir-la-commune/equipements-municipaux/salle-communales/|Salle de la Guinchère|80|||||||||
+45265|https://www.rozoy-le-vieil.fr/wp-content/uploads/go-x/u/cfa0d02b-627b-41c4-af95-855ff8fd233c/nouveau-tarif-location-salle-des-fetes.pdf|Salle polyvalente|||230|300|300|410|Gratuit, extérieures 100 €|1 000 €|2027|
+45269|https://www.ville-saint-ay.fr/location-salles-saint-ay-tarifs-45-loiret|Salle François-Villon|150||320|600|570|1120||720 €|2026|Chauffage 70 € le week-end d’octobre à mars
+45269|https://www.ville-saint-ay.fr/location-salles-saint-ay-tarifs-45-loiret|Salle Jacques-Brel|70||160|320|320|570||360 €|2026|Chauffage 35 € le week-end d’octobre à mars
+45270|https://saint-benoit-sur-loire.fr/wp-content/uploads/sites/11/2025/11/Reglement-Salle-po.pdf|Salle polyvalente|||300|450|600|900|||Règlement de novembre 2025|Prix pour un repas ou un bal. Cuisine en plus : 100 € et 200 € par jour
+45272|https://www.mairie-saintcyrenval.fr/vivre-a-st-cyr/location-de-salle/|Salle des fêtes|300|300||||||||300 personnes debout, 180 assises
+45272|https://www.mairie-saintcyrenval.fr/vivre-a-st-cyr/location-de-salle/|Château de Morchêne|150|||||||||
+45274|https://www.saintdenisenval.com/les-tarifs-des-locations-de-salles/ https://www.saintdenisenval.com/wp-content/uploads/2026/12/del2026-141-tarifs-communaux-a-compter-du-1er-janvier-2027.pdf|Espace Pierre-Lanson|300||425|558|1362|1725|Une gratuité par an, puis 155 € et 310 €|3 200 €|Lu en décembre 2026|
+45274|https://www.saintdenisenval.com/les-tarifs-des-locations-de-salles/|Salle Montjoie|150||370|440||||1 150 €|Lu en décembre 2026|Réservée aux habitants
+45275|https://www.saintfirmindesbois.fr/location-salles-fontaine-associations-45|Maison de la Fontaine||135||350||450||1 000 €|2026|
+45275|https://www.saintfirmindesbois.fr/location-salles-fontaine-associations-45|Maison des Associations|30|||120||150||500 €|2026|
+45278|https://www.mairiesgdb45.com/les-salles/|Salle Marcel-Lespagnol|150|200|160|320|210|420|Quatre journées gratuites par an||Lu en décembre 2026|150 personnes assises, 100 pour un repas. Chauffage 40 à 60 € en hiver
+45281|https://www.saint-hilaire-les-andresis.fr/fr/rr/708736/34036/salle-polyvalente-57|Salle polyvalente|100|||150||250|Gratuit|1 000 €|Depuis le 01/01/2025|Forfait, sans la cuisine. Avec : 200 € et 300 €
+45281|https://www.saint-hilaire-les-andresis.fr/fr/rr/708736/34049/salle-annexe-de-la-mairie-1|Salle annexe de la mairie|80|||400||550||1 000 €|Depuis le 01/01/2025|Forfait avec cuisine. Pas de bruit après 22 h
+45282|https://www.saint-hilaire-saint-mesmin.fr/wp-content/uploads/2026/12/Tarifs-communaux-2027.pdf|Salle des fêtes|||292|409|||Extérieures : 292 € et 409 €|600 €|2027|Avec la cuisine : 353 € et 468 €
+45296|https://www.saintperavylacolombe.fr/tarifssalle/|Salle polyvalente|||290|380|450|600|100 € la journée||2025|Chauffage 50 € d’octobre à mars
+45307|https://www.lasellesurlebied.fr/location-salle-polyvalente-45 https://www.lasellesurlebied.fr/userfile/fichier-telechargement/1788174383-Reglement-salle-polyvalente.pdf|Salle polyvalente|||260|350|430|510|170 €, une gratuité par an|762 €|Depuis le 01/01/2022|
+45309|https://www.sennely.fr/wp-content/uploads/2023/07/TARIFS-salle-polyvalente-2023.pdf|Salle polyvalente|180||276|366|508|689|125 € la journée|274 €, extérieurs 547 €|2023|Chauffage 62 € par jour. Demi-salle : 161 €, 206 €, 277 € et 343 €
+45310|https://www.sermaises.fr/wp-content/uploads/2026/01/Copie-de-TARIFS-SALLE-CULTURELLE-01.01.2026_removed.pdf|Salle culturelle, grande salle|||900|1350||||2 000 €|2026|Du vendredi au lundi. Partie arrière seule : 500 € et 650 €
+45311|https://www.sigloy.fr/locations-municipales|Salle des fêtes|110||180|320|200|500||800 €|Lu en décembre 2026|
+45311|https://www.sigloy.fr/locations-municipales|Salle du presbytère|40|||||||||
+45312|http://www.solterre.fr/fr/information/49333/location-salle-polyvalente|Salle Edith-Faget|100|133|100|200|225|400||1 000 € et 150 € pour le ménage|Lu en décembre 2026|
+45315|https://www.sully-sur-loire.fr/vie-pratique/reservation-de-salles/|R’ de Loire||125|161|||||||Tarif 2027, sans distinction d’habitant sur la page
+45315|https://www.sully-sur-loire.fr/vie-pratique/reservation-de-salles/|Salle Lepage, grande salle|||210|||||||Tarif 2027, sans distinction d’habitant sur la page
+45316|https://www.suryauxbois.fr/decouvrir-sortir/equipements|Salle des fêtes|120|||||||||
+45317|https://www.tavers.fr/location-des-salles|La Cerisaie||||||||1 500 €|Lu en décembre 2026|Réservée aux habitants de Tavers et des environs
+45320|https://www.thignonville.fr/location-salles-mairie-pithiverais-45-loiret|Salle communale|||170||||||Lu en décembre 2026|Prix pour un habitant
+45325|https://www.tivernon.fr/infos-pratiques/location-de-salle/|Salle communale|60||80|95=80+15|250|300=250+50||600 €|Lu en décembre 2026|Deux jours : la journée, plus 15 € ou 50 €. Chauffage en plus
+45326|https://mairie-tournoisis.fr/wp-content/uploads/2025/08/Tarifs-locations-2025-2026.pdf|Grande salle|||200|300|350|500|Gratuit|320 € et 200 € pour le ménage|2025-2026|Prix de mai à septembre. D’octobre à avril : 280 €, 440 €, 430 € et 640 €
+45326|https://mairie-tournoisis.fr/wp-content/uploads/2025/08/Tarifs-locations-2025-2026.pdf|Petite salle|||60||90||Gratuit|320 € et 200 € pour le ménage|2025-2026|Prix de mai à septembre. D’octobre à avril : 140 € et 170 €
+45335|https://www.vienne-en-val.fr/locations-municipales|Salle Robert-de-Lisle|100||200|300|500|885||600 €, extérieurs 1 000 €|Lu en décembre 2026|Prix d’été. En hiver : 335 €, 500 €, 665 € et 995 €
+45335|https://www.vienne-en-val.fr/locations-municipales|Salle des fêtes|350||340|500|675|1120||600 €, extérieurs 1 000 €|Lu en décembre 2026|Prix d’été. En hiver : 465 €, 775 €, 850 € et 1 400 €
+45336|https://viglain.fr/location-salles-barnums/|Espace Gabriel-de-Jaucourt|160|200||||||||
+45338|https://villemandeur.fr/wp-content/uploads/2025/04/Grille-tarifaires-Salle-de-Lisledon.pdf|Salle de Lisledon|||250|600|350|800||1 500 €|Délibération du 23/06/2009|Un jour en semaine, deux jours le week-end, sans la cuisine
+45338|https://villemandeur.fr/wp-content/uploads/2025/04/Grille-tarifaire-Chateau-de-Lisledon.pdf|Château de Lisledon|||350|750|450|900|||Lu en décembre 2026|Un jour en semaine, deux jours le week-end, avec la cuisine
+45340|https://villemurlin.fr/location-de-salles/|Salle polyvalente|||227|270|373|454|Deux gratuités par an, puis 125 €||Depuis le 01/01/2026|Chauffage 32 € ou 54 € d’octobre à avril
+45344|http://www.villorceau.fr/fr/salle-municipale/1715/salle-fetes|Salle des fêtes|200|||320||650|Gratuit, extérieures 100 €|500 €|Lu en décembre 2026|Prix d’été. Avec chauffage : 500 € et 815 €
+45346|https://www.vitry-aux-loges.fr/sallespasteur/|Salle Pasteur|40|||150||250||1 000 €|Lu en décembre 2026|Prix d’été. En hiver : 200 € et 300 €
+45008|https://www.ville-artenay.fr/wp-content/uploads/2026/10/Tarifs-2026-annexe-SDF.pdf|Salle des fêtes|275||360|510|665|1020||1 600 €|2026|Les deux salles ensemble. Petite salle seule, 80 personnes : 205 € et 305 € pour un habitant
+45026|https://www.bazoches-sur-le-betz.com/salle-des-fetes-bazoches|Salle des fêtes|||100|250||||400 €|Lu en décembre 2026|Sans distinction d’habitant sur la page
+45144|https://www.ferolles.fr/offre-de-services/locations-municipales|Salle des fêtes|120|170|270|370|550|750||Égale au prix d’un jour|Lu en décembre 2026|
+45144|https://www.ferolles.fr/offre-de-services/locations-municipales|Maison des associations|50|80|150|230|320|520||Égale au prix d’un jour|Lu en décembre 2026|Jusqu’à 22 heures seulement
+45145|https://www.ferrieresengatinais.fr/salles-municipales/|Salle de l’Abbaye|110||390|490|610|770||1 500 €|Lu en décembre 2026|
+45145|https://www.ferrieresengatinais.fr/salles-municipales/|Salle René-Larcheron|350||460|690|900|1390||1 500 €|Lu en décembre 2026|
+45298|https://www.saint-pryve.com/vie-locale/reservation-de-salles/salle-des-fetes/|Salle des fêtes|300||584|1388|1052|2499|292 € la journée, 694 € le week-end|1 500 €|2026|300 personnes assises, 250 pour un repas
+45298|https://www.saint-pryve.com/vie-locale/reservation-de-salles/auditorium/|Auditorium Rémy-François|120||486||972||243 € la journée|1 500 €|2026|120 places assises
+45298|https://www.saint-pryve.com/vie-locale/reservation-de-salles/domaine-de-la-tresorerie/|Domaine de la Trésorerie|299||789||||||2026|Tout le bâtiment. Rez-de-chaussée seul, 83 personnes : 459 €, extérieurs 658 €
+45300|https://www.sandillon.fr/salle-des-fetes/|Salle des fêtes, grande salle|400|||790||1340|||Lu en décembre 2026|Prix d’une fête de famille ; la page ne précise pas la durée. Avec la petite salle : 970 € et 1 620 €
+45300|https://www.sandillon.fr/salle-des-fetes/|Petite salle des fêtes|100|||540||860|||Lu en décembre 2026|Prix d’une fête de famille ; la page ne précise pas la durée
+45300|https://www.sandillon.fr/foyer-du-square-de-la-republique/|Foyer du Square de la République|40||220||||||2027|Sans distinction d’habitant sur la page. Jusqu’à 22 heures
+45333|https://www.vennecy.fr/salle-polyvalente|Salle polyvalente|290|500||550||1000|||2026|
+45333|https://www.vennecy.fr/salle-bleue|Salle Bleue|90|180||250||400|||2026|

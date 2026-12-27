@@ -1,0 +1,47 @@
+[
+ {
+  "code": "45049",
+  "nom": "Bouzy-la-Forêt",
+  "salle": "Salle des fêtes",
+  "places": "180",
+  "hj": "280",
+  "hw": "390",
+  "xj": "500",
+  "xw": "810",
+  "asso": "Gratuit sans but lucratif",
+  "g": "600 €",
+  "an": "2026",
+  "note": "Hors chauffage",
+  "lien": "https://bouzylaforet.fr/wp-content/uploads/sites/466/2018/01/2025120904-tampon.pdf"
+ },
+ {
+  "code": "45080",
+  "nom": "Charmont-en-Beauce",
+  "salle": "Salle polyvalente",
+  "places": "",
+  "hj": "255",
+  "hw": "325",
+  "xj": "405",
+  "xw": "530",
+  "asso": "Gratuit en semaine, 100 € le week-end",
+  "g": "800 €",
+  "an": "2026",
+  "note": "",
+  "lien": "https://charmont-en-beauce.fr/wp-content/uploads/sites/317/2025/08/D2025-15-Tarifs-salle-polyvalente-et-reglement.pdf"
+ },
+ {
+  "code": "45330",
+  "nom": "Trinay",
+  "salle": "Salle des fêtes et préau",
+  "places": "",
+  "hj": "110",
+  "hw": "220",
+  "xj": "",
+  "xw": "",
+  "asso": "Gratuit",
+  "g": "500 €",
+  "an": "Février 2025",
+  "note": "Tarif unique",
+  "lien": "https://trinay.fr/wp-content/uploads/sites/365/2026/09/2025.DELIB-08-02-25-TARIFS-LOCATION-SDF-ET-TABLES.pdf"
+ }
+]

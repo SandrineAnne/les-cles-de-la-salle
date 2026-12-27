@@ -1,0 +1,6 @@
+# Fabriqué par essais.sh à partir des données et des sources
+dist/
+site/
+donnees/communes.bin
+donnees/entete.json
+__pycache__/

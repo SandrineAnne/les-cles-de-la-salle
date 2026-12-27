@@ -1,0 +1,451 @@
+{
+ "http://www.adon.fr/tarifs": {
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "http://www.corbeillesengatinais.fr/la-mairie/2017-07-06-16-40-47/la-location-des-salles": {
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "http://www.solterre.fr/fr/information/49333/location-salle-polyvalente": {
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "http://www.villorceau.fr/fr/salle-municipale/1715/salle-fetes": {
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://boignysurbionne.fr/salle-du-patio/": {
+  "du": "2025-10-29",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://bricy.fr/location-dune-salle-municipale/": {
+  "du": "2026-01-15",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://bucyleroi.org/wp-content/uploads/2021/08/location-sdf-commun-juin-2021.pdf": {
+  "du": "2021-08-12",
+  "quoi": "document",
+  "vu": "2026-12-27"
+ },
+ "https://chatillon-sur-loire.com/mairie/salles-municipales/": {
+  "du": "2026-12-16",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://commune-ervauville.fr/fr/rb/1630462/location-de-la-salle-polyvalente-3": {
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://courtemaux.fr/vie-pratique/salle-communale/": {
+  "du": "2026-11-23",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://dammariesurloing.fr/vivre-a-dammarie/salle-polyvalente/": {
+  "du": "2026-11-24",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://darvoy.fr/vivre-a-darvoy/mon-quotidien/je-loue-une-salle-ou-du-materiel/": {
+  "du": "2026-12-13",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://douchy-montcorbon.fr/fr/rr/2109174/21933/salle-des-fetes-de-la-commune-deleguee-de-montcorbon": {
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://germigny-des-pres.fr/location-de-salles/": {
+  "du": "2025-11-19",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://mairie-dry.fr/fr/rb/623001/salle-des-fetes-9": {
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://mairie-guilly.com/wp-content/uploads/sites/7/2026/11/SALLE-DES-FETES-location-contrat-2027.pdf": {
+  "du": "2026-11-05",
+  "quoi": "document",
+  "vu": "2026-12-27"
+ },
+ "https://mairie-tournoisis.fr/wp-content/uploads/2025/08/Tarifs-locations-2025-2026.pdf": {
+  "du": "2025-08-01",
+  "quoi": "document",
+  "vu": "2026-12-27"
+ },
+ "https://mairiebraysaintaignan.fr/louer-une-salle/": {
+  "du": "2026-02-24",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://mairiedecoudroy.fr/wp-content/uploads/2025/05/tarification-_SDF.pdf": {
+  "du": "2025-05-07",
+  "quoi": "document",
+  "vu": "2026-12-27"
+ },
+ "https://montcresson.com/la-salle-des-fetes/": {
+  "du": "2021-04-26",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://neuvy-en-sullias.fr/location-salle-barnums-r-de-loisirs-tables-et-chaises/": {
+  "du": "2026-12-08",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://ondreville-sur-essonne.fr/wp-content/uploads/2021/03/Tarifs_location_salle_des_fetes.pdf": {
+  "du": "2021-03-01",
+  "quoi": "document",
+  "vu": "2026-12-27"
+ },
+ "https://saint-benoit-sur-loire.fr/wp-content/uploads/sites/11/2025/11/Reglement-Salle-po.pdf": {
+  "du": "2023-09-19",
+  "quoi": "document",
+  "vu": "2026-12-27"
+ },
+ "https://villemandeur.fr/wp-content/uploads/2025/04/Grille-tarifaire-Chateau-de-Lisledon.pdf": {
+  "du": "2025-04-04",
+  "quoi": "document",
+  "vu": "2026-12-27"
+ },
+ "https://villemandeur.fr/wp-content/uploads/2025/04/Grille-tarifaires-Salle-de-Lisledon.pdf": {
+  "du": "2025-04-04",
+  "quoi": "document",
+  "vu": "2026-12-27"
+ },
+ "https://villemurlin.fr/location-de-salles/": {
+  "du": "2026-10-16",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.andonville.fr/salles/salle-gilbert-genty/": {
+  "du": "2026-12-14",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.ascheres.fr/salle-du-champart-location-salle-45-loiret": {
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.aulnay-la-riviere.fr/location-salle-aulnay-la-riviere-45": {
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.bazoches-sur-le-betz.com/salle-des-fetes-bazoches": {
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.bellegarde-45.fr/la-mairie/les-services-municipaux/location-de-salle": {
+  "du": "2024-11-25",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.boiscommun.fr/vie-pratique/location-de-salles/": {
+  "du": "2026-01-26",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.bonny-sur-loire.fr/mairie/vos-demarches/location-de-salle": {
+  "du": "2026-03-25",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.bromeilles.fr/commune/vie-de-ma-commune/la-salle-polyvalente-7674": {
+  "du": "2026-11-14",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.chevilly.fr/salle-des-fetes-chevilly": {
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.chevilly.fr/salles-municipales-chevilly-45": {
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.clery-saint-andre.com/salle-municipale": {
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.commune-baule.fr/au-quotidien/location-de-salles": {
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.crottes-teillay.fr/accueil/locations-et-tarifs-divers/": {
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.echilleuses.fr/echilleuses/fichiers/contrat-de-location-salle-annexe_1.pdf": {
+  "du": "2023-07-07",
+  "quoi": "document",
+  "vu": "2026-12-27"
+ },
+ "https://www.echilleuses.fr/ma-commune/vie-de-ma-commune/salle-polyvalente-et-salle-annexe-7484": {
+  "du": "2026-11-13",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.ferolles.fr/offre-de-services/locations-municipales": {
+  "du": "2025-04-25",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.ferrieresengatinais.fr/salles-municipales/": {
+  "du": "2026-02-12",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.frevilledugatinais.fr/vie-pratique/location-de-la-salle-des-fetes-8951": {
+  "du": "2026-07-20",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.grangermont.fr/ma-commune/vie-de-ma-commune/salle-polyvalente-9481": {
+  "du": "2025-03-25",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.jargeau.fr/reservation-de-salles/": {
+  "du": "2026-08-12",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.jouy-le-potier.fr/location-de-salle/": {
+  "du": "2025-05-23",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.labussiere45.fr/location-salle": {
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.laillyenval.fr/vivre-à-lailly/locations-de-salles-et-materiels/salles-communales": {
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.lasellesurlebied.fr/location-salle-polyvalente-45": {
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.leschoux45.fr/ma-commune/tarifs-municipaux/": {
+  "du": "2025-11-18",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.lombreuil.fr/fr/rb/169691/tarif-location-salle-communale": {
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.mairie-chevannes45.fr/userfile/documents/CONVENTION%20D%E2%80%99UTILISATION%20DE%20LA%20SALLE%20DES%20FETES%20-%20CHEVANNES%20%282%29.pdf": {
+  "du": "2026-10-23",
+  "quoi": "document",
+  "vu": "2026-12-27"
+ },
+ "https://www.mairie-fayauxloges.fr/la-mairie-et-vous/demarches-administratives/salle-des-fetes": {
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.mairie-fontenaysurloing.fr/articles/salle-des-fetes/": {
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.mairiesgdb45.com/les-salles/": {
+  "du": "2026-11-02",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.montliard.fr/vie-pratique/la-salle-des-fetes-8743": {
+  "du": "2025-12-11",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.morvilleenbeauce.fr/medias/files/contrat-de-location-reglement-interieur-valides.pdf": {
+  "du": "2026-09-29",
+  "quoi": "document",
+  "vu": "2026-12-27"
+ },
+ "https://www.nibelle.fr/ma-commune/les-services-municipaux/la-salle-des-fetes-jacques-poisson-6481": {
+  "du": "2026-07-29",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.nogentsurvernisson.fr/location-de-la-salle-du-chateau": {
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.oussoyengatinais.fr/vivre-a-oussoy-en-gatinais/location-de-salle/": {
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.rozoy-le-vieil.fr/wp-content/uploads/go-x/u/cfa0d02b-627b-41c4-af95-855ff8fd233c/nouveau-tarif-location-salle-des-fetes.pdf": {
+  "du": "2026-09-28",
+  "quoi": "document",
+  "vu": "2026-12-27"
+ },
+ "https://www.saint-hilaire-les-andresis.fr/fr/rr/708736/34036/salle-polyvalente-57": {
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.saint-hilaire-les-andresis.fr/fr/rr/708736/34049/salle-annexe-de-la-mairie-1": {
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.saint-hilaire-saint-mesmin.fr/wp-content/uploads/2026/12/Tarifs-communaux-2027.pdf": {
+  "du": "2026-12-22",
+  "quoi": "document",
+  "vu": "2026-12-27"
+ },
+ "https://www.saint-pryve.com/vie-locale/reservation-de-salles/auditorium/": {
+  "du": "2026-01-12",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.saint-pryve.com/vie-locale/reservation-de-salles/domaine-de-la-tresorerie/": {
+  "du": "2026-10-12",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.saint-pryve.com/vie-locale/reservation-de-salles/salle-des-fetes/": {
+  "du": "2026-01-02",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.saintdenisenval.com/les-tarifs-des-locations-de-salles/": {
+  "du": "2026-12-22",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.saintfirmindesbois.fr/location-salles-fontaine-associations-45": {
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.saintperavylacolombe.fr/tarifssalle/": {
+  "du": "2025-10-06",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.sandillon.fr/foyer-du-square-de-la-republique/": {
+  "du": "2026-12-23",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.sandillon.fr/salle-des-fetes/": {
+  "du": "2026-12-23",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.sennely.fr/wp-content/uploads/2023/07/TARIFS-salle-polyvalente-2023.pdf": {
+  "du": "2023-01-21",
+  "quoi": "document",
+  "vu": "2026-12-27"
+ },
+ "https://www.sermaises.fr/wp-content/uploads/2026/01/Copie-de-TARIFS-SALLE-CULTURELLE-01.01.2026_removed.pdf": {
+  "du": "2026-01-15",
+  "quoi": "document",
+  "vu": "2026-12-27"
+ },
+ "https://www.sigloy.fr/locations-municipales": {
+  "du": "2026-08-29",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.sully-sur-loire.fr/vie-pratique/reservation-de-salles/": {
+  "du": "2026-12-07",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.tavers.fr/location-des-salles": {
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.thignonville.fr/location-salles-mairie-pithiverais-45-loiret": {
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.tivernon.fr/infos-pratiques/location-de-salle/": {
+  "du": "2025-07-31",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.vennecy.fr/salle-polyvalente": {
+  "du": "2025-09-25",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.vienne-en-val.fr/locations-municipales": {
+  "du": "2025-01-08",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.ville-artenay.fr/wp-content/uploads/2026/10/Tarifs-2026-annexe-SDF.pdf": {
+  "du": "2025-12-30",
+  "quoi": "document",
+  "vu": "2026-12-27"
+ },
+ "https://www.ville-cepoy.fr/location-de-salle/": {
+  "du": "2026-07-06",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.ville-cercottes.fr/salle-polyvalente-route-de-gidy": {
+  "du": "2019-01-24",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.ville-cercottes.fr/wp-content/uploads/2025/08/2.AB-REGLEMENT-SALLE-DUBEL-MAJ-Octobre24-.pdf": {
+  "du": "2024-10-26",
+  "quoi": "document",
+  "vu": "2026-12-27"
+ },
+ "https://www.ville-loury.fr/Location+de+salles/23/D/2667/182/A2": {
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.ville-loury.fr/Location+de+salles/23/D/2668/182/A2": {
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.ville-mardie.fr/associations-sports-culture-loisirs/equipements-municipaux/salles-communales/annexe-ptit-theatre": {
+  "du": "2026-03-18",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.ville-mardie.fr/associations-sports-culture-loisirs/equipements-municipaux/salles-communales/salle-de-pont-aux": {
+  "du": "2026-03-18",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.ville-mardie.fr/associations-sports-culture-loisirs/equipements-municipaux/salles-communales/salle-edgard-veau": {
+  "du": "2026-03-18",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.ville-mardie.fr/associations-sports-culture-loisirs/equipements-municipaux/salles-communales/salle-france-routy": {
+  "du": "2026-03-18",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.ville-neuvilleauxbois.fr/location-de-salles/": {
+  "du": "2026-05-07",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.ville-saint-ay.fr/location-salles-saint-ay-tarifs-45-loiret": {
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.villedebriare.fr/culture-fetes/les-salles-municipales/": {
+  "du": "2024-01-17",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ },
+ "https://www.vitry-aux-loges.fr/sallespasteur/": {
+  "du": "2026-10-23",
+  "quoi": "page",
+  "vu": "2026-12-27"
+ }
+}

@@ -1,0 +1,215 @@
+# Salles de la liste départementale des établissements recevant du public (préfecture du Loiret, 2025) : code|nom|catégorie de sécurité|adresse
+# Écartés à la relecture : cinémas, châteaux privés, lycées, cabarets, salles de congrès… ce qui n’est pas une salle que la mairie prête ou loue.
+45004|Espace Jean Vilar|2|264 Rue de la Mère Dieu
+45004|Maison Saint Loup|3|Rue Saint-Loup
+45008|Salle polyvalente|4|15 Rue d’Orléans
+45015|Salle polyvalente|4|Place Adrien Fortin
+45018|Salle polyvalente|4|3 Rue de la Salle des Fêtes
+45019|Salle polyvalente|4|Rue Mocquesouris
+45024|Salle polyvalente et gymnase espace Gerard Dumard|3|Rue du Lièvre D’or
+45025|Salle des fêtes|3|Grande Rue
+45027|Mairie et salle des fêtes|4|1 Route de Lorris
+45028|Salle de Spectacle et Multimedia - le Puits Manu|3|Rue du Puits Manu
+45028|Maison des associations|3|Allée Pierre de Ronsard
+45030|Salle polyvalente|3|Rue des Grands Champs
+45031|Salle des fêtes|3|Avenue Madame de Montespan
+45033|Salle polyvalente|4|Rue des Fossés Sud
+45034|Salle polyvalente du Patio et gymnase Val de Bionne|3|Rue de Ponchapt
+45035|Salle polyvalente grande salle|3|Rue du Faubourg de Boissin
+45040|Salle polyvalente|3|Place de la Mairie
+45043|Salle des fêtes - salle de réunion - salle de musique|4|8 Rue du Puits de l’ Orme
+45046|Salle polyvalente et socio culturelle|4|Rue du Bourg
+45049|Salle polyvalente|4|21 Rue de la Mairie
+45050|Salle polyvalente|3|Rue du 8 Mai 1945
+45051|Salle polyvalente de Bray en Val|3|13 Rue des Jardins du Coulouis
+45053|Centre socio culturel Pierre Armand Thiebault|1|Square Pierre Armand Thiébault
+45055|Salle Lucien Perdereau|4|Grande Rue
+45061|Centre socio culturel|2|11 Avenue du Château
+45062|Salle polyvalente l’Oree des Marronniers|2|Route de Gidy
+45063|Salle polyvalente|4|Impasse du Stade
+45067|Salle polyvalente - château de Bezy|4|25 Route de Blois
+45067|Centre associatif et culturel – salle polyvalente – salles Associatives|3|Rue de la Groue
+45068|Maison des associations|2|32 Rue Claude Debussy
+45068|Salle culturelle le Hangar|3|5 Rue de la Forêt
+45069|Salle polyvalente|3|Route de Rilly
+45072|Salle Pierre Quivaux|4|Lieu-dit Agora
+45073|Salle polyvalente|4|Route d’Ervauville
+45082|Espace Florian|2|9 Avenue Albert Viger
+45082|Espace Kohler Choquet|4|2 Place de la Liberté
+45083|Salle des fêtes et polyvalente|3|157 Rue Etienne Dolet
+45085|Mairie et salle des fêtes|3|Place Coligny
+45087|Centre socio-culturel|4|Place du Champ de Foire
+45089|Espace George Sand|2|1 Place du Vieux Pavé
+45092|Salle polyvalente|3|2 Rue de Bel Air
+45093|Salle polyvalente & gymnase|3|Rue du Stade
+45098|Espace Loire / Ardoux - salle des fêtes - salle polyvalente - gymnase - Boulodrome|3|4 Rue du Stade
+45098|Salle Cercle Albert de Mun|4|3 Rue du Cloître
+45103|Salle polyvalente (gymnase + salle des fêtes|2|Rue des Ecoles
+45104|Salle polyvalente - grande salle et petite salle|4|2 Rue des Mollus
+45108|Salle polyvalente|2|11/13 Rue de la Poste
+45109|Salle polyvalente Emile Gilbert|4|Rue des Blés d’Or
+45115|Foyer municipal|4|Place Honoré Combe
+45116|Salle des fêtes|4|Rue de La Lyre
+45119|Salle polyvalente Pierre Deret|3|Allée de l’Édit de Nantes
+45121|Salle polyvalente|4|5 Rue des Crapottes
+45122|Salle polyvalente|2|Rue de Chatillon
+45122|Complexe culturel et sportif|2|Rue de Chatillon
+45123|Salle des fêtes|3|2 Route Jargeau
+45126|Salle Marcel Mesnard|3|23 Avenue Pierre Alexis Ponson du Terr
+45127|Salle des fêtes|4|8 Rue de l’Eglise
+45129|Salle des fêtes de Douchy|3|7 Rue du Gué Saint Jean
+45129|Salle polyvalente de Montcorbon|4|101 Rue de la Fontaine
+45134|Salle Jeanne d’Arc|4|18 Rue François Gaumet
+45134|Salle polyvalente a dominante sportive|2|Chemin des Mécontents
+45135|Salle polyvalente|4|1 Sentier de la Messe
+45142|Salle polyvalente|3|19 Rue André Chenal
+45145|Salle polyvalente|3|40 Rue des Fossés
+45145|Mairie & salle des fêtes de l’Abbaye|3|Cour de l’Abbaye
+45147|Salle polyvalente Francois Villon|4|Rue Romain Rolland
+45147|Salle des Bicharderies|4|Rue des Bicharderies
+45147|Maison pour tous Jacques Tati|4|6 Rue Antonin Magne
+45154|Complexe sportif Gideum|3|Rue du Stade
+45155|Salle polyvalente d’Arrabloy|4|Chemin du Bois Clair
+45155|Salle polyvalente de Cuiry|1|Zone Artisanale de Cuiry
+45155|Centre Anne de Beaujeu|3|1à4 Place Jean Jaurès
+45155|Salle Bernard Palissy|3|Rue Bernard Palissy
+45155|Maison des associations|3|Rue Paulin Enfert
+45158|Salle des fêtes|4|11 Rue Jeanne d’Arc
+45161|Salle polyvalente Henriette Lentz|4|Rue de la Cléry
+45164|Salle des fêtes|4|15 Rue de la Mairie
+45167|Salle polyvalente et bibliothèque|3|Allée des Uxellois
+45168|Salle polyvalente|4|Route de Vitry aux loges
+45169|Salle des fêtes Jean Zay|3|2 Rue du Château d’Eau
+45169|Centre associatif et culturel Lionel Boutrouche|2|35 Route d’Orléans
+45169|Burban salle polyvalente - espace Chantemelles|3|Rue des Chantemelles
+45171|Salle des fêtes|4|Grande Rue
+45173|Salle polyvalente|3|14-16 Rue de l’Echo
+45060|Salle polyvalente|4|Rue d’Ouzouer
+45075|Espace Beraire|2|12 Rue de Béraire
+45075|Salle polyvalente de l’espace de l’Orme aux Loups|3|1 Rue Gustave Eiffel
+45178|Salle polyvalente Yves Garre|2|Rue des Vaulx
+45146|Maison de la Courtille|4|5 Rue Aristide Briand
+45146|Espace Madeleine Sologne|2|Place de la Gare
+45146|La halle aux grains|4|Place des Halles
+45179|La Lisotte - complexe socio-culturel|2|Chemin des Amandiers
+45307|Salle polyvalente|3|13 Rue de Picardie
+45020|Salle polyvalente|3|Rue de l’Eglise
+45191|Centre culturel le grand Ecrin|2|Rue André Malraux
+45191|Salle polyvalente de Manchecourt|3|Rue de l’ancienne Gare
+45042|Salle polyvalente|3|Rue du Château d’Eau
+45182|Salle polyvalente|4|Place du 11 Novembre
+45187|Centre culturel du Martroi|4|29 Grande Rue
+45187|Salle Blanche de Castille|2|19 Rue de la Noue
+45188|Salle polyvalente|3|Chemin de la grande esse
+45193|Salle polyvalente Chantaloup|4|Rue des Relais
+45194|Salle polyvalente France Routy|4|Place Marcel Cochon
+45194|Salle du petit théâtre|4|Place Jean Zay
+45196|Salle polyvalente - gymnase|2|Rue du Stade
+45197|Salle polyvalente|4|50 Rue de la Gare
+45200|Maison des associations|4|313 Route de Vouzon
+45203|Salle des fêtes Alain Corneau|4|1 bis Rue du Pont
+45203|Salle polyvalente la Fabrique|4|5 Rue des Mauves
+45203|Salle polyvalente Intercommunale la Belle Jeunesse|2|7 Rue du Retour des Champs
+45207|Salle polyvalente|4|Rue de La Mairie
+45208|Centre Nelson Mandela|3|31 Avenue Louis-Maurice Chautemps
+45208|Salle des fêtes|2|Place du 18 Juin 1940
+45208|Maison des associations|4|16/18 Rue Carnot
+45210|Salle Segestae|4|Jardins de la Mairie
+45212|Salle Andre Bouvet|3|Route de Solterre
+45220|Salle polyvalente|4|Rue de la Poste
+45224|Salle des fêtes|3|4 Rue de la Pichardière
+45227|Salle polyvalente Francis Ragu|3|208 Rue des Artisans
+45227|Salle de réunion|3|Lieu-dit Les Petites Brosses
+45228|Salle polyvalente Jacques Poisson|4|Place Jacques Poisson
+45229|Espace des Etangs|3|Rue de Bellevue
+45232|Alliage : salle polyvalente et Conservatoire|2|1 Rue Michel Roques
+45232|Centre socio Culture|3|127 Rue Marcel Belot
+45232|Espace Reine Blanche|2|3 Rue d’Ivoy
+45234|Maison de quartier Bourgogne|2|108 Rue de Bourgogne
+45234|Centre d’animation sociale de la Madeleine|4|16-18 Allée Pierre Chevallier
+45234|Salle polyvalente|4|22 Rue du Faubourg Saint-Vincent
+45234|Salle Eiffel|3|15/17 Rue de la Tour Neuve
+45234|Centre d’animation social Dauphine|3|2 Rue des Tulipes
+45234|Salle des Pieds Blancs les Aydes|3|16 Rue Masse
+45234|Centre Anim’Orleans grand Villiers|4|62 bis Rue du Grand Villiers
+45234|Maison des associations|3|46 ter Rue Sainte-Catherine
+45234|Salle Yves Montand - école de musique des Blossieres|3|1 Rue Charles Perrault
+45234|Salle Fernand Pellicer|3|19 Rue Edouard Branly
+45234|Salle polyvalente de la Madeleine|4|103 Rue du Faubourg Madeleine
+45234|Centre Anim’Orleans Pot Dargent|4|6 Rue du Pot d’Argent
+45234|Salle polyvalente de la Cigogne|4|4 Rue Honoré d’Estienne d’Orves
+45235|Salle des fêtes Francois Rabelais|3|147 Rue Nationale
+45240|Salle des fêtes|4|9 Avenue d’Arconville
+45244|Salle de l’Amitié - grande salle|4|
+45244|Foyer Familial Carnot|4|
+45244|Salle polyvalente Ballot|3|
+45245|Salle des fêtes|4|Place de la Libération
+45245|Complexe pluri-disciplinaire St Roch|3|5 Rue Saint-Roch
+45247|Salle polyvalente|3|390 Rue Marcel Donette
+45248|Salle des fêtes|2|2 Rue de l’Abreuvoir
+45248|Salle associative salle Sonis|4|5 bis Place de la Halle
+45249|Salle polyvalente|4|Rue de l’Eglise
+45252|Salle des fêtes|1|Place Chantoiseau
+45252|Centre d’activités Culturelles Batiment a|4|8 Rue des Chardons
+45252|Groupement d’Etablissements centre social Camille Claudel|3|Place Camille Claudel
+45252|Salle du Donjon et mairie annexe|3|1 Place Denis Poisson
+45253|Salle polyvalente Noel Reynolds|3|11 Place des Fanums
+45254|Salle polyvalente Lucien Villoing|3|Rue du 11 Novembre 1918
+45255|Salle polyvalente|4|15 Rue de Château Landon
+45257|Salle des fêtes petit Laurent|4|Lieu-dit Le Petit Gué
+45258|Salle des fêtes|3|Rue de Nieder - Roden
+45261|Salle polyvalente et gymnase|3|Rue Marguerite de Guitaut
+45300|Salle des fêtes|3|Rue Mail de Loire
+45302|Salle des fêtes|3|Rue du Bourg
+45303|Salle polyvalente|4|Lieu-dit Les Terres de la Mérie
+45308|Centre culturel des Hautes Bordes|2|141 Rue Champ Luneau
+45309|Salle des fêtes|4|4 Rue de la Rigolerie
+45310|Salle culturelle|3|14 Avenue de la Gare
+45313|Salle polyvalente|3|348 Grande Rue
+45268|Salle de réunion et de reception|4|Lieu-dit Ferme de l’Epinoy
+45269|Salle polyvalente Francois Villon|2|Rue de la Métairie
+45270|Espace Robert Souesme|3|Rue de Tholey
+45271|Salle polyvalente espace Seguier|3|Rue des Ruets
+45272|Salle des fêtes|3|312 Rue André Champault
+45272|Salle polyvalente - Omnisports|2|315 Rue André Champault
+45273|Salle polyvalente des Fontaines|3|Avenue des Fontaines
+45274|Salle polyvalente la Montjoie|4|Rue des Ecoles
+45274|Salle des fêtes et gymnase n° 1|2|165 Rue du Bourg Neuf
+45278|Salle Marcel Lespagnol|4|Rue de la Cigogne
+45278|Espace Colette|3|Route de Rogny
+45277|Espace Sologne|4|6 Rue de Villemurlin
+45279|Salle polyvalente|3|Lieu-dit La Garenne de Pourprix
+45280|Salle polyvalente|4|Rue du Petit Clou
+45282|Salle des fêtes / médiathèque|4|1065 Route d’Orléans
+45284|Salle des fêtes|2|189 Rue Jean Zay
+45285|L’Unisson|2|27 Rue Bernard Million
+45285|Espace Leopold Sedar Sanghor - Aile Nord et Ouest|3|Rue des Turquoises
+45285|Maison de quartier Sud - bibliothèque et espace Rol Tanguy|4|Chemin de Chaingy
+45286|Espace Montission|2|170 Avenue Jacques Douffiagues
+45286|Salle polyvalente|3|18 Rue du Général de Gaulle
+45289|Salle polyvalente|4|Route d’Orléans
+45289|Salle polyvalente Rives du Nan|3|15 Route d’Orléans
+45290|Salle polyvalente|3|60 Rue des Maux Petits
+45291|Salle des fêtes Maurice Biraud|4|145 Rue du Puits
+45293|Salle polyvalente|3|Rue de l’Huilerie
+45296|Salle polyvalente|4|Route d’Orléans
+45297|Salle polyvalente|4|10 Rue du Docteur Ségel
+45298|Salle des fêtes|3|Rue de la Salle des Fêtes
+45298|Espace Leo Lagrange|3|Lieu-dit La Belle Arche
+45298|Batiment Polyvalent Domaine de la Tresorerie|3|14 Rue des Moines
+45315|Centre Francoise Kuypers|4|3 Rue des Déportés
+45315|Espace Georges Blareau|2|Chemin de La Salle Verte
+45315|Salle de réunion Lepage|4|9 Allée des Jardiniers
+45317|Centre socio culturel la Cerisaie|3|Chemin de Saint Lomard
+45323|Salle polyvalente|4|Route de Faverelles
+45324|Foyer rural et salle polyvalente|2|16 Rue du Château d’Eau
+45332|Complexe Escale|3|Rue du Moulinet
+45333|Salle polyvalente|3|13 Rue de l’Avenir
+45335|Salle des fêtes|3|Place du Prieuré
+45336|Salle polyvalente|4|6 Rue du stade
+45338|Centre socio culturel|4|10 ter Rue Jodon
+45338|Salle polyvalente|3|Domaine de Lisledon
+45340|Salle polyvalente|4|10 Route de Cerdon
+45344|Salle des fêtes|4|3bis Rue du Puits Jacob
+45345|Salle polyvalente|4|21 Rue de la Fontenelle
+45346|Salle des fêtes & restaurant scolaire|3|2-4 Rue Octave Dupont
