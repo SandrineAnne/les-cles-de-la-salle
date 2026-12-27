@@ -108,7 +108,7 @@ La date des données se lit dans l'outil, sous « Copie et réglages », et dans
 
 1. Ouvrir [`donnees/loiret/tarifs-releves.txt`](donnees/loiret/tarifs-releves.txt), puis le crayon.
 2. Corriger la ligne de la salle. Le haut du fichier explique chaque colonne.
-3. « Commit changes ». Le site se refait et s'essaie tout seul, en dix minutes environ.
+3. « Commit changes ». Le site se refait et s'essaie tout seul, en quelques minutes.
 
 ### Lancer le robot sans attendre
 
