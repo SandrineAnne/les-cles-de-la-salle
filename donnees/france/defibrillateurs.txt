@@ -1524,7 +1524,7 @@
 49.4337|3.9542|DAE_gendarmerie|3 rue de Mauchamp|intérieur|t||
 49.8976|3.6252|Gymnase DOJO Guise|133 Rue Chantraine|intérieur|f||
 49.8479|3.2852|COUR D'APPEL D'AMIENS - Place Gracchus Babeuf - Palais de Justice Saint Quentin|12 Place Gracchus Babeuf|intérieur|t|Entrée poste de sécurité - L au V 8h/17h|lun-ven 8 h-17 h
-43.1867|3.0019|Palais des Spots des Arts et du Travail (accueil)|1 boulevard Frédéric-Mistral|intérieur|t||
+46.2116|5.2444|gymnase Gabriel Voisin|19 Avenue de Jasseron|intérieur|t|hall d'entrée, face à la porte d'entrée|
 49.8446|3.2911|Police Municipale 1er étage|43 Rue d’Isle|intérieur|t|1er étage couloir CSU|
 43.1872|3.0057|Gymnase Léon Buffet|Avenue du Maréchal-Foch|intérieur|t||
 43.1859|3.0096|Tribunal Judiciaire de Narbonne|19 Boulevard du General de Gaulle|intérieur|t|Entrée à gauche|24 h sur 24
@@ -3306,11 +3306,11 @@
 43.7150|7.2376||185 Route de Saint-Pierre de Féric|intérieur|t|A l'entrée, à l'accueil|
 43.6769|7.1966|Parc des sports charles ehrmann - halle|147 boulevard du mercantour|intérieur|f|entrée|
 43.6777|7.1964|Parc des sports charles ehrmann - centre de médecine sportive|155 boulevard du mercantour|intérieur|f|salle d'attente|
-43.6720|7.2034|Complexe sportif du mercantour|114 boulevard du mercantour|intérieur|t|couloir de la salle de danse|
+46.2093|5.2433|Ecole des Dîmes|7 Rue du Revermont|intérieur|t|hall RDC entre préau couvert de l'élémentaire et accès PMR à l'école|
 43.6622|7.1487|CINEMA ESPACE CENTRE|5 Avenue de Verdun|intérieur|t||
 43.6640|7.1478|Ville de Cagnes sur Mer Ecole élementaire Jules Ferry|3 Place Gabriel Péri|extérieur|t||24 h sur 24
 43.6621|7.1487|Ville de Cagnes sur Mer Complexe Cinéma Espace Centre|5 Avenue de Verdun|intérieur|f||
-43.6720|7.2030|GS Bois de boulogne maternelle|2 rue de la Santoline|intérieur|f||
+49.8329|3.3094|Gymnase Eugène CORETTE|7 Rue Briatte|intérieur|t|Entrée sur la Gauche|
 48.5329|-2.0609|SAS SODIAC|2 La Ville des Champs|intérieur|f||
 48.4234|-2.4509|CardiAid|14 Rue du 14 Juillet|extérieur|t||24 h sur 24
 43.6625|7.1501|CITE MARCHANDE|7 Rue Jean-Raymond Giacosa|extérieur|t||24 h sur 24
@@ -4325,7 +4325,7 @@
 49.4697|5.0356|PA 1|7 Rue Principale|extérieur|t|BATIMENT MAIRIE|24 h sur 24
 43.7460|7.2895|Emmaus Cote d'Azur - 158 chemin des Arnaud - Angle droit Entrée|158 chemin des Arnaud|intérieur|t|Angle droit Entrée - 7j7 24h24|24 h sur 24
 43.7460|7.2895|Emmaus Cote d'Azur - 158 chemin des Arnaud - Château Hall|158 chemin des Arnaud|intérieur|t|Château Hall - 7j/7 24h/24|24 h sur 24
-48.7352|1.3447|GYMNASE VIOLETTE COURTOIS||extérieur|t||
+43.6781|7.2134|Animanice Caucade|111 avenue sainte marguerite|intérieur|t|face à la banque d'accueil|
 49.4194|4.2540|BERGNICOURT - Mairie|11 Rue de Roizy 08300 Bergnicourt|intérieur|f||lun-ven 9 h-17 h
 49.3991|4.4238|MAIRIE|26 Rue Principale|extérieur|t||24 h sur 24
 48.7366|1.3686|UDTL|15 Rue de Senarmont|extérieur|t||
@@ -5151,7 +5151,7 @@
 43.0062|1.1267||588 Rn 117 RTE de Toulouse|intérieur|t|A côté des caisses_x000D_|
 48.0569|4.1404|Eclor Boissons - Chaource - 5 rue du Croc du Gre - A l'accueil porte a fond à droite dans le bungalow de chantier.|5 rue du Croc du Gre|intérieur|t|A l'accueil porte a fond à droite dans le bungalow de chantier. - L au V 8h30/12|lun-ven 8 h 30-12 h et 13 h-16 h 30
 48.0595|4.1444|COLLEGE AMADIS JAMYN|17 Rue de la Cordeliere|intérieur|f|le DAE est situé dans l'enceinte du collège accessible uniquement pendant les he|
-48.3055|4.0331|COLLEGE PIERRE BROSSOLETTE|116 Avenue du Général Sarrail|intérieur|f|le DAE est situé dans l'enceinte du collège accessible uniquement pendant les he|
+43.6782|7.2132|EASY D.E.A|111 avenue ste Margueritte|intérieur|t|A l'accueil|
 43.7811|1.3538|BURGER KING CASTELNAU|7|intérieur|t||
 48.3033|4.0351|ECOLE MATERNELLE|1 Mail de la Croix aux Filles|extérieur|f||
 48.3076|4.0475|EASY LIFE D.E.A|20 80 bis rue des Marots|intérieur|t|? l'entr?e|
@@ -6778,7 +6778,7 @@
 43.8819|4.8642|Departement des Bouches du Rhone - 210 avenue Pierre de Coubertin - Salle des professeur|210 avenue Pierre de Coubertin|intérieur|t|Salle des professeur - L au V 6h/20h|lun-ven 6 h-20 h
 46.8253|1.6841|Centre social Vaugirard|95 Rue de Vaugirard|intérieur|t|Au fond à gauche du hall central|
 43.8823|4.8660|AUTOMATIQUE|31 210 avenue Pierre de Coubertin|intérieur|t|Salle des professeurs|
-43.1866|3.0016|Piscine Palais des Spots des Arts et du Travail|1 boulevard Frédéric-Mistral|intérieur|t||
+43.1902|3.0229|Gymnase Le Vignolet|53 avenue Montesquieu|intérieur|t||
 43.2857|5.5487||200 avenue manouchian|intérieur|t|caisses|
 43.1853|5.6004|COLLEGE VIREBELLE|354 chemin Puits Brunet|intérieur|f||
 46.8854|1.7147|Salle des fêtes|20 Route de la Mairie|extérieur|t|Face extérieure entrée principale salle des fêtes|24 h sur 24
@@ -7022,9 +7022,9 @@
 43.4146|5.2112|MEDIATHEQUE|Rue Figueras|intérieur|f||
 43.4149|5.2086|GCC REHA - AIRBUS S01|Aéroport International Marseille-Provence|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
 47.3844|0.6948|COLLEGE MICHELET|49 Rue Parmentier|intérieur|f||
-43.4109|5.2050|Departement des Bouches du Rhone - Avenue du Général de Gaulle - Accueil collège|Avenue du Général de Gaulle|intérieur|t|Accueil collège - L M J V 7h30-18h30 Me 7h30-13h00|lun 7 h 30-18 h 30 ; mer 7 h 30-13 h ; jeu-ven 7 h 30-18 h 30
+43.1898|3.0231|LYCEE LOUISE MICHEL|2 rue Jean Moulin Bp 828|intérieur|f||
 47.3835|0.6975|Centre de vie du Sanitas|10 place neuve|intérieur|t||
-43.4110|5.2057|COLLEGE GEORGES BRASSENS|Avenue du General de Gaulle|intérieur|f||
+43.5039|4.9875|SALLE POLYVALENTE|Place Jf Champollion|intérieur|f||
 47.4355|0.6840|LYCEE CHOISEUL|203 Rue des douets|intérieur|f|Batiment D|
 43.4056|5.2253|CTM|3 Rue Lucien Servanty|intérieur|f||
 47.4357|0.6798|GROUPE SCOLAIRE PAUL FORT|88 Rue des douets|intérieur|t||
@@ -7085,13 +7085,13 @@
 43.3003|5.3666|ECOLE ELEMENTAIRE MAJOR EVECHE|41a Rue de l’eveche|intérieur|t||
 43.3008|5.3668|MAISON POUR TOUS LE PANIER|66 rue de l Eveche|intérieur|t||
 43.3014|5.3719|Association Contact Club - 2 rue Louis Astouin - Club ASTOUIN|2 rue Louis Astouin|intérieur|t|Lieu d’accueil jeunes Contact Club ASTOUIN - L au S 09h /20h|lun-ven 9 h-20 h
-43.3088|5.3845|GROUPE SCOLAIRE MARCEAU (ELEMENTAIRE+MATERNELLE)|1 Rue massena|intérieur|t|Installation effectuée sur Maternelle|
-43.3061|5.3936|ECOLE ELEMENTAIRE LEVERRIER|6 Place Leverrier|intérieur|t||
+43.5042|4.9867|GYMNASE BUDOKAN|Place Jf Champollion|intérieur|f||
+43.2858|5.4709|COLLEGE CHATEAU FORBIN|286 boulevard de Saint Marcel|intérieur|f||
 43.3140|5.3990|CENTRE MUNICIPAL D'ANIMATION DES CHUTES LAVIE|10 Boulevard anatole france|intérieur|t||
 44.5239|2.7599|Salle Animation Recoules|2 Rue Maurice Lagriffoul|extérieur|t||24 h sur 24
 43.3140|5.4009|CENTRE MUNICIPAL D'ANIMATION VELTEN|Impasse Velten|intérieur|t||
-43.2997|5.4039|ECOLE ELEMENTAIRE BOISSON|127 boulevard Boisson|intérieur|t||
-43.3004|5.4039|COMPLEXE VALLIER SALLE VALLIER||intérieur|t||
+43.2857|5.4715|Departement des Bouches du Rhone - 286 boulevard Saint Marcel - Dans la loge|286 boulevard Saint Marcel|intérieur|t|Dans la loge - L Ma J V 8h/17h Me 8h/12h|lun-mar 8 h-17 h ; mer 8 h-12 h ; jeu-ven 8 h-17 h
+43.2868|5.4569|GYMNASE GIMON|72 Rue gimon|intérieur|t||
 43.3003|5.3998|Cinéma Pathé Madeleine|36 Avenue du marechal foch|intérieur|t|A droite à l'entrée principale du cinéma, près du point de contrôle d'accès en s|lun-dim 13 h-23 h
 43.2993|5.4013|ESPACE MUSICAL CENTRE HYPERION|2Bis Avenue du marechal foch|intérieur|t||
 44.5210|2.7731|Tennis Club Complexe de Perse|40 Avenue Pierre Monteil|extérieur|t||24 h sur 24
@@ -7103,20 +7103,20 @@
 45.4046|5.9779|LA BUISSIERE|31 Place de la Mairie|extérieur|t||24 h sur 24
 43.2903|5.3695|ECOLE ELEMENTAIRE CORDERIE|33 Boulevard de la corderie|intérieur|t||
 44.2891|2.6007|Salle des fêtes|192 Rue Marcel Pagnol|extérieur|t||24 h sur 24
-43.2679|5.3935|B&B MARSEILLE PRADO VELODROME|6 allee Marcel Leclerc|intérieur|t|Hall d'entrée face aux WC|24 h sur 24
-43.2684|5.3922|GROUPE SCOLAIRE CITE AZOULAY|21 Rue raphael|intérieur|t||
+43.2859|5.4561|CRÊCHE VALBARELLE|28 Avenue de l’abbe lanfranchi|intérieur|t||
+43.2964|5.4891||17 1920 avenue de Provence|intérieur|t|Au gymnase, dans l'entrée|
 43.2329|5.3583|STADE MONTREDON MICHELIER|4 Traverse de la marbrerie|intérieur|t||
-43.2332|5.3576|CENTRE MUNICIPAL D ANIMATION LES CALANQUES MONTREDON|2 Traverse de la Marbrerie|intérieur|t||
+43.2977|5.4876|GYMNASE LA VALENTINE RUISSATEL|30 Chemin vicinal vicinal des accates|intérieur|t||
 45.4528|5.2904|CHAMPIER|914 Route des Alpes|extérieur|t|A l'extérieur de la mairie/école.|24 h sur 24
 43.2657|5.3875|CENTRE SOCIO CULTUREL SAINT GINIEZ MILAN|38 Rue raphael ponson|intérieur|t||
 43.2657|5.3872|GROUPE SCOLAIRE ETIENNE MILAN (ELEMENTAIRE+MATERNELLE)|34 Rue etienne milan|intérieur|t||
 45.4679|5.9877|Chapareillan|264 Chemin des Ecoliers|intérieur|f|mur intérieur à l'entrée|
 45.4670|5.9872|Chapareillan - Local motard|165 Chemin des Ecoliers|extérieur|t|mur extérieur devant local motard|24 h sur 24
 43.2587|5.3888|COMPLEXE JEAN BOUIN-LOGE GARDIENS|30 Rue callelongue|intérieur|t||
-43.2604|5.3869|DIRECTION DES PARCS ET JARDINS (BATIMENT DIRECTION)|48 Avenue clot bey|intérieur|t||
+43.2836|5.4346|ECOLE ELEMENTAIRE SAINT LOUP CENTRE|130 Boulevard de Saint Loup|intérieur|t||
 43.2589|5.3851|MUSEE CHÂTEAU BORRELY|132 Avenue clot bey|intérieur|t||
-43.2521|5.3804|AUBERGE DE JEUNESSE BONNEVEINE|47 Impasse du docteur bonfils|intérieur|t||
-43.2514|5.3823|GYMNASE DU SABLIER|53 Boulevard du sablier|intérieur|t||
+43.2828|5.4350|LYCEE GENERALTRCHNOLOGIE MARCEL PAGNOL|128 bd de Saint Loup|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
+43.3070|5.4486|GYMNASE LES CAILLOLS|Rue de la sauge|intérieur|t||
 45.5822|4.8159|DSA Ehpad Chasse sur Rhône 2|195 Montée Saint Martin|intérieur|t||
 45.5784|4.8050|CHASSE-SUR-RHONE 4|251 Rue du Sentier|intérieur|t|RDC. A l'intérieur de la bibliothèque.|
 43.2648|5.4208|Departement des Bouches du Rhone - Traverse Régny Place Didier Garnier - Hall d’entrée du gymnase à droite en entrant|Traverse Régny Place Didier Garnier|intérieur|t|Hall d’entrée du gymnase à droite en entrant - L Ma J V 8h/16h30 Me 8h/12h + sel|lun-mar 8 h-16 h 30 ; mer 8 h-12 h ; jeu-ven 8 h-16 h 30
@@ -7128,8 +7128,8 @@
 43.2697|5.4008|DISTRICT PROVENCE FOOTBALL|74 rue Raymond Tissere|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
 43.2411|5.3967|Departement des Bouches du Rhone - 36 chemin du Roy d'Espagne - A l’accueil, tout de suite à droite en entrant|36 chemin du Roy d’Espagne|intérieur|t|A l’accueil, tout de suite à droite en entrant - L Ma J V 7h20/17h30 Me 7h20/12h|lun-mar 7 h 20-17 h 30 ; mer 7 h 20-12 h 15 ; jeu-ven 7 h 20-17 h 30
 43.2398|5.3972|Decathlon Bonneveine|45 Chemin du roy d’espagne|intérieur|t|Disponible à l'accueil du magasin et mis en évidence|
-43.2834|5.4020|JUDO CLUB MENPENTI (GYMNASE DE LA REMUSADE)|6 Impasse de la remusade|intérieur|t||
-43.2804|5.4005||28 Boulevard fernand bonnefoy|intérieur|t||lun-ven 9 h-18 h
+43.3072|5.4475|Departement des Bouches du Rhone - 66 rue de la Sariette - Dans le couloir des bureaux administratifs en face du secrétariat|66 rue de la Sariette|intérieur|t|Dans le couloir des bureaux administratifs en face du secrétariat - L Ma J V 7h4|lun-mar 7 h 45-17 h 30 ; mer 7 h 45-12 h ; jeu-ven 7 h 45-17 h 30
+43.2985|5.4403|MAIRIE 11 ET 12 EME ARRONDISSEMENTS (6eme secteur)||intérieur|t||
 43.2839|5.4204|DAC 13 SUD|250 Bld Mireille Lauze|intérieur|f||
 43.2849|5.4222|STADE LEDEUC|282 Boulevard mireille lauze|extérieur|t||
 43.2765|5.4086|Departement des Bouches du Rhone - 73 rue Alfred Curtel - A la vie scolaire|73 rue Alfred Curtel|intérieur|t|A la vie scolaire - L au V 7h30/18h|lun-ven 7 h 30-18 h
@@ -7155,7 +7155,7 @@
 45.1513|5.7188|ECHIROLLES - GYMNASE CROIX DE VERINES|23 Avenue du 8 mai 1945|intérieur|t||
 45.1388|5.7200|SALLE POLYVALENTE ANDRE MARTIN|26 Avenue de la République|intérieur|f||
 43.2988|5.3677|CENTRE D'ANIMATION ET DE LOISIRS REFUGE|25 Rue du refuge|intérieur|t||
-45.1559|5.7294|ECHIROLLES - GYMNASE JEAN VILAR|2 Rue Jean Vilar|intérieur|t||
+43.2987|5.4396|STADE JEAN DATO GRANDE BASTIDE CAZAULX|82 Boulevard bouyala d’arnaud|intérieur|t||
 44.1026|3.0765|SOUS PREFECTURE MILLAU|39 Avenue de la République|intérieur|t|le défibrillateur est situé dans le hall d'entrée de la sous préfecture|
 45.1507|5.7185|Salle des Fêtes Echirolles|21 Avenue du 8 mai 1945|intérieur|f||
 45.1474|5.6941|GIFI ECHIROLLES - GRENOBLE (Concession Tati)|13 c RUE COMBOIRE|intérieur|t|a l entrée du magasin|
@@ -7735,7 +7735,7 @@
 43.6153|-0.6365|Salle polyvalente|60 Place des Arènes|extérieur|t||24 h sur 24
 43.6042|-0.5412|Salle polyvalente (hall accessible)||intérieur|f||
 43.3453|5.4610|Departement des Bouches du Rhone - 13 avenue Frédéric Chevillon - MBA Plan de Cuques|13 avenue Frédéric Chevillon|intérieur|t|Accueil à gauche après l’entrée - L au V 9h/12h30 13h30/16h45|lun-ven 9 h-12 h 30 et 13 h 30-16 h 45
-43.8938|-0.5142|Théatre du Péglé|1 Rue du Commandant Pardaillan|extérieur|t||24 h sur 24
+43.3035|5.4191|MAISON POUR TOUS SAINT BARNABE|Rue Gustaves Salicis|intérieur|t||
 43.8952|-0.4809|Salle Barbe d'or|444 Chemin des Sports|intérieur|f||
 43.6533|5.2649|Hotel DIEU|1 Avenue de Verdun|intérieur|f|Dans le Hall sur la droite|
 43.3531|5.4672|EASY LIFE AUTOMATIQUE|470 Avenue louis pasteur|intérieur|t|A la loge|
@@ -7815,7 +7815,7 @@
 43.5414|-1.3867|Espace Jean Rameau|4 Place Jean Rameau|extérieur|t||24 h sur 24
 43.5306|5.4587|Résidence seniors Nohée Aix- Rambot|2 Avenue du Docteur Fernand Aurientis|intérieur|t||24 h sur 24
 43.6714|-1.0399|Hall des sports|320 Route du Bourg|extérieur|t||24 h sur 24
-43.7266|-1.0525|Collège Jean Moulin SAINT-PAUL LES DAX|304 Rue Jean Oddos|intérieur|f||
+43.3030|5.4179|CENTRE MUNICIPAL D ANIMATION SAINT BARNABE|29 Rue serie|intérieur|t||
 43.7359|-1.0358|Collège Danielle Mitterrand SAINT-PAUL LES DAX||intérieur|f||
 43.5246|5.4560|13 PLACE JOHN REWALD|13 Place John Rewald|intérieur|f||
 43.8635|-0.5919|Ecole de Saint-Perdon|45 Rue des Écoles|extérieur|t||24 h sur 24
@@ -8548,7 +8548,7 @@
 47.2125|-1.5713|Ecole maternelle Lamoricière|14 bis Rue Lamoricière|extérieur|t|A l’extérieur Cour|
 47.2616|-1.5146|GYMNASE JEAN VINCENT|4 Rue Marcel et Marie Michel|intérieur|f||
 49.1887|-0.3853|GYMNASE DUNOIS|18 rue de Secqueville|intérieur|t||
-47.2282|-1.5123|GYMNASE RAPHAEL LEBEL|16 Boulevard Auguste Péneau|intérieur|f||24 h sur 24
+43.3394|5.4214|ECOLE MATERNELLE DES BALUSTRES|4 Chemin n-d de consolation|intérieur|t||
 49.1884|-0.3868|MAISON DE QUARTIER SAINT PAUL|30 rue de Secqueville|intérieur|t||
 49.1944|-0.3869|GYMNASE CHEMIN VERT|2 rue de Champagne|intérieur|t||
 47.2721|-1.5167|GYMNASE JEAN JAHAN|509 Route de Saint Joseph|extérieur|t||24 h sur 24
@@ -8557,7 +8557,7 @@
 47.2229|-1.5952|MAISON DE QUARTIER DERVALLIERES|5 Rue Auguste Renoir|intérieur|f|DANS LA SALLE FESTIVE AU RDC|24 h sur 24
 49.1796|-0.3746|GYMNASE HALLE DES GRANGES|15 rue du Carel|intérieur|t||
 43.4151|5.2168|Eurofins Labazur Provence - 6 boulevard Frederic Mistral - Salle d'attente laboratoire Marignane|6 boulevard Frederic Mistral|intérieur|f|Salle d'attente laboratoire Marignane - L au V 6h30/13h30 S 7h/12h|
-47.2417|-1.5209|Ecole maternelle Gustave Roch|24 Boulevard Gustave Roch|intérieur|f|A l’intérieur Salle de motricité|
+43.3406|5.4198|Habitat Pluriel - 105 bis chemin de Château Gombert - La Marie|105 bis chemin de Château Gombert|intérieur|t|Dans le hall d'accueil à droite - 7j/7 24h/24|24 h sur 24
 49.1584|-0.3401|ECOLE ALBERT CAMUS|11 rue de Geneve|intérieur|t||
 49.1585|-0.3379|GYMNASE ALBERT CAMUS|6 boulevard de la Charite|intérieur|f||
 49.1856|-0.3762|GYMNASE HASTINGS|12 rue Robert le Magnifique|intérieur|t||
@@ -8568,7 +8568,7 @@
 49.1819|-0.3842|EHPA HAIE VIGNE|29 rue Damozane|intérieur|t||
 49.1685|-0.3409|GYMNASE VICTOR LEPINE|12 rue Chanoine Vautier|intérieur|f||
 49.1684|-0.3421|MAISON DE QUARTIER SAINTE THERESE|8 rue Chanoine Vautier|intérieur|f||
-47.2140|-1.6052|GYMNASE DE LA DURANTIERE|68 Rue de la Durantière|intérieur|t||
+43.3254|5.4245|MDS LE NAUTILE - DPMIS ENFANCE|29 avenue de Frais Vallon Immeuble le Nautile|intérieur|f||
 43.7941|4.8277||11 ZAC de la gare|intérieur|t|Couloir des caisse a côté de la loge vigile|
 47.2351|-1.5227|GYMNASE DU CROISSANT|29 Rue du Croissant|intérieur|f||
 49.1572|-0.3608|GYMNASE MARCEL PAGNOL (FLEURY SUR ORNE)|10 bis RUE DU 19 MARS 1962|intérieur|f||
@@ -8648,8 +8648,8 @@
 49.1841|-0.3610|EGLISE SAINT PIERRE|Place Saint Pierre|intérieur|t||
 49.1834|-0.3605|PHARMACIE DU PROGRES|2 boulevard des Allies|extérieur|t||24 h sur 24
 49.1865|-0.3627|MUSEE DES BEAUX ARTS|1 le Chateau|intérieur|t||
-43.3088|5.3845|LUDOTHEQUE SIMONE DE BEAUVOIR|2 Rue massena|intérieur|t||
-43.3067|5.3946|DIRECTION DES REGIES ET DE L'ENTRETIEN|91 Boulevard camille flammarion|intérieur|t||
+43.3240|5.4241|ECOLE MATERNELLE ROSE FRAIS VALLON SUD|26 avenue de frais vallon|intérieur|t||
+43.3315|5.4574|GYMNASE LA CROIX ROUGE|30 Avenue Fournacle|intérieur|t||
 49.1895|-0.3690|EGLISE SAINT JULIEN|3 rue Malfilatre|intérieur|t||
 49.1784|-0.3598|Inolya - 7 Place Marechal Foch - Hall d'accueil|7 Place Marechal Foch|intérieur|t|Hall d'accueil - L au V 8h30/12h30 13h30/17h30|lun-ven 8 h 30-12 h 30 et 13 h 30-17 h 30
 49.1825|-0.3590|CCAS|45 rue de Bernieres|intérieur|t||
@@ -8833,7 +8833,7 @@
 49.1203|-0.1695||9 La haie au blanc|intérieur|f|Accueil|
 49.2809|-0.7124||23bis 54 bis rue saint patrice|intérieur|t|Caisses|
 49.2058|-0.3251|K1 SPEED CAEN|Pard d Activites Val Saint Clair rue de la Pompe|intérieur|f||
-49.2092|-0.3249|LES 3 PETITS PAS|1604 Quartier du Bois|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
+43.3322|5.4566|ECOLE ELEMENTAIRE CROIX ROUGE CAMPAGNE|14 Avenue fournacle|intérieur|t||
 47.7842|1.6235|CRECHE LA VALLEE DU RU BEAUENCY|6 Rue Julie Lour|extérieur|t||24 h sur 24
 43.2984|5.3743|022460 - FORMASUP|2 Rue henri barbusse|intérieur|f|cuisine|
 49.2023|-0.3330|VYV 3 Normandie - 58 avenue de la Grande Cavée - Accueil du centre médical|58 avenue de la Grande Cavée|intérieur|f|Accueil du centre médical - L au V 9h/12h 13h30/17h|lun-ven 9 h-12 h et 13 h 30-17 h
@@ -9365,7 +9365,7 @@
 47.1501|-0.7603|BISCUITS BOUVARD BISCUITS SAINT GEORGES||intérieur|t||
 44.9269|2.4459|HDD ATRIUM|28 Boulevard Gambetta|intérieur|t|Dans l'Atrium de l'Hôtel du Département, derrière le pilier face à l'entrée|
 47.0636|-0.8578|Lycee La Providence|33 Avenue Gustave Ferrié|extérieur|t||
-47.0447|-0.8818|Défibrilateur de la salle Demiannay|90 Rue Honoré de Balzac|intérieur|t||
+43.3332|5.4390|EGLISE SAINT PATRICE LA CROIX ROUGE|211 avenue de la Croix Rouge|intérieur|t||
 43.3527|5.4696|24684 PDC N°20 CAPC|166 Rue Collette Besson|intérieur|f||
 46.9964|-0.8924|Défibrilateur de la Mairie du PSB|71 Rue Nationale|extérieur|t|Poser sur le fronton de la mairie|24 h sur 24
 47.0659|-0.8850|Défibrilateur de la salle Rambourg|32 Rue de Rambourg|extérieur|t||24 h sur 24
@@ -11232,11 +11232,11 @@
 46.7251|2.4870|CMP Orval|12 Route de Culan|intérieur|t|Entrée principal|
 47.1520|1.9911|Maison Communale Massay|34B rue Pasteur|extérieur|t||24 h sur 24
 47.1522|1.9909||34 Rue Pasteur|extérieur|t||24 h sur 24
-49.1339|6.1729|CENTRE D'ANIMATION CULTUREL ET SOCIAL G.LACOUR|6 Rue Yvan Goll|intérieur|t|Dans l'entrée|
+43.3333|5.4357|CENTRE SOCIAL VAL PLAN BEGUDE|14 Rue Antonin Régnier|intérieur|t||
 47.1542|1.9951|Médiathèque Massay|24 Avenue du Marechal Foch|extérieur|t||24 h sur 24
 47.0440|2.9146|MENETOU COUTURE - Mairie|28 Rue Principale 18320 Menetou-Couture|extérieur|t||24 h sur 24
 49.3425|0.0988|l'Orange bleue Deauville|13 Rue des Anciennes Salines|intérieur|t||
-49.1232|6.2244|ECOLE PRIMAIRE LA CORCHADE|23 Rue Faulquenel|intérieur|f|Dans l'entrée|
+43.3185|5.3896|ECOLE ELEMENTAIRE SINONCELLI|51 Rue boisselot|intérieur|t||
 49.3400|0.0803|Hotel du Golf Barriere - Le Mont Canisy - Clos du Mont Canisy|4 Le Mont Canisy|intérieur|f|Réception hôtel du golf - 7j/7 24h/24|24 h sur 24
 49.3399|0.0803|Hotel du Golf Barriere - Le Mont Canisy - Clos du Mont Canisy|4 Le Mont Canisy|intérieur|f|Clos du Mont Canisy - Réception - selon présence du personnel|
 49.3400|0.0802|Hotel du Golf Barriere - Clos du Mont Canisy - Le Mont Canisy|Clos du Mont Canisy|intérieur|t|Réception hôtel du golf - 7j/7 24h/24 accessible uniquement avec un badge|24 h sur 24
@@ -11530,7 +11530,7 @@
 46.9851|3.1578|Quai de Mantoue|29 Quai de Mantoue|extérieur|t||24 h sur 24
 46.9754|3.1605|Stade Pré Fleuri|2d Rue Georges Malville|intérieur|t||
 46.9821|3.1602|pont de Loire Camping|26 Faubourg de Lyon|extérieur|t||24 h sur 24
-46.9998|3.1465|Stade Faidherbe|54 Rue Faidherbe|intérieur|t||
+43.3184|5.3894|ECOLE MATERNELLE SINONCELLI|49 Rue boisselot|intérieur|t||
 45.1595|1.5346|SERVICE EDUCATION|10 Place Saint Pierre|intérieur|t|À l'accueil|lun-ven 8 h 30-12 h 30 et 13 h 30-17 h
 45.1596|1.5349||2 Rue Basse|intérieur|t|Accueil|lun-ven 9 h-18 h
 47.0844|3.0939|Gymnase Pougues Les Eaux||extérieur|t|A coté de l'entrée du gymnase|
@@ -13122,7 +13122,7 @@
 48.1421|-2.6070||4 Passerelle de la Mairie|extérieur|t|SALLE POLYVALENTE COUVRANT LA MAIRIE L ECOLE ET LE TERRAIN DE FOOT|24 h sur 24
 46.1561|-1.1486|Hotel La Fabrique - 7 rue de la Fabrique - derrière la réception|7 rue de la Fabrique|intérieur|t|derrière la réception - 7j/7 24h/24|24 h sur 24
 48.1794|-2.5962|RuelleDes2Ages- rue des Ecoles|33 Rue du 6 Août|extérieur|t|En face du 7 rue des Ecoles ( DAE Couvrant les écoles élémentaires, maternelle e|24 h sur 24
-50.9391|1.8767|FREDEASY LIFE Salle de Sports NOUVELLE FRANCE|420 Rue Guillaume Apollinaire|intérieur|t||
+43.3174|5.3925|COLLEGE ALEXANDRE DUMAS|37 Traverse de Gilbraltar|intérieur|f||
 46.1689|-1.1531|PISCINE LA ROCHELLE|5 Rue Leonce Mailho|intérieur|f||
 48.1804|-2.5865|La Hersonnière|10 Rue des Etangs|extérieur|t|Centre Culturel de la Hersonnière + hebergement|24 h sur 24
 50.9494|1.8256|FREADEASY LIFE Salle MANDELA|9 Rue Constant Cronie|intérieur|t||
@@ -13294,7 +13294,7 @@
 45.6024|-1.0038|Polyclinique Saint Georges DAE3|6 Rue de la Crête|intérieur|t||
 45.6029|-1.0042|Polyclinique Saint Georges DAE 1|23 Boulevard Mal de l’de Tassigny|intérieur|t||
 48.5225|-2.7651|ONLINE AUTOMATIQUE|5 Rue du moulin à papier|extérieur|t|En face après le portail|24 h sur 24
-48.5171|-2.7816|SAINT BRIEUC ARMOR AGGLOMERATION - 67 rue Theodule Ribot - Piscine Hélène Boucher|67 rue Theodule Ribot|intérieur|f|Dans sac de secours (non accessible directement au public) - L Me 12h/14h J 12h/|lun 12 h-14 h ; mer 12 h-14 h ; jeu 12 h-14 h et 18 h-21 h
+43.3161|5.3908|GYMNASE GIBRALTAR|Traverse de Gibraltar|intérieur|t||
 48.5151|-2.7777|ONLINE AUTOMATIQUE|51 Rue pinot Duclos|extérieur|t|A l'accueil sur la droite|24 h sur 24
 48.5073|-2.7644|EASY LIFE D.E.A|1 4 Rue Abbé Garnier|intérieur|t|Dans le bureau num?ro 2 du hall d'accueil.|
 45.9783|-1.3267|Siblu Mer et Soleil d'Oleron - 270 route de la Bouliniere - Accueil|270 route de la Bouliniere|extérieur|t|Accueil - 7j/7 24h/24|24 h sur 24
@@ -15309,8 +15309,8 @@
 45.6998|4.8690|COLLEGE PAUL ELUARD|3 Rue Georges Lyvet|intérieur|t||
 47.2738|5.9198|SALLE SAINT-MARTIN - PELOUSEY|11 Grande rue|intérieur|f||
 47.2730|5.9136||2 112 rue jean Jaurès|intérieur|t|Entrée principale|
-45.7109|4.8892|concurrent|6 Rue des Frères Emmanuel-Joseph et Louis Amadéo|intérieur|t||
-45.7102|4.8890|Logistique|4 Rue des Frères Emmanuel-Joseph et Louis Amadéo|intérieur|f||24 h sur 24
+43.3285|5.3819|GYMNASE CANET LAROUSSE|Rue Edmond Jaloux|intérieur|t||
+43.3300|5.3799|Centre Social du Grand Canet - 43 boulevard Larousse - Centre Social du Grand Canet|43 boulevard Larousse|intérieur|t|Salle d'accueil - L au V 9h/12h30 13h30/19h|lun-ven 9 h-12 h 30 et 13 h 30-19 h
 47.2730|5.9136||2 31 rue Claude bernard|intérieur|t|Entrée principale|
 47.2729|5.9136||2 Du 11 novembre|intérieur|t|Entrée principale|
 47.2729|5.9136||2 1 Avenue FOCH|intérieur|t|Derrière caisse centrale|
@@ -16495,13 +16495,13 @@
 44.3455|4.7633|gymnase Gony|14 Place du 14 juillet|intérieur|f|Dans le hall d'entrée|lun-ven 9 h-17 h
 48.8617|2.3480|La Canopée - PC SECURITE|5 rue Pierre Lescot|intérieur|t|PC SECURITE|
 44.3492|4.7603|Gymnase Plein soleil|16 Boulevard Saint Vincent|intérieur|f|Dans le hall d'netrée à droite|lun-mar 9 h-18 h ; jeu-sam 9 h-18 h
-48.8666|2.3452|Gymnase Jean Dame|17 rue Léopold Bellan|intérieur|t||
+43.5916|5.0086|École-Van.Gogh|35 Boulevard Saint Exupery|intérieur|f||
 48.2385|-3.3154|KERTRUCKS PNEUS ROSTRENEN|12bis Rue du Roc|intérieur|t||
 48.8640|2.3615|Mairie 3EME - RDC accueil couloir gauche|2 Rue Eugène SPULLER|intérieur|t|RDC accueil couloir gauche|
 44.3464|4.7606|Maison de santée|26 Avenue du Général de Gaulle|intérieur|t|Dans le hall d'entrée à droite de la maison de santé|lun-sam 9 h-18 h
 48.8534|2.3634|Neuve St Pierre|5 rue Neuve St Pierre|intérieur|t||
 44.3455|4.7574|CCAS|33 Avenue du Général de Gaulle|intérieur|t|Dans le halle d'entrée|lun-ven 9 h-18 h
-48.8583|2.3584|Espace Blancs Manteaux|48 rue vieille du temple|intérieur|t||
+49.1856|-0.3364|SALLE SAINT JEAN EUDES|188 rue Basse|intérieur|f||
 45.2939|4.8188|Rue du Levant- SALLE OMNISPORT|15 Rue du Levant|intérieur|f|DAE situé dans le hall de la salle omnisport (buvette)|
 48.8435|2.3478|Gymnase Amyot - Hall d'entrée|3 rue Amyot|intérieur|t|Hall d'entrée|
 45.2944|4.8189|Rue du Levant-SALLE POLYVALENTE JEAN FERRAT|Rue du Leavnt|intérieur|t|DAE dans le hall d'entrée de la salle Jean FERRAT|
@@ -16515,23 +16515,23 @@
 45.2915|4.8178|DEPARTEMENT DE LA DROME - 30 rue des Ecoles - Collège Fernand Berthon|30 rue des Ecoles|intérieur|t|accueil college - L au V 7h30/17h30 hors vacances scolaires|lun-ven 7 h 30-17 h 30
 48.8584|2.2992|Gymnase Camou - Entrée gymnase|35 avenue de la bourdonnais|intérieur|t|Entrée gymnase|
 45.2936|4.8222|TER Rue des Ecoles-ADIMIN modélisme|48t Rue des Ecoles|extérieur|t|DAE extérieur au niveau de l'entrée de l'association ADIMIN|24 h sur 24
-48.8487|2.3136|Gymnase Masseran - ?|6 rue Masseran|intérieur|t|?|
+49.1899|-0.3341|CARREFOUR - HEROUVILDIS|1 Rue des Siettes|intérieur|f|ACCUEIL|
 45.2883|4.8244|XPO TRANSPORT LOCATION FRANCE|4 impasse Lucien Chautant|intérieur|f||
-48.8764|2.3060|Gymnase Jacqueline Auriol - Accueil|7 allée louis de funes|intérieur|t|Accueil|
+47.1038|2.4074|GYMNASE JEAN MOULIN|14 Rue Jean Moulin|intérieur|f||
 45.2984|4.8088|Rue du Rhône-Stade de RUGBY|2 Rue du Rhône|intérieur|t|DAE accessible lors des entrainements, matchs sportifs|
 48.5145|-2.7400|UNVSTI|8 Avenue Loucheur|intérieur|t||
 45.2897|4.9494|SALLE POLYVALENTE-ST SORLIN VALLOIRE|200 route de la Valloire|intérieur|f||
-48.8753|2.3047|Conservatoire Camille Saint Saens|208 Rue Faubourg St Honoré|intérieur|t||
-48.8760|2.3424|Gymnase Buffault - Hall d'entrée|26 rue Buffault|intérieur|t|Hall d'entrée|
+47.1049|2.4073|GS MARCEL PLAISANT - PRIMAIRE|12 rue Jean Moulin 1er Preau Entree a Gauche|intérieur|f||
+47.3370|5.0645|Mairie de Dijon - Rue Marius Chanteur - Gymnase Epirey|6 Rue Marius Chanteur|intérieur|f|Hall vestiaires - selon manifestations|
 45.2896|4.9489|DEPARTEMENT DE LA DROME - Collège Denis Brunet|170 Route de la Valloire|intérieur|t|Rez-de-chaussée hall administratif - L Ma J V 7h30/17h Me 7h30/15h|lun-mar 7 h 30-17 h ; mer 7 h 30-15 h ; jeu-ven 7 h 30-17 h
-48.5167|-2.7828|SAINT BRIEUC ARMOR AGGLOMERATION - 67 rue Théodule Ribot - Hall Maryvonne Dupureur|67 rue Théodule Ribot|intérieur|f|Local GTC - Selon utilisation|
+47.3372|5.0645|Mairie de Dijon - Gymnase Epirey|6 Rue Marius Chanteur|intérieur|t|Salle sport collectif - selon manifestations|
 45.0543|5.2999|GRAND CHAMP|345 Chemin du Grand Pre|extérieur|f|Portail entrée site (ouverture automatique entre 5h30 et 21h). Au delà, appeler |lun-dim 6 h-22 h
 48.8780|2.3452|Valeyre - Hall d'entrée|24 bis rue de rochechouart|intérieur|t|Hall d'entrée|
 45.1871|4.8152|MAISON DES ASSOCIATION-SAINT VALLIER|34 rue de la Maladiere|intérieur|f||
 48.8780|2.3449|Bibliotheque VALEYRE|24 rue de Rochechouart|intérieur|t||
-48.8749|2.3639|Centre Paris Anim' Jemmapes|116 quai de Jemmapes|intérieur|t||
+48.7492|-3.4651|Espace sportif Michel Condom|2 Chemin de l’Asptt|extérieur|t|Situé à l’extérieur des bâtiments, dans l’enceinte du stade.|
 45.1881|4.8165|SAUVEGARDE 26 - SASEP|32 rue de la Maladière - App101 -|intérieur|f||
-48.8771|2.3684|Centre animation grange aux belles - Accueil|6 rue Boy Zelenski|intérieur|t|Accueil|
+48.7503|-3.4661|Tennis Club Jean-Paul Brelivet|131 Rue de l’Aérodrome|intérieur|t|Situé dans le hall d’entrée|
 48.8540|2.3927|Centre sportif Philippe Auguste|68 avenue Philippe Auguste|intérieur|t||
 45.1766|4.8198|DEPARTEMENT DE LA DROME - Collège André Cotte|9 Rue de Picpus|intérieur|t|Hall accueil - L au V 8h/18h30|lun-ven 8 h-18 h 30
 45.1762|4.8173|GYMNASE CHALIEUX / VESTIARE RUGBY-SAINT VALLIER|7 rue de Picpus|intérieur|f||
@@ -16539,7 +16539,7 @@
 48.8368|2.3783|Parc Stationnement BERCY SEINE|210 quai de Bercy|intérieur|t|Local Gardien 01 43 47 00 01|24 h sur 24
 45.1911|4.8168|École Gisèle Halimi|1 rue Honore de Balzac|intérieur|f||
 45.1764|4.8154|SALLE DES FETES/ MUSEE/ CINEMA GALAURE-SAINT VALLIER|17 avenue Desire Valette|intérieur|f||
-48.8386|2.4109|Gymnase Alain Mimoun|15 rue de la nouvelle caledonie|intérieur|t||
+48.5165|-2.7880|ONLINE AUTOMATIQUE|36 34 Rue Jean Magloire d’Orange|extérieur|t|Derrière le gymnase au niveau de l'école|24 h sur 24
 45.1785|4.8147|MAIRIE DE SAINT VALLIER|2 place du Dr Auguste Delaye|intérieur|f||
 45.1776|4.8155|ECOLE DUMONTEIL- SAINT VALLIER|1 rue des Fabriques|intérieur|f||
 49.8564|0.9962|STADE MICHEL LECLERC|100 Rue du Stade|extérieur|f|SOUS LE PREAU DE LA BUVETTE|24 h sur 24
@@ -17956,7 +17956,7 @@
 46.3221|-0.4580|PLACE DE LA BRECHE HAUT|20 Avenue Jacques Bujault|extérieur|t||24 h sur 24
 46.3061|-0.4494|STADE MASSUJAT-CSC GOISE|59 Rue Massujat|extérieur|t||24 h sur 24
 46.3502|-0.4682|SALLE DES FETES DE SAINTE PEZENNE|12 Rue du Moulin d’Ane|intérieur|f||
-48.7363|1.3444||2 rue Salvador allende|intérieur|t|Loge|
+48.5148|-2.7908|ONLINE AUTOMATIQUE|64e Rue de Jersey|extérieur|t|A droite de l'entrée du gymnase|24 h sur 24
 46.9524|-0.5924|COMMUNE NUEIL LES AUBIERS|Allée de la Ronde - Parc Saint-Hubert|extérieur|t||24 h sur 24
 46.9522|-0.5923|COMMUNE NUEIL LES AUBIERS|Allée de la Ronde|intérieur|f||
 48.7349|1.3616|/ COMMISSARIAT|3 Place d’Evesham|intérieur|t||24 h sur 24
@@ -19173,7 +19173,7 @@
 46.6463|-0.7377|SALLE BONSEJOUR|Rue Bonséjour|extérieur|t||24 h sur 24
 46.6531|-0.7489|SALLE CLEMENCEAU|30 Avenue georges clemenceau|extérieur|t||24 h sur 24
 46.5029|-1.7364|SALLE PIERRE DE COUBERTIN|2 Allée du parc Coubertin|intérieur|t|DANS LE HALL D'ENTREE - A DROITE|
-46.5024|-1.7380|SALLE CULTURELLE DE LA GARGAMOËLLE|3 Allée du Parc Coubertin|extérieur|t|EN EXTERIEUR > AU NIVEAU DE L'ENTREE PRINCIPALE|24 h sur 24
+48.4438|1.5147|/ COLLEGE|1 Rue Jules Hetzel|intérieur|t||lun-ven 9 h-18 h
 45.1385|4.9419|Mairie de Bren - 1 place des combettes - stade de foot|1 place des combettes|extérieur|t|Vestiaire du footbal - 7J7 24h/24|24 h sur 24
 46.4911|-1.7397|SALLE DES SPORTS DES PLESSES|105 Rue des Plesses|intérieur|f|ENTREE HAUTE - ENTRE L'ESCALIER ET LE BAR|
 45.1385|4.9419|Mairie de Bren - 1 place du savoir - École primaire|1 place du savoir|extérieur|f|École primaire - L M J V 07h30/18h00|24 h sur 24
@@ -19382,7 +19382,7 @@
 41.3883|9.1535|Mairie de Bonifacio - 0 Rue des Moulins - Villa Cargaventu|0 Rue des Moulins|intérieur|t|à l'entrée sur la droite du couloir - L au V 8h30 12h / 14h 17h|lun-ven 8 h 30-12 h et 14 h-17 h
 44.5648|5.0119|MAIRIE DE EYZAHUT - 2 place de la Mairie - Bord de rue|2 place de la Mairie|extérieur|t|Bord de rue - 7j/7 24h/24|24 h sur 24
 41.3893|9.1633|HOTEL SOLEMARE||intérieur|t|l'appareil se situe dans le hall|24 h sur 24
-46.5910|-1.3181|EHPAD RESIDENCE COTEAUX DE L'YON|7 Rue de la liberté|intérieur|f||
+48.4433|1.5112|ONLINE AUTOMATIQUE|2 5 rue des hauts de chartres|extérieur|t|Sur la facade arrière du bâtiment_x000D_ Au niveau du parking|24 h sur 24
 46.5824|-1.3721|CHAILLE SOUS LES ORMEAUX 1|26 Rue du petit moineau|intérieur|t|salle polyvalente|24 h sur 24
 46.5460|-1.6735|COMMUNE SAINTE FOY|69 Rue Maurice Raimbaud|extérieur|t||24 h sur 24
 46.8514|-1.1744|COM COM DU PAYS DE SAINT FULGENT|1 Place de chevigne|extérieur|t||24 h sur 24
@@ -19495,7 +19495,7 @@
 44.7757|4.8365|PETANQUODROME|4 Rue des renoncees|extérieur|t|En façade|24 h sur 24
 46.6499|0.3756|Mairie Chasseneuil du Poitou - Moulin d'Anguitard|Impasse du Moulin|extérieur|t||24 h sur 24
 46.6565|0.3777|Mairie Chasseneuil du Poitou - Parc des ecluzelles|12 Rue du Stade|extérieur|t||24 h sur 24
-46.8046|0.5491|COLLEGE GEORGE SAND|11 Rue Arthur Ranc|intérieur|f||
+48.4212|-4.4585|SALLE MICHEL LE DOARE|Rue Ferdinand de Lesseps|extérieur|t|FACADE A COTE DE L'ENTREE|24 h sur 24
 42.7004|9.4472|IMAGERIE.FR -NOUVELLE HAUTE CORSE - CLINIQUE MAYMARD|13 rue Marcel Paul|intérieur|f||
 46.7997|0.5318|MDSP|4 Rue René Cassin|intérieur|t||
 42.6978|9.4510|parking marché Bastia|1 Rue Cardinal Viale Prelat|intérieur|t|Parking place du marché, dans la loge du gardien|24 h sur 24
@@ -19553,7 +19553,7 @@
 46.7873|0.1834|COLLEGE GEORGE DAVID||intérieur|t||
 46.7874|0.1829|Mairie|25 Rue Maurice Aguillon|extérieur|t||24 h sur 24
 46.6215|0.4197|MAIRIE DE MONTAMISE - Rue du Cèdre - Local Jeunes|3 Rue du Cèdre|extérieur|t|Façade local jeunes - 7j/7 24h/24|24 h sur 24
-46.4163|0.8504|LECLERC|2 Avenue de Provence|intérieur|f||
+48.4216|-4.4583|Centre technique|0 rue Ferdinand de Lesseps|extérieur|t||24 h sur 24
 42.3051|9.1559|Fac de lettre UNIV|21 Avenue Jean Nicoli|intérieur|t|Entrée du bâtiment, au niveau des escaliers|
 42.3031|9.1545|Ecole Poretta Corte|1b Résidence la Restonica|intérieur|t|Ecole PORETTE Salle de pause|
 46.6018|0.8670|Mairie de Nalliers - Mairie|1 Rue des Ecoles|extérieur|t||24 h sur 24
@@ -20209,7 +20209,7 @@
 48.6353|2.4245|STADE DU PARC DES LOGES||intérieur|f|VESTIAIRE|
 43.8075|4.2296|500 Saint Dionisy - 13 chemin d'Azord - FRESH|13 chemin d’Azord|intérieur|t|A côté des caisses du magasin - L au Me V au D 8h30/19h|
 48.6338|2.4278|GYMNASE BONAPARTE|203 Rue Bonaparte|intérieur|f||
-48.6328|2.4334|GYMNASE JEAN LOUIS MOULIN|11 Rue Pierre et Marie Curie|intérieur|f|VESTIAIRE|
+43.5977|1.3532|DSL|1 Boulevard Jean-Auguste Ingres|intérieur|t|COULOIR A GAUCHE AVANT TOILETTES|
 43.8078|4.2285|Hightech Concept - Salle MH Danse|5 Chemin d’Azord|intérieur|f||
 43.8084|4.2250|OGF - CENTRE SERVEUR ST DIONISY-04570|2 chemin des Moulins Quartier Fontanille|intérieur|f||
 48.6158|2.4387|SALLE POLYVALENTE VICTOR SCHOELCHER|16 Boulevard Louise Michel|intérieur|f||
@@ -21014,7 +21014,7 @@
 43.5621|1.6534|GARAGE RENAULT|26 Avnue de Toulouse|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
 49.3360|1.2652|CLG DE LA COTE DES DEUX AMANTS|1634 rue de la liberté|intérieur|f|A cote du bureau CPE|
 49.3306|1.2523|CC Lyons Andelle - 13 chemin du Marché - Salle des fêtes|13 chemin du Marché|intérieur|t|Salle des fêtes - Selon évènements|
-48.9661|2.5633|LOCATRA TREMBLAY EN FRANCE - 030596|11 Rue Henri Farman|intérieur|t|Hall Entrée|
+43.5972|1.3546|CardiAid - DAE|17 Boulevard Déodat de Séverac|intérieur|f||lun-ven 8 h-17 h
 43.6402|1.1664|MAIRIE DE LASSERRE-PRADERE (SALLE DES FETES)|Chemin d en Plume|extérieur|t||24 h sur 24
 49.1454|0.8348|Mairie de Rouge Perriers - 2 rue Cardin - Salle des fêtes|2 rue Cardin|extérieur|t|sur le mur salle des fêtes en bordure de la rue - 7j/7 24h/24|24 h sur 24
 43.6402|1.1664|STL-chemin d'En plume|1 chemin d’En plume|extérieur|t|sur la façade principale de la salle du temps libre à côté de la cabine à livres|24 h sur 24
@@ -21444,12 +21444,12 @@
 45.1274|-0.6615||3 Rue de la Libération|intérieur|f|Sur le mur a gauche après la porte d'entrée|
 43.6387|1.4439|Mairie de Toulouse - 2 rue des Chamois - La Maison de la Justice et du Droit|2 rue des Chamois|intérieur|t|A droite dans le hall d'entrée au fond du couloir - L au V 8h30/16h|lun-ven 8 h 30-16 h
 43.6043|1.4355|Mairie de Toulouse - 12 place Saint Pierre - Auditorium Saint Pierre Cuisines|12 place Saint Pierre|intérieur|t|Dans l'entrée de la billeterie - L au V 10h/12h30 13h30/18h30|lun-ven 10 h-12 h 30 et 13 h 30-18 h 30
-43.6165|1.4077|Mairie de Toulouse - 105 route de Blagnac - Espace Job Ecole de Musique|105 route de Blagnac|intérieur|t|A droite côté accueil - L au V 9h/22h|lun-ven 9 h-22 h
-43.6165|1.4077|Mairie de Toulouse - 105 route de Blagnac - Espace Job Accueil Spectacle|105 route de Blagnac|intérieur|t|à gauche à l'accueil - 7j/7 9h30/18h|lun-dim 9 h 30-18 h
+43.5190|1.5587|– Façade CCAS||extérieur|t||24 h sur 24
+43.5418|1.4078|Maison de Quartier (Espace jeunesse)|Allée du Grand Chêne|intérieur|f|Mur couloir espace jeunesse, à gauche de l'entrée de l'espace jeunesse|
 43.5796|1.4101|Mairie de Toulouse - 6 impasse du Bachaga Boualam - Gymnase Bagatelle|6 impasse du Bachaga Boualam|intérieur|f|Infirmerie rdc - L au V 6h/22h|lun-ven 6 h-22 h
 43.5795|1.4095|Mairie de Toulouse - 3 impasse Bachaga Boualam - Halle Polyvalente Bagatelle|3 impasse Bachaga Boualam|intérieur|t|Dans l'entrée de la halle au fond dans le vestiaire de gauche - L au V 8h30/16h|lun-ven 8 h 30-16 h
-43.6368|1.4553|Mairie de Toulouse - 3 rue Hubert Monloup - Complexe sportif Borderouge|3 rue Hubert Monloup|intérieur|t|Face à l’accueil dans l’entrée à gauche - L au V 7h/22h + selon évènements|lun-ven 7 h-22 h
-43.6367|1.4525|Mairie de Toulouse - 41 avenue Maurice Bourges-Maunoury - Multi Accueil Les Petits Pierrots|41 avenue Maurice Bourges-Maunoury|intérieur|f|Dans le bureau de la directrice - L au j 7h45/18h45 V 7h45/18h|lun-jeu 7 h 45-18 h 45 ; ven 7 h 45-18 h
+43.6285|1.4608|Mairie de Toulouse - 26 route d'Albi - École élémentaire LAPUJADE|26 route d’Albi|intérieur|f|bureau du directeur du CLAE - L au V 7h30/18h30 7h30/13h30 le Me hors vacances s|
+43.6300|1.4600|Free reseau|60 Chemin de Lanusse|intérieur|f||
 43.5794|1.4094|Mairie de Toulouse - 5 impasse du Bachaga Boualam - Groupe scolaire FALCUCCI|5 impasse du Bachaga Boualam|intérieur|f|Ecole Accueil - L au V 7h/18h|lun-ven 7 h-18 h
 43.6108|1.4621|Mairie de Toulouse - 20 rue de l'Obélisque - Gymnase des acacias|20 rue de l’Obélisque|intérieur|f|A gauche dans le gymnase - L au V 10h/12h30 13h30/18h30|lun-ven 10 h-12 h 30 et 13 h 30-18 h 30
 49.0881|2.3673|Salle polyvalente|16 rue faubert|intérieur|f|rez de chaussée de la salle polyvalente|
@@ -21459,17 +21459,17 @@
 43.5598|1.3988|Mairie de Toulouse - 8 rue du Recteur Dottin - Ecole Primaire Georges Bastide|8 rue du Recteur Dottin|intérieur|t|Dans l'entrée de la Primaire - L au V 8h30/16h30|lun-ven 8 h 30-16 h 30
 43.5706|1.4837|Mairie de Toulouse - 8 rue Jean Rodier - Atelier Theâtre du Capitole|8 rue Jean Rodier|intérieur|f|PC sécurités - 7h 20h du lundi au samedi|lun-sam 7 h-20 h
 43.5707|1.4827|Mairie de Toulouse - Chemin Carrosse - Complexe Sportif de Montaudran|13 Chemin Carrosse|intérieur|f|Hall d accueil - 7j/7 6h/22h selon évènements|lun-dim 6 h-22 h
-43.5677|1.4533|Mairie de Toulouse - 69 ter Rte de Narbonne - Piscine Bellevue|69 ter Rte de Narbonne|intérieur|f|A la Piscine Bellevue dans le sac d'astreinte - L au S 10h-12h30 / 14h-18h30|lun-sam 10 h-12 h 30 et 14 h-18 h 30
+43.6070|1.4787|Mairie de Toulouse - 37 rue de la Solidarité - Gymnase Soupetard|37 rue de la Solidarité|intérieur|t|Dans l'entrée du gymnase - L au V 10h/12h30 13h30/18h30|lun-ven 10 h-12 h 30 et 13 h 30-18 h 30
 43.6076|1.4543|Mairie de Toulouse - 4 place Pierre-paul Riquet - Piscine Léo Lagrange|4 place Pierre-paul Riquet|intérieur|f|Bureau MNS sac promptsecours - L au V 7h/22h + selon évènements|lun-ven 7 h-22 h
 48.0747|1.3467|GAE Gymnase Pasteur|11 Rue Pasteur|intérieur|t|Entrée Principale|
 43.6074|1.4541|Mairie de Toulouse - Boulevard Pierre-Paul Riquet - Complexe Léo Lagrange|Boulevard Pierre-Paul Riquet|intérieur|t|3ème étage à gauche de l’ascenseur - L au V 7h/19h + selon évènements|lun-ven 7 h-19 h
-43.6300|1.4400|Mairie de Toulouse - 46 impasse Barthe - Gymnase Toulouse Lautrec|46 impasse Barthe|intérieur|t|Au fond du couloir à côté de la porte de sortie - L au V 10h/12h30 13h30/18h30|lun-ven 10 h-12 h 30 et 13 h 30-18 h 30
-43.6271|1.4412|AUTOMATIQUE|9 64 Boulevard Pierre Curie|intérieur|t|En salle des professeurs|
+43.6072|1.4774|Mairie de Toulouse - 37 rue de la Solidarité - Ecole Soupetard Ariane Elémentaire|37 rue de la Solidarité|intérieur|t|Dans le hall d'entrée - L Ma J V 8h30/11h30 13h45/16h Me 8h30/11h30|lun-mar 8 h 30-11 h 30 et 13 h 45-16 h ; mer 8 h 30-11 h 30 ; jeu-ven 8 h 30-11 h 30 et 13 h 45-16 h
+43.5987|1.4305|Mairie de Toulouse - 58 allée Charles de Fitte - Musée de L’affiche de Toulouse Mato|58 allée Charles de Fitte|intérieur|f|A l'entrée derrière l'Accueil - Ma au D 11h00-18h00|mar-dim 11 h-18 h
 43.5740|1.4557|COLLEGE JEAN MOULIN|7 avenue des Ecoles Jules Julien|intérieur|f||
 43.5742|1.4559|Mairie de Toulouse - 7 avenue des Ecoles Jules Julien - Gymnase Jean Moulin|7 avenue des Ecoles Jules Julien|intérieur|t|à droite dans l'entrée - L au V 10h/12h30 13h30/18h30|lun-ven 10 h-12 h 30 et 13 h 30-18 h 30
-43.5651|1.4166|Mairie de Toulouse - 35 rue de Gironis - Stade Henri Mach de Gironis|35 rue de Gironis|intérieur|f|Dans l’infirmerie - 7j/7 9h/17h30|lun-dim 9 h-17 h 30
-43.5788|1.3839|Mairie de Toulouse - 7 rue Ferdinand de Lesseps - Restaurant Seniors des Pradettes|7 rue Ferdinand de Lesseps|intérieur|f|Salle de restaurant côté gauche - 11h 14h du lundi au vendredi|lun-ven 11 h-14 h
-43.5789|1.3843|Mairie de Toulouse - 7 rue Ferdinand de Lesseps - Ecole Matern. Ferdinand de Lesseps|7 rue Ferdinand de Lesseps|intérieur|f|A gauche dans l'accueil de la maternelle - L au V 8h30/16h30|lun-ven 8 h 30-16 h 30
+43.5984|1.4306|Mairie de Toulouse - 56 allées Charles De Fitte - maison de la citoyenneté St Cyprien|56 allées Charles De Fitte|intérieur|f|Accueil - L au V 9h/12h30 13h30/18h30|lun-ven 9 h-12 h 30 et 13 h 30-18 h 30
+43.5615|1.3792|Mairie de Toulouse - 10 chemin de Liffard - Centre culturel Saint Simon|10 chemin de Liffard|intérieur|t|Accueil - L au V 10h/12h30 13h30/18h30|lun-ven 10 h-12 h 30 et 13 h 30-18 h 30
+43.5618|1.3796|Mairie de Toulouse - 27 chemin de Liffard - Stade SARCOS|27 chemin de Liffard|intérieur|f|Dans l'infirmerie - selon évènements|
 43.5957|1.4344|Mairie de Toulouse - 5 rue des Feuillants - Restaurant Seniors Saint Cyprien|5 rue des Feuillants|intérieur|f|A côté du bureau - L au V 10h30/14h30|lun-ven 10 h 30-14 h 30
 43.5851|1.4620|Mairie de Toulouse - 21 boulevard de la Méditerranée - Gymnase Anatole France|21 boulevard de la Méditerranée|intérieur|t|dans l'entrée du Gymnase - L au S 8H30-16H+evenements|lun-sam 8 h 30-16 h
 43.5843|1.4609|Mairie de Toulouse - 19 boulevard de la Marne - Serres Municipales|19 boulevard de la Marne|intérieur|t|Quartier 5.1 à gauche dans I'entrée du bâtiment - L au V 10h/17h|lun-ven 10 h-17 h
@@ -21478,10 +21478,10 @@
 43.5768|1.4877|Mairie de Toulouse - 43 route de Revel - Gymnase Guillaumet|43 route de Revel|intérieur|t|à gauche dans l'entrée du gymnase - L au V 10h/12h30 13h30/18h30|lun-ven 10 h-12 h 30 et 13 h 30-18 h 30
 43.5772|1.4884|Mairie de Toulouse - 30 chemin de Bitet - Ecole Elementaire Guillaumet|30 chemin de Bitet|intérieur|f|Dans le hall d'accueil élémentaire - L au V 8h30/16h30|lun-ven 8 h 30-16 h 30
 48.0734|1.3380|SNCF Gare de Châteaudun|30 Boulevard Grindelle|intérieur|t||
-43.5868|1.3986|Mairie de Toulouse - Chemin de la Cépière - Gymnase Marcel Cerdan|22 Chemin de la Cépière|intérieur|f|Dans le hall d entrée sur le mur de en face - 7H/18H Selon évènements|lun-dim 7 h-18 h
-43.5864|1.3993|Mairie de Toulouse - Chemin de la Cépière - Gymnase Marcel Cerdan|Chemin de la Cépière|intérieur|t|Dans le hall d entrée sur le mur de en face - 7j/7 7H/18H Selon évènements|lun-dim 7 h-18 h
-43.5775|1.4153|Mairie de Toulouse - 18 rue Paul Lambert - Complexe Sportif La Faourette|18 rue Paul Lambert|intérieur|f|Accueil, salle de repos - L ou V 6h/22h + selon événements|lun 6 h-22 h ; ven 6 h-22 h
-43.5778|1.4139|Mairie de Toulouse - 39 rue Paul Lambert - Ecole Elementaire Sylvain Dauriac|39 rue Paul Lambert|intérieur|t|dans le hall d'entrée de l'élémentaire - L au V 8h30/16h30 hors vacances scolair|lun-ven 8 h 30-16 h 30
+43.5834|1.4840|Mairie de Toulouse - 13 impasse Franz Schrader - A gauche, dans le hall d'entrée de l'espace animation senior.|13 impasse Franz Schrader|intérieur|t|A gauche, dans le hall d'entrée de l'espace animation senior. - L au V 11h30 -13|lun-ven 11 h 30-13 h 30
+43.5836|1.4859|Mairie de Toulouse - 9 impasse Eugéne Trutat - Ecole Elémentaire La terrasse|9 impasse Eugéne Trutat|intérieur|f|A droite dans le hall d entrée - L au V 8h30/16h30|lun-ven 8 h 30-16 h 30
+43.5724|1.4030|Mairie de Toulouse - 1 place Conchita Grange Ramos - Maison de la citoyenneté|1 place Conchita Grange Ramos|intérieur|f|En sortant de l'ascenseur se trouve a gauche dans le renfoncement au-dessus de l|lun-ven 8 h 30-12 h et 13 h 15-17 h
+43.5721|1.4029|Mairie de Toulouse - 1 place Conchita Grange Ramos - Maison de la citoyenneté|1 place Conchita Grange Ramos|intérieur|f|Salle conférence RDC - Maison de la citoyenneté - L au V 8h30/18h S 8h30/11h45|lun-ven 8 h 30-18 h ; sam 8 h 30-11 h 45
 43.5922|1.3891|Mairie de Toulouse - 153 bis avenue de Lardenne - Gymnase Petit Capitole|153 bis avenue de Lardenne|intérieur|t|A l'entrée gymnase à gauche - L au V 7h/22h + selon évènements|lun-ven 7 h-22 h
 43.5923|1.3891|Mairie de Toulouse - 153 bis avenue de Lardenne - Gymnase Petit Capitole|153 bis avenue de Lardenne|intérieur|f|Accueil de l'espace polyvalent - L au V 7h/18h + selon évènements|lun-ven 7 h-18 h
 43.6384|1.4696|Mairie de Toulouse - 8 rue Georges Ohnet - Gymnase Georges Ohnet|8 rue Georges Ohnet|intérieur|t|à gauche dans l'entrée du gymnase - L au V 8h30/16h|lun-ven 8 h 30-16 h
@@ -21490,8 +21490,8 @@
 43.6408|1.4409|Mairie de Toulouse - 3 rue Van Dyck - A droite à côté de l'Accueil|3 rue Van Dyck|intérieur|t|A droite à côté de l'Accueil - L au D 7h30/18h30 + selon évènements|lun-dim 7 h 30-18 h 30
 43.5981|1.4413|Mairie de Toulouse - 58 avenue de la Garonnette - Gymnase FABRE|58 avenue de la Garonnette|intérieur|t|à gauche dans le couloir du gymnase - L au V 8h30/16h|lun-ven 8 h 30-16 h
 43.5980|1.4418|Mairie de Toulouse - 5 rue du Pont de Tounis - Ecole Calandreta Garoneta|5 rue du Pont de Tounis|intérieur|t|à droite dans le hall à côté de la porte de service - L au V 10h/12h30 13h30/18h|lun-ven 10 h-12 h 30 et 13 h 30-18 h 30
-43.5934|1.4883|COLLEGE JEAN PIERRE VERNANT|4 avenue de Lasbordes|intérieur|f||
-43.5920|1.4902|Mairie de Toulouse - 13 chemin de Limayrac - Gymnase du Château de l'Hers|13 chemin de Limayrac|intérieur|f|hall d entrée, dans le couloir du gymnase - L au V 6h00-22h00 + selon évènements|lun-ven 6 h-22 h
+43.6153|1.4561|Mairie de Toulouse - 27 rue Periole - Multi Accueil Les Petits Degourdis|27 rue Periole|intérieur|t|Dans l'entrée à droite - L au V 8h/18h|lun-ven 8 h-18 h
+43.6151|1.4562|TOULOUSE BONNEFOY|50 Rue de Périole|intérieur|t||
 43.6074|1.4410|Mairie de Toulouse - 6 impasse des 3 Renards - Crèche collective Trois Renards|6 impasse des 3 Renards|intérieur|t|Dans le hall d'Entrée à droite à côté de l'ascenseur - L au V 7h30/19h|lun-ven 7 h 30-19 h
 43.6037|1.4432||56 Rue Saint Rome|intérieur|t||lun-sam 9 h-18 h
 43.6043|1.4427|TLSE BAT F|8 chemin de la Terrasse|intérieur|t||
@@ -21512,7 +21512,7 @@
 43.6027|1.4436|Toulouse St Rome Mag COURIR|28 Rue Saint Rome|intérieur|f||
 49.0252|2.3258|DOMONTOISE VICTOR BASCH|13 Rue de la Mairie|intérieur|t||
 49.0357|2.3342|SMJ|83 Rue Aristide Briand|intérieur|t||
-49.0019|2.2761|GYMNASE LUAT|30 Rue Flammarion|intérieur|f|GARDIEN SUR PLACE 0676986705|
+43.6041|1.3758|Mairie de Toulouse - 206 chemin de Tournefeuille - Gymnase de Saint Martin du Touch|206 chemin de Tournefeuille|intérieur|f|En entrant dans le gymnase à gauche - L au V 8h30/15h30 + événements|
 48.9954|2.2832|GYMNASE PAUL NICOLAS|27 Route de Margency|intérieur|f|LE NUMERO DE L'AGENT D'ASTREINTE EST NOTE|
 48.9955|2.2908|TRIBUNE WILDERMUTH|11 Rue Andre de Chenier|extérieur|t||
 48.9944|2.2907|GYMNASE G HEBERT|11 Rue Andre de Chenier|intérieur|f||
@@ -22560,10 +22560,10 @@
 44.8289|-0.6014|VOIR ENSEMBLE LE PHARE DE BORDEAUX|2 Places des Cedres|intérieur|f||
 49.3286|-0.4771|SALLE DES FETES LA RUCHE|11 Rue de la Démêlée|intérieur|t||24 h sur 24
 44.8286|-0.6019|Foyer Le Phare|2 Place des Cèdres|intérieur|t|Foyer pour adulte en situation de handicap, contacter le N° de TEL pour accéder |24 h sur 24
-44.8288|-0.5972|ELEMENTAIRE ALBERT THOMAS|24 rue Albert Thomas|intérieur|t||lun-ven 9 h-17 h
+43.6078|1.3779|Mairie de Toulouse - 215 chemin de Tournefeuille - Ecole Maternelle LITTRE|215 chemin de Tournefeuille|intérieur|f|Hall d'entrée de la maternelle - L au V 8h30/16h30|lun-ven 8 h 30-16 h 30
 49.1660|2.0004|MAIRIE|15 Grande Rue|extérieur|t|PRES DE LA PORTE DE LA SALLE POLYVALENTE|24 h sur 24
 47.6874|6.8365|Intermarché Sermamagny|68a Rue de Valdoie|intérieur|f|Juste apres l'entrée|
-44.8291|-0.5969|MATERNELLE ALBERT THOMAS|24 rue Albert Thomas|intérieur|t||lun-ven 9 h-17 h
+43.6335|1.4358|Ligne B STAT-LA VACHE|6 Rue Marguerite Duras|intérieur|t||
 44.7789|-0.6024||8 Rue Celestin Freinet|intérieur|t|Hall d'entrée direction|
 44.8560|-0.6234|MATERNELLE STEHELIN|1 bis rue Domion|intérieur|t||lun-ven 9 h-17 h
 44.8560|-0.6244|ELEMENTAIRE STEHELIN|1 rue Domion|intérieur|t||lun-ven 9 h-17 h
@@ -25329,7 +25329,7 @@
 43.1093|0.7222|Axa France Iard - 7 rue Simon Comet - Open space|7 rue Simon Comet|intérieur|f|Open space - selon présence|
 47.3488|0.4673||30 Rue de Tours|intérieur|f|Dans l atelier|
 48.1163|-1.5993|Lycée Sévigné (35)|2 Rue de la Chalotais|intérieur|t||
-48.1203|-1.6286||2 Rue de la Châtaigneraie|intérieur|t|Accueil|lun-dim 9 h-18 h
+43.6334|1.4351|Mairie de Toulouse - 6 ter rue Paul Verlaine - Muti Accueil Graines de Bambins|6 ter rue Paul Verlaine|intérieur|t|à droite dans le hall d'entrée - L au V 7h30/18h45|lun-ven 7 h 30-18 h 45
 48.1172|-1.6027|Centre culturel Pont des Arts|Rue de l’Hôtel de Ville|intérieur|t||
 48.1139|-1.6005|B&B HOTEL RENNES EST CESSON SEVIGNE|Rue de Paris|intérieur|t|Au niveau de l'accueil apres la machine a café|lun-ven 6 h 30-12 h et 14 h-21 h 30 ; sam-dim 7 h-12 h 30 et 14 h-20 h 30
 49.4024|0.1429|MANOIR DE LA POTERIE|Chemin Paul Ruel|intérieur|t|Accueil|
@@ -25502,8 +25502,8 @@
 43.5845|1.4241|Mairie de Toulouse - Rue Théodore Rivière - Gymnase Maurice Bécanne|20 Rue Théodore Rivière|intérieur|f|Dans l'entrée à gauche - selon évènements|
 43.5829|1.4261|Mairie de Toulouse - 85 Avenue de Muret - Ecole Elementaire Maurice Becanne|85 Avenue de Muret|intérieur|f|Dans le couloir du réfectoire - L au V 8h30/16h30 hors vacances scolaires|
 47.3394|0.6594||16 45 rue de la gitonniere|intérieur|t|Bâtiment j|
-43.5737|1.4644|Mairie de Toulouse - 27 chemin du Canal - Cosec de Rangueil|27 chemin du Canal|intérieur|f|Dans le bureau du personnel à droite de l'entrée - Non accessible|
-43.5746|1.4633|Mairie de Toulouse - 3 rue Henri Vallée - Muti Accueil Rosa Parcks|3 rue Henri Vallée|intérieur|t|A l'entrée à gauche de l'ascenseur - L au V 7h30/19h - fermé en août|
+43.6494|1.4491|Mairie de Toulouse - 1 rue Flora Tristan - Maison de Quartier Grand Selve|1 rue Flora Tristan|intérieur|t|à gauche dans le hall de l'entrée - L au V 10h/12h30 13h30/18h30|lun-ven 10 h-12 h 30 et 13 h 30-18 h 30
+43.6492|1.4491|Mairie de Toulouse - 69 allée de Grand Selve - Groupe scolaire Grand Selve|69 allée de Grand Selve|intérieur|t|A droite, dans l’accueil del’école - L au V 8h30/16h30 hors vacances scolaires|
 48.3525|-1.1974|ALLIANZ|12 Rue Charles Malard|intérieur|t||lun-ven 24 h sur 24
 48.5918|-1.8490|de la salle de sport|23 chemin de la renaudière|extérieur|t|à l'entrée|
 48.5949|-1.8438|de la mairie|8bis Rue de la Gare|extérieur|t|à l'entrée|
@@ -25511,16 +25511,16 @@
 48.2206|-1.7931|mairie geveze|Rue de ramille|extérieur|t||24 h sur 24
 48.2188|-1.7931|mairie de geveze|Avenue la croix vivier|extérieur|t||24 h sur 24
 48.2485|-1.4591|bat multifonction|1 Rue du Stade|extérieur|t||24 h sur 24
-43.5693|1.4559|Mairie de Toulouse - 69 ter route de Narbonne - Piscine Bellevue|69 ter route de Narbonne|intérieur|t|Infirmerie de la piscine - 7j/7 6h/22h + selon évènements|
+43.5782|1.4414|Mairie de Toulouse - 42 Avenue Jean Moulin - Créche Empalot|42 Avenue Jean Moulin|intérieur|f|a Gauche dans le hall d'entrée de la crèche - L au V 7h30-19h / Fermée en août|
 48.2482|-1.4603|BAT MULTIFONCTION||extérieur|f||24 h sur 24
 48.2478|-1.4673|Salle des fêtes|13 Rue de la Futaie|intérieur|f||
 48.2476|-1.4674|SALLE DES FETES|13 Rue de la Futaie|intérieur|f||
 48.2466|-1.4654|Mairie|1 Place du Calvaire|extérieur|t||24 h sur 24
-43.6273|1.4405|Mairie de Toulouse - 3 impasse Barthe - Piscine Toulouse Lautrec|3 impasse Barthe|intérieur|f|Infirmerie - Période scolaire L Ma Me V 12h/14h 16h/19h J 7h/9h 12h/14h 16h/19h |
+43.5783|1.4387|Mairie de Toulouse - 9 rue Maria Monbiola - la brique rouge|9 rue Maria Monbiola|intérieur|f|A gauche dans l'entrée - L au V 10h/12h30 13h30/18h30|lun-ven 10 h-12 h 30 et 13 h 30-18 h 30
 48.2473|-1.4640|maison des services - pole médical|4 Rue Buissonniere|extérieur|t||24 h sur 24
 48.6057|-1.8940|EARL DU MOULIN|Le Moulin a Vent|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
 47.7266|-1.7323|MAIRIE DU GRAND FOUGERAY - 10 rue de la Personne - Cabinet Médical|10 rue de la Personne|intérieur|t|A l'accueil - du lundi au vendredi de 07h20 à 20h00|lun-ven 7 h 20-20 h
-43.5652|1.4164|Mairie de Toulouse - 6 impasse des Glières - Groupe scolaire Buffon|6 impasse des Glières|intérieur|f|Hall d accueil entrée du personnel - L, Ma , J , V 7h30/18h30 Me 7h30/13h30 hors|
+43.6363|1.4620|Mairie de Toulouse - 7 rue Francis Lopez - Maison de quartier de Croix Daurade|7 rue Francis Lopez|intérieur|t|Dans le couloir de l'entrée - L au V 10h/12h30 13h30/18h30|lun-ven 10 h-12 h 30 et 13 h 30-18 h 30
 47.9373|-1.2345|G5 Salle Polyvalente|11 Rue de la Vannerie|intérieur|f||
 47.9366|-1.2350|G3 Salle des Sports|13 Rue de la Vannerie|intérieur|t||
 47.9418|-1.2307|HS1 Médiathèque "La SALORGE"||intérieur|f||
@@ -25868,8 +25868,8 @@
 47.6478|-2.0936|LYCEE ISSAT - 6 rue de la Maillardaie - Au foyer attenant à l'internat|6 rue de la Maillardaie|intérieur|f|Au foyer attenant à l'internat - L au V 7h30/17h30|lun-ven 7 h 30-17 h 30
 46.0305|0.1902|SNCF Gare de Ruffec|30 Boulevard de Verdun|extérieur|t||24 h sur 24
 47.7234|-1.9673|mairie de renac|Rue de langon|extérieur|t||24 h sur 24
-48.1221|-1.7074|POLE ASSOCIATIF - KENNEDY (DIRECTION SPORT)|9 rue de Flandre|intérieur|f||
-48.1223|-1.7062|GS - ANDREE CHEDID|9 rue de Picardie|intérieur|f||
+43.6363|1.4623|Mairie de Toulouse - 5 rue Francis Lopez - Restaurant Seniors Croix Daurade|5 rue Francis Lopez|intérieur|t|Dans le hall d’accueil face à l’entrée - L au J 10h15/17h30 V 10h30/13h30|lun-jeu 10 h 15-17 h 30 ; ven 10 h 30-13 h 30
+43.6267|1.4682|Mairie de Toulouse - 70 chemin Michoun - Maison de Quartier Amouroux|70 chemin Michoun|intérieur|t|Accueil à droite - L au J 9h/12h30 13h30/17h V 9h/12h30 13h30/16h|lun-jeu 9 h-12 h 30 et 13 h 30-17 h ; ven 9 h-12 h 30 et 13 h 30-16 h
 48.1259|-1.6492|GYMNASE - GAYEULLES COLLEGE|140 boulevard de Vitre|intérieur|f||
 48.1245|-1.6526|RÉSIDENCE Poincaré|48 BOULEVARD RAYMOND Poincaré|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
 48.1345|-1.6487|FERME - DES GAYEULLES|Rue du Professeur Maurice Audin|intérieur|f||
@@ -25880,7 +25880,7 @@
 48.1022|-1.6657|GS - ALBERT DE MUN (CENTRE ANGELE VANNIER)|5 rue Albert Martin|intérieur|f||
 48.0878|-1.6563|CRR (LE BLOSNE)|2 place Jean le Normand|intérieur|f||
 48.0837|-1.6698|GS - PASCALE LAFAYE|13 boulevard du Portugal|intérieur|f||
-48.0868|-1.6416|GYMNASE - ANDRE FRESNAIS|30 rue Michel Gerard|intérieur|f||
+43.6268|1.4673|Mairie de Toulouse - 2 impasse Gabriel Lippmann - Ecole maternelle Michoun A|2 impasse Gabriel Lippmann|intérieur|t|Hall d'entrée - L au V 7h30-18h30|lun-ven 7 h 30-18 h 30
 43.6575|1.4889|RUE DU PUY DE SANCY STADE GEORGES BEYNEY à l’entrée du stade||extérieur|t||24 h sur 24
 47.3873|0.8173||22bis Rue Descartes|intérieur|t||
 48.1091|-1.6759|EGLISE - TOUSSAINTS|2 rue Toullier|intérieur|f||
@@ -26835,7 +26835,7 @@
 48.4063|-3.4199|SNCF Gare de Callac|10 Rue de la Gare|extérieur|t||24 h sur 24
 47.2648|0.8299|STADE DE FOOTBALL - CORMERY|2 rue de la Tuilerie|intérieur|f||
 45.5900|5.2409||178 route de Lyon|intérieur|t|Mur dernière caisse du magasin|24 h sur 24
-45.1558|5.7298||3 Allee Jean Vilar|intérieur|f|Couloir de l'administration|
+43.6347|1.4661|Mairie de Toulouse - 141 chemin de Nicol - MJC de Croix Daurade|141 chemin de Nicol|intérieur|t|MJC - L Ma J 14h/18h45 Me 9h/12h 13h30/18h45|lun-mar 14 h-18 h 45 ; mer 9 h-12 h et 13 h 30-18 h 45 ; jeu 14 h-18 h 45
 47.0237|0.7900|SALLE DES FETES - COMMUNE DE CUSSAY|18 rue Jean Michaud|intérieur|f||
 47.0247|0.7872|SALLE SERGE BRUNET PREAU - COMMUNE DE CUSSAY|14 rue Armand Beranger|intérieur|f||
 47.1648|0.8952|MAIRIE DE DOLUS LE SEC|11 rue Agnes Sorel|extérieur|t||24 h sur 24
@@ -27980,7 +27980,7 @@
 45.1311|5.5309|CENTRE BOIS DE LUNE - MEAUDRE|123 route des Aguiards les Grangeons|intérieur|f||
 45.2084|5.7669|GYMNASE DE LA REVIREE- MEYLAN|44 chemin de la Reviree|intérieur|f||
 44.5779|0.0001|Mairie de Montagoudin - 1 place de la mairie - Mur extérieur de la salle communale|1 place de la mairie|extérieur|f|Mur extérieur de la salle communale - 7j/7 24h/24|24 h sur 24
-45.2068|5.7680|POLE SANTE MEYLAN CARDIOLOGUE|2 Allée des Mitaillères|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
+43.6360|1.4647|Mairie de Toulouse - 138 route d'Albi - Eglise de Croix Daurade|138 route d’Albi|intérieur|t|Sur la gauche quand on rentre dans l’église Face au bénitier - 7j/7 8h30/18h|lun-dim 8 h 30-18 h
 44.8797|-0.4297|Mairie de Montussan - 7 route de la Raffette - Façade de la salle|7 route de la Raffette|extérieur|t|Façade de la salle - 24H/24 7J/7|24 h sur 24
 44.8796|-0.4300|Hightech Concept - Salle polyvalente Carsoule Montussan|7 Route de la Raffette|intérieur|f||
 45.2072|5.7621|GYMNASE AIGUINARD - MEYLAN|5 rue du Poulet|intérieur|f||
@@ -29629,8 +29629,8 @@
 43.8483|1.3899|Vinovalie Fronton|175 Avenue de la Dourdenne|extérieur|t||24 h sur 24
 43.8483|1.3891|SPORTING FAMILLY (FIT AND GAMES)|215 Avenue de la Dourdenne|intérieur|t||
 43.3966|3.6598|Ifremer - 87 avenue Jean Monnet - Station Sete|87 avenue Jean Monnet|intérieur|f|à coté de la porte principale accueil - L au V 7h30/20h|
-47.5925|1.3059|SIEGE|2ter Rue Christophe Colomb|intérieur|f||
-47.5929|1.3058|Complexe Moussa Traore|3 Rue Vasco de Gama|intérieur|t|entrée du centre|
+43.6165|1.4765|Mairie de Toulouse - Chemin Cassaing - Gymnase Soncourt|46 Chemin Cassaing|intérieur|t|A gauche dans l'entrée du gymnase - L au V 10h/12h30 13h30/18h30|lun-ven 10 h-12 h 30 et 13 h 30-18 h 30
+43.6169|1.4791|Mairie de Toulouse - 52 Rue Dinetard - Maison des arts martiaux Argoulets|52 Rue Dinetard|intérieur|f|Dans le hall d'entrée à gauche entrée vestiaire - L au V 8h30/16H45 + selon évèn|lun-ven 8 h 30-16 h 45
 43.4029|3.6960|Sephora Sète|14 Rue Gambetta|intérieur|t|Dans la salle des bureaux, derrière le réfectoire première porte à gauche|
 43.4034|3.6968|Monoprix Sète|7 Quai de la Résistance|intérieur|t|Entrée à droite|
 47.5789|1.3004|OGEC - ECOLE SAINT CHARLES|32 rue de la Quiniere|intérieur|f||
@@ -29919,7 +29919,7 @@
 48.1182|-1.6001|Tennis municipal|1 d boulevard de Dezerseul|intérieur|t||
 47.7211|1.6245|Complexe sportif Rugby|Rue du stade|extérieur|t||24 h sur 24
 47.7170|1.6115|Mairie|1 Place de la Mairie|extérieur|t||24 h sur 24
-48.1201|-1.6288|IMT Atlantique - 2 rue de la Châtaigneraie - Hall d'entrée|2 rue de la Châtaigneraie|intérieur|t|Hall d'entrée - L au V 8h/12h 13h30/17h|
+43.6024|1.4676|Mairie de Toulouse - 7 place Marius Pinel - Maison de quartier Jean Chaubet|7 place Marius Pinel|intérieur|t|à droite dans l'entrée à côté des bureaux - L au V 10h/12h30 13h30/18h30|lun-ven 10 h-12 h 30 et 13 h 30-18 h 30
 47.9717|0.9528|SALLE COMMUNALE|3 Rue des Ecoles|intérieur|f||
 48.1162|-1.6092|Groupe Scolaire Beausoleil|17 rue des Écoles|intérieur|t||
 48.1196|-1.6028|Espace citoyen|1 place Waltrop|intérieur|t||
@@ -30483,7 +30483,7 @@
 46.0518|3.9293|EHPAD LES MORELLES|200 rue Robert Barathon|intérieur|f||
 45.0115|-0.0020|SNCF Gare de Saint-Seurin-Sur-l'Isle|1 Rue Jean Mermoz|extérieur|t||24 h sur 24
 45.0134|0.0047|Mairie St Seurin sur L isle - Stade|16 Rue du Stade|extérieur|t||24 h sur 24
-48.0875|-1.6446|station la poterie ligne A|211 Rue de Vern|intérieur|t|Equipement disponible sur les horaires d'ouverture du métro : 5h15 - 00h30 du lu|
+43.6025|1.4660|Mairie de Toulouse - 20 bis place Marius Pinel - Ecole élémentaire Bonhioure|20 bis place Marius Pinel|intérieur|t|A gauche, dans le hall d'entrée élémentaire - L au V 8h30/16h30 hors vacances sc|lun-ven 8 h 30-16 h 30
 44.6294|0.0502|Commune de St Sulpice de Guilleragues - Mairie|1 Le Bourg Ouest|extérieur|t||24 h sur 24
 44.6705|-0.1128|Mairie Saint Sulpice de Pommiers|6 Route de la Réole|extérieur|t||24 h sur 24
 46.0547|4.0462|EASY LIFE D.E.A|407 rue de la rotonde|intérieur|t|Dans les bureaux|24 h sur 24
@@ -31241,7 +31241,7 @@
 48.3406|-1.8928|C.C Bretagne Romantique Commune de Trimer|11 rue de la mairie|extérieur|t||24 h sur 24
 45.2306|4.1339|AED3 DSA|340 Chemin De Bouillou|intérieur|t|Terrain Padel|lun-dim 8 h-18 h
 45.2469|4.2740|EHPAD RESIDENCE SAINT REGIS|9 rue Saint Regis|intérieur|f||
-47.2273|-1.5110||34a Rue Marie Anne de bocage|intérieur|t|Accueil|lun-ven 24 h sur 24
+43.6154|1.3969|Mairie de Toulouse - 107 avenue des Arènes Romaines - Maison de Quartier Arènes Romaines|107 avenue des Arènes Romaines|intérieur|f|A gauche de l'accueil - L au V 10h-12h30 / 13h30-18h30|lun-ven 10 h-12 h 30 et 13 h 30-18 h 30
 48.1180|-1.7549|ECOLE NOTRE DAME|7 Rue du Muguet|intérieur|f||
 47.2516|-1.5556||1 25 bis Boulevard Guy mollet|intérieur|t|Couloir après l'accueil|
 45.2404|4.2316|EHPAD RESIDENCE SIGOLENE|2 rue du Clos de la Source|intérieur|f||
@@ -31253,7 +31253,7 @@
 47.2414|-1.5382|ONLINE ENTIEREMENT AUTOMATIQUE|76 Rue du Port Boyer|intérieur|f|hall rdc|
 47.2404|-1.5779|||intérieur|f||lun-dim 8 h-18 h
 46.5922|1.5182|SNCF Gare d'Argenton sur Creuse|22 Place Gisèle Halimi|extérieur|t||24 h sur 24
-47.2136|-1.6041||64 Rue de la Durantière|intérieur|f||24 h sur 24
+43.6139|1.3962|IBIS PURPAN|1 Rue Jean Viollis|intérieur|t|accueil coté droit|24 h sur 24
 47.2354|-1.5216||27 Rue du Croissant|intérieur|f||
 47.2187|-1.5537||29 Rue de Strasbourg|intérieur|f||24 h sur 24
 47.2192|-1.5541||31 Rue de Strasbourg|intérieur|f||lun-dim 9 h-17 h
@@ -31805,12 +31805,12 @@
 47.0186|0.3168|COLLEGE LE PUITS DE LA ROCHE|31 Rue du Moulin à Vent|intérieur|f||
 47.2032|-1.6044|POLE ASSOCIATIF DU DRAC|15 Boulevard Jean Moulin|intérieur|f||lun-ven 9 h-18 h
 47.2542|-2.2569||101 Boulevard de l’université|intérieur|t|Bât Gaby amphi a|
-47.2097|-1.5598|GYMNASE LEO LAGRANGE|Rue Gaston Michel|intérieur|f|VOIR AVEC LA PISCINE POUR L'ACCES|lun-sam 9 h-18 h
+43.5741|1.4846|Mairie de Toulouse - 1 impasse Gaston Genin - Groupe Scolaire Montaudran|1 impasse Gaston Genin|intérieur|t|à l'infirmerie - L, Ma , J , V 7h30/18h30 Me 7h30/13h30 fermé pendant les vacanc|
 47.0192|0.3158|COLLEGE LE PUITS DE LA ROCHE|47 Rue des Capucines|intérieur|f|GYMNASE|
-47.2080|-1.5618|PJ Nantes|19 Quai François Mitterrand|intérieur|t|RCD FACE A L'ACCUEIL|
-47.2142|-1.5871|BTP DR Ouest Atlantique - 20 rue des Renardières - Hall d'entrée|20 rue des Renardières|intérieur|t|Hall d'entrée - L au V 8h30/12h 14h/17h|lun-ven 8 h 30-12 h et 14 h-17 h
+43.5722|1.4858||4 Rue Claude Gonin|intérieur|t||
+43.6043|1.4094|Mairie de Toulouse - 6 place Jean Baptiste Baudin - Ecole Maternelle Fontaine Casselard|6 place Jean Baptiste Baudin|intérieur|f|Dans l'entrée de la maternelle à côté de l'ascenseur - L au V 8h30/16h30|lun-ven 8 h 30-16 h 30
 47.1381|0.2027|Mairie de la Roche Clermault - 13 route du Coteau - Entrée salle Jacky Manceau / mairie|13 route du Coteau|extérieur|t|Entrée salle Jacky Manceau / mairie - 7J/7 24h /24|24 h sur 24
-47.2138|-1.5857|TURPAULT|6 place Emile Zola|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
+43.6041|1.4089|Mairie de Toulouse - 6 rue des Gais Pinsons - Ecole des Gais Pinsons|6 rue des Gais Pinsons|intérieur|f|Dans le hall - L au V 7h30/18h30 sauf mercredi de 7h30/13h30|lun-mar 7 h 30-18 h 30 ; mer 7 h 30-13 h 30 ; jeu-ven 7 h 30-18 h 30
 47.4152|0.7566|Residalya EHPAD Le Clos Saint Vince - 2 allée Saint Vincent - A l'accueil|2 allée Saint Vincent|intérieur|t|A l'accueil - 7j/7 24h/24|24 h sur 24
 47.2187|-1.5537|Maison de l'avocat|5 mail du Front populaire|intérieur|t||lun 13 h 30-17 h 30 ; mar-ven 9 h 30-12 h 30 et 13 h 30-17 h 30
 47.3535|0.7225|COLLEGE JULES ROMAINS|41 Rue Jules Romains|intérieur|f|Accueil|
@@ -32482,7 +32482,7 @@
 47.5276|-1.2393|ENTREE SUD SALLE POLYVALENTE|3 Rue de la Garenne|extérieur|f||24 h sur 24
 45.1485|5.7125|CRECHE PIROUETTE|13 Rue Paul Héroult|intérieur|f||
 43.5636|-0.4469|MAIRIE DE PHILONDENX|20 Le Village|extérieur|t||24 h sur 24
-47.4839|-1.1112|GYMNASE - SALLE DES HETRES|412 Rue des Hêtres|extérieur|f||24 h sur 24
+43.5876|1.4184|METRO LIGNE A STATION-FONTAINE LESTANG|94 Rue Vestrepain|intérieur|t||
 47.5280|-1.1800|ESPACE PAUL GUIMARD|25 Boulevard Jules Ferry|extérieur|f||24 h sur 24
 45.1514|5.7124|GRAND FRAIS GESTION|13 avenue Grugliasco|intérieur|t||
 47.5264|-1.1827|STADE|7 Boulevard de la Haie Daniel|extérieur|f||24 h sur 24
@@ -32641,9 +32641,9 @@
 45.1631|5.7273|GRENOBLE ALPES METROPOLE - 7 rue Henry Duhamel - Stade VO|7 rue Henry Duhamel|intérieur|f|Stade Village Olympique bâtiment VESTIAIRES Dans le hall des vestiaires - selon |
 47.1957|-1.4889|Gymnase de la Profondine Extérieur entrée||extérieur|f||24 h sur 24
 47.1941|-1.4884|Stade de la Profondine Entrée extérieur|33 Rue des Gripôts|extérieur|f||24 h sur 24
-45.1797|5.7149|GRENOBLE ALPES METROPOLE - 2 Rue Louis Le Cardonnel - gymnase Adolphe PEGOUD|2 Rue Louis Le Cardonnel|intérieur|t|gymnase Adolphe PEGOUD - L au V 6h/20h|
+43.5894|1.4191|Mairie de Toulouse - 257 rue Henri Desbals - Ecole Maternelle Etienne Billieres|257 rue Henri Desbals|intérieur|f|Dans l'accueil de la maternelle, 2ème porte à droite - L au V 8h30/16h30|lun-ven 8 h 30-16 h 30
 47.2073|-1.5087|Maison des associations René Couillaud Extérieur entrée|6 Rue des Becques|extérieur|f||24 h sur 24
-45.1800|5.7131|GRENOBLE ALPES METROPOLE - 15 boulevard Joseph Vallier - Accueil Rez-de Chaussée|15 boulevard Joseph Vallier|intérieur|t|Accueil Rez-de Chaussée - L au V 8h30/18h30|
+43.5732|1.4192|Mairie de Toulouse - 292 route de Seysses - MJC Prévert|292 route de Seysses|intérieur|t|à droite de l'entrée de la MJC - L au V 10h/12h30 13h30/18h30|lun-ven 10 h-12 h 30 et 13 h 30-18 h 30
 45.1943|5.7333|GRENOBLE ALPES METROPOLE - 53 bis Avenue Maréchal Randon - Gymnase du VIEUX TEMPLE|53 bis Avenue Maréchal Randon|intérieur|t|Gymnase du VIEUX TEMPLE Salle omnisports - L au V selon évènements|
 45.1943|5.7329|GRENOBLE ALPES METROPOLE - 5 place de Lavalette - Musée de Grenoble|5 place de Lavalette|intérieur|t|PC sécurité - L Me J V S D 10h/18h30|
 47.5362|2.0382|Salle Hallali|2bis rue de la grande sologne|extérieur|t|Sur le mur à l'extérieur|24 h sur 24
@@ -34432,7 +34432,7 @@
 47.4442|-0.5631|Centre Jean Vilar|1 bis rue Henri Bergson|intérieur|f||lun-ven 9 h-18 h
 43.8474|-1.3545|Entente Messanges Moliets - 2 rue de La Gare - Entente Messanges Moliets|2 rue de La Gare|intérieur|f|bureau - 7j/7 24h/24 selon présence|24 h sur 24
 47.4483|-0.5546|GS Marcel Pagnol|41 rue Salpinte|intérieur|f||lun-ven 9 h-18 h
-43.8964|-0.5133|Ecole du Péglé|1 Avenue de Sabres|extérieur|t||24 h sur 24
+43.5730|1.4188|Paroisse de la Sainte Trinite - 290 route de Seysses - Eglise|290 route de Seysses|intérieur|t|Salle Sainte Cécile - S 18h15/19h30|sam 18 h 15-19 h 30
 47.4758|-0.5943|SALLE JACQUES MILLOT|1 Rue de la Lande|intérieur|f||lun-ven 9 h-18 h
 47.4802|-0.5483|Parking Saint Serge Patinoire|16 Rue du Docteur Bonhomme - Mail des Présidents - Allée du Président Chirac|intérieur|t|Intérieur du Parking St Serge Patinoire. Niveau -1, près du bureau d'accueil|24 h sur 24
 43.8867|-0.5020|Collège Jean Rostand MONT DE MARSAN|1 Rue Fernand Tassine|intérieur|f||
@@ -34713,7 +34713,7 @@
 49.6372|-1.6139||26 46 rue du Val de Saône|extérieur|t|5ieme étage a l'infirmerie|24 h sur 24
 49.0477|-1.4452||1 rue du puits notre dame|intérieur|t|En intérieur entrée principale|
 47.0614|-0.8699|Agence RICHOU VOYAGES|28 Rue Sadi Carnot|intérieur|f||lun-sam 9 h-18 h
-47.0452|-0.8807|PHARMACIE DENIS|9 PLACE DU 77 RéGIMENT D’INFANTERIE|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
+43.6646|1.4636|Divertcity|18 Chemin de la Violette|intérieur|t|A gauche en rentrant, dans le couloir d'accès aux bureaux, à côté de l'entrée de|lun-ven 7 h-19 h
 47.0709|-0.8956|IME LA RIVIERE|18 rue du Champ Noir|intérieur|f||
 47.0018|-0.8926|Lycée Jeanne Delanoue|11 bd Jeanne d arc|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
 43.6909|-1.3316|Mairie de Tosse - 53 avenue du Général de Gaulle - Mairie|53 avenue du Général de Gaulle|intérieur|t|Accueil principal - L Ma J V 9h/12h30 14h/17h30|
@@ -35865,8 +35865,8 @@
 49.0367|3.9750|DU GYMNASE DE BEETHOVEN|2 Avenue Beethoven|intérieur|t||
 45.4460|4.3806|Tezenas du Montcel - 31 Boulevard Alfred de Musset - hall d'entrée, mur en face de la porte|31 Boulevard Alfred de Musset|intérieur|t|hall d'entrée, mur en face de la porte - L au V 8h/18h hors vacances scolaires|
 49.0376|3.9763|DE LA MÉDIATHÈQUE DANIEL RONDEAUX|4 rue gabriel fauré|intérieur|t|mardi : 13h30 - 18h mercredi : 10h - 12h / 13h30 - 18h vendredi : 13h30 - 18h sa|
-49.0467|3.9697|du BOXING CLUB (liberté)|5bis Rue de la Liberté|intérieur|t||
-49.0458|3.9701|Cabinet paramédical Blum|28 Rue Léon Blum|intérieur|t|Le DAE se situe immédiatement à gauche en entrant dans la salle d'attente du cab|
+43.6628|1.4601|CARIF SAS|5 Impasse de Bordebasse|intérieur|t|Situé à gauche à l'entrée piétonne du bâtiment identifié CARIF 2|lun-ven 6 h-20 h
+44.8474|-0.5876||40 Rue Paulin|intérieur|t|à l'étage|lun 11 h-13 h et 17 h-20 h ; mar 8 h 30-11 h et 17 h-20 h ; mer 17 h-20 h ; jeu 11 h-13 h et 17 h-20 h ; ven 8 h 30-11 h et 17 h-20 h ; sam 9 h-11 h
 49.0346|3.9495|du Hall des sports Pierre Gaspard|51bis Avenue du Maréchal Foch|intérieur|t||
 49.0354|3.9496|du PALAIS DES FETES|1 Parc Roger Menu|intérieur|t||
 49.2967|6.5317|Kayak nautic club Bouzonville|5b Rue du 27 Novembre|extérieur|t||24 h sur 24
@@ -36058,7 +36058,7 @@
 49.2793|4.0236|CIRQUE DE REIMS STUDIO|5 Rue de Tahure|intérieur|t||
 49.2603|4.0173|INTER-TENNIS 1|83 Rue de Saint-Brice|intérieur|t||
 49.2606|4.0167|ECOLE CLAIRMARAIS|111 rue du Mont d’Arene|intérieur|t||
-49.2383|4.0210|Louise Michel|1 place Nadia et Lili Boulanger|intérieur|t||lun-jeu 9 h-12 h et 14 h-18 h ; ven 14 h-18 h
+44.8471|-0.5858|GCC CANOPIAT|5 rue charles domercque|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
 49.2301|4.0029|GS JOLIOT CURIE|9 rue Joliot Curie|intérieur|t||
 49.2409|4.0348|CITEL|3 Impasse de la Blanchisserie|intérieur|f||
 49.2405|4.0352|ADDICTIONS FRANCE|1/3 impasse de la Blanchisserie|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
@@ -36858,7 +36858,7 @@
 50.4897|3.3503|ECOLE RIDOIR|139 Rue Alexandre Dubois|extérieur|t|FACE AU GRILLAGE D'ÉCOLE|24 h sur 24
 48.1947|-0.6647|BIBLIOTHEQUE / ECOLE DE MARTIGNE SUR MAYENN|5 rue Vega|extérieur|t||24 h sur 24
 48.3025|-0.6081|Collège Jules Ferry|8 Rue Jules Renard|intérieur|f||lun-mar 8 h-17 h ; mer 8 h-12 h ; jeu-ven 8 h-17 h
-47.2417|-1.5209|Ecole primaire Urbain Leverrier|11 Rue Urbain Leverrier|intérieur|f|A l’extérieur Bureau Monsieur Bellau|
+44.8582|-0.5835|GCC AQUITAINE|36 rue Robert Schumann|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
 48.3054|-0.6245|Collège Sévigné|27ter Rue du cardinal Suhard|intérieur|f||lun-mar 8 h-17 h ; mer 8 h-12 h ; jeu-ven 8 h-17 h
 48.3058|-0.6214|CADA MAYENNE|16 place Louis de Herce|intérieur|f||
 47.2088|-1.5351|CAMPUS EDUCTIVE|12 Rue René Viviani|intérieur|f|HALL D'ENTREE|
@@ -39710,7 +39710,7 @@
 47.6335|7.4796|Ecole Charles Péguy|2 Place de Bascons|extérieur|t|devant le portail de l'école Charles Péguy|
 49.1788|6.9992|FA SI LA MANGER|1 rue Abbe Grosse|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
 47.8200|7.3858|Club-house du football|Rue des Loisirs|extérieur|t|club house du football|24 h sur 24
-49.1085|6.2057||139 7 rue Jeanne D arc|intérieur|t|Bousbach|24 h sur 24
+44.8583|-0.5835|CA GRAND PARC|36 rue Robert Schumann|intérieur|t||lun-sam 9 h-18 h
 49.1180|6.1771||21 2 rue Jean-Louis Etienne|intérieur|t|Dans le cabinet proche de la 2nde sortie|
 47.6893|7.0647|Mairie|13 Rue du Couvent|extérieur|t||24 h sur 24
 47.4875|7.2810|Mairie|2 Rue de la Chapelle|extérieur|t||24 h sur 24
@@ -40916,7 +40916,7 @@
 49.0992|6.1737|MEDIATHEQUE DU SABLON (voir avec l'ensemble)|4-6 rue des Robert|intérieur|f|Dans le couloir de l'entrée.|
 49.0992|6.1736|MAIRIE DE QUARTIER RUE DES ROBERT|4-6 rue des Robert|intérieur|f|Dans l'entrée|
 49.1140|-1.0901|MISSION LOCALE|13 Rue Octave Feuillet|intérieur|t|Hall d'accueil|
-49.1071|6.2072|JACOB SAS FORUM METZ|145 avenue de Strasbourg|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
+44.8857|-0.6743|Espace La Sablière Mur à Gauche|57 Rue du Médoc|intérieur|t||
 46.6706|4.3609|SNCF Gare de Montceau Les Mines|13 Rue Gambetta|extérieur|t||24 h sur 24
 49.0264|7.0363||57 59 rue principale|extérieur|t|Sur mur ecole|24 h sur 24
 49.1141|-1.0892|CCAS|7 Rue Jean Dubois|intérieur|t|SAS ENTREE|
@@ -40931,7 +40931,7 @@
 49.1188|-1.0937|GROUPE SCOLAIRE PALLIERS|4 Rue Leon Desries|intérieur|t|Salle motricité Ecole Maternelle|
 49.1176|-1.0867|NORMANDY|25 Place du Champ de Mars|intérieur|t|à gauche de la porte d'entrée|
 49.1109|-1.0915|COALLIA|108 Rue Bellevue|intérieur|f|HALL D'ENTREE|
-49.1233|6.2283|CENTRE SOCIOCULTUREL DE LA CORCHADE|37 rue du Saulnois|intérieur|t|Dans l'entrée|
+44.8859|-0.6746|Espace La Sablière Maison des Associations|57 Rue du Médoc|intérieur|t||
 49.0983|6.2013|ECOLE PRIMAIRE HAUT DE QUEULEU|10 rue Alfred de Vigny|intérieur|f|Sas d'entrée|
 49.0963|6.1970|COSEC QUEULEU|Rue du Rivoli|intérieur|f|Dans un couloir entre vestiaire et grande salle. A coté de l'armoire électrique|
 49.1163|-1.0854|EGLISE SAINTE CROIX|7 Place Sainte-Croix|intérieur|t|à droite de l'entrée (côté parvis) de l'Eglise|
@@ -41438,7 +41438,7 @@
 49.1096|7.0700|MAIRIE DE SARREGUEMINES|14 Rue du Maire Massing|extérieur|t||24 h sur 24
 49.1094|7.0703|MUSEE DE SARREGUEMINES|15 Rue Poincaré|intérieur|t||
 49.1089|7.0708|LOCAL ASSOCIATIONS 19 POINCARE|19a rue poincaré|intérieur|t||24 h sur 24
-49.2376|4.0208|GS ravel|9 rue bernard fresson|intérieur|t||
+48.1127|-1.5372|PowerHearthG5|37 avenue alain gossuin|intérieur|t|à l'accueil prendre à dte passer porte en verre au bout du couloir dernière port|
 47.2302|3.6263||14 rue de la mairie|extérieur|t|Sur le mur de la mairie.|lun-ven 24 h sur 24
 49.1107|7.0724|PORT DE PLAISANCE L'EAU REINE|4 rue du colonel cazal|intérieur|f||
 49.1109|7.0732|CASINO des Faïenceries|2 Rue du Colonel Cazal|intérieur|t|Dans le Hall d'Entrée de la salle|
@@ -41971,7 +41971,7 @@
 46.9869|3.8112|FOYER DE VIE DE MOULINS EN GILBERT GROUP FOL 58|5 place Lafayette|intérieur|f|L APPAREIL SE SITUE A L ACCUEIL|lun-ven 9 h-12 h 15 et 13 h 30-17 h
 50.7318|2.7372||Rue de l’Etang|intérieur|t|SUR LE PARKING|
 46.9795|3.1622|AFPA NEVERS|5 route de Sermoise|intérieur|f||
-47.0025|3.1450|LOOK CYCLE INTERNATIONAL|27 rue Docteur Leveille Bp 13|intérieur|f||
+48.0846|-1.6801|GYMNASE - CHALAIS|15bis RUE DU BOSPHORE|intérieur|f||
 46.9956|3.1261|SESSAD CHRYSALIGUE GROUP FOL 58|20 Rue de Lund|intérieur|f|L APPAREIL SE SITUE DANS L ENTREE|lun-ven 8 h-12 h et 13 h-17 h
 46.9901|3.1580|MAIF NEVERS|22 avenue Pierre Bergovoy Immeuble l’Europe|intérieur|f||
 45.8831|6.3243|gare routière CCVT|2 Route des Aravis|extérieur|t|a droite de la porte d'entrée|24 h sur 24
@@ -42180,7 +42180,7 @@
 49.7593|0.3754|SNCF Gare de Fécamp|52 Boulevard de la Republique|extérieur|t||24 h sur 24
 49.4782|1.7407|Districenter Gournay / Ferrières en Bray|15 Route de Beauvais|intérieur|t||
 51.0265|2.3057||215 route de fort Mardyck|intérieur|t|DANS LE COULOIR A COTE DES TOILETTES|
-51.0481|2.3873||40 place du casino|intérieur|t|A COTE DE L'ACCUEIL|
+48.1257|-1.6577|CRECHE - FRANCOISE DOLTO|11 rue Gustave Charpentier|intérieur|f||
 51.0366|2.4135|carrefour teteghem|52 Route de Furnes|intérieur|f||
 49.5584|0.1849|GROUPE SCOLAIRE|4 Rue du Gros Denier|extérieur|t|Facade|24 h sur 24
 48.0636|-0.7759|EHPAD Résidence Hestia - 56 rue de La Croix de Pierre - SAS Accueil|56 rue de La Croix de Pierre|intérieur|t|SAS Accueil - 24/24h|
@@ -43022,7 +43022,7 @@
 51.0378|2.3975|SELAS CWDM|891 avenue de Rosendael|intérieur|f||
 50.2724|3.3442||4 Avenue de la Republique|intérieur|f||
 48.8631|2.0745|LIFEPAC CR2|2 Allée du Petit Pont|extérieur|t||24 h sur 24
-51.0488|2.3856|EASY LIFE D.E.A|63 rue Kuursal|extérieur|t|ENTRÉE|lun-ven 24 h sur 24
+48.1265|-1.6614|GS - TREGAIN (MATERNELLE)|13 rue de Tregain|intérieur|f||
 51.0440|2.3821|EASY AUTO AVEC METRONOME|66 rue des Chantiers de France|intérieur|t|PORTE F AU REZ DE CHAUSSEE_x000D_ A L'ACCUEIL|
 51.0472|2.3773|L'Escale|351 Avenue des Bancs de Flandres|intérieur|t|Non accessible en décembre et janvier|24 h sur 24
 48.9642|1.8645|OKI LE ROI DU MATELAS FLINS SUR SEINE|420 Rue Charles de Gaulle|intérieur|t||
@@ -43073,8 +43073,8 @@
 51.0324|2.3734|MGEN 59 - 92 boulevard Alexandre III - Accueil|92 boulevard Alexandre III|intérieur|t|Accueil - L au V de 9h-12h30/14h-17h30|lun-ven 9 h-12 h 30 et 14 h-17 h 30
 51.0419|2.3714|033363 - BANQUE ALIMENTAIRE (DUNKERQUE)|2507 Route de l’Ecluse Trystram|intérieur|f|BUREAU|
 51.0321|2.3816|010091 - AFEJI DIRECTION GENERALE|26 Rue de l’Esplanade|intérieur|t|CIRCULATION|lun-ven 8 h 30-12 h 15 et 14 h-17 h 15
-50.6277|3.1153||25 12 rue Paul Lafangue|intérieur|t|EN FACE DU BAR|
-50.6271|3.1148||5 place de la République|intérieur|t|DANS LE HALL|
+45.1581|5.7035|SALLE POLYVALENTE NAVIS|4 Rue de la Viscose|intérieur|f||
+45.1559|5.7058|ECHIROLLES - ECOLE ELEMENTAIRE JEAN JAURES|6 Rue et Impasse du Docteur Pascal|intérieur|f||
 51.0312|2.3732|AUTOMATIQUE|17 Rue Thiers|intérieur|t|A L'ENTREE|
 51.0335|2.3685|PROJEX DUNKERQUE|Rue du Magasin General Bat quai de Leith 3eme Etage|intérieur|f||
 51.0377|2.3660|AUTOMATIQUE|2460 9003 route du quai Freycinet 3|intérieur|t|ENTREE A_x000D_ AU 2EME ETAGE_x000D_ DANS LA SALLE DE PAUSE _x000D_|
@@ -43714,15 +43714,15 @@
 49.6479|2.5743|CH MONTDIDIER|25 Rue Amand de Vienne|intérieur|f||24 h sur 24
 49.6471|2.5749|USLD|14b Rue Amand de Vienne|intérieur|f||24 h sur 24
 50.6294|3.0276|MSSEC0000128 - CLUB-HOUSE FOOTBALL FRANCOIS MILLET|27 rue des Bois Blancs|intérieur|f||
-50.6208|3.0989|EASY SEMI AUTOMATIQUE|77 rue Ferdinand Mathias|intérieur|t|DANS LE COULOIR_x000D_ POLES GEF ET RH|
-50.6226|3.0880|EASY SEMI AUTOMATIQUE|6 Pont de Tournai|intérieur|t|A l'accueil _x000D_ ACCES REGLEMENTE|24 h sur 24
+45.1643|5.7279|AUTOMATIQUE|16 2 rue du village|intérieur|t|Dans la salle de tri|
+45.2105|5.7906|MACIF-MEYLAN INNOVALLEE SUPPORT (38)|Batiment B 13 chemin des Pres|intérieur|t||lun-ven 8 h-18 h
 50.6200|3.0371|MSSEC0000306 - CRECHE CONCORDE|6 boulevard de Metz|intérieur|t||
 50.6201|3.0365|MSSEC0000039 - CENTRE PETITE ENFANCE FAUBOURG DE BETHUNE|6 boulevard de Metz|intérieur|t||
 50.6391|3.0857|MSSEC0000362 - SALLE DE SPORT RAYMOND HERBAUX|16 rue Saint-Gabriel|intérieur|t||
-50.6298|3.1179|EASY D.E.A|19 rue Fernidand Buisson|intérieur|t|DERRIÈRE LE COMPTOIR D'ACCUEIL|
-50.6298|3.1179|EASY LIFE D.E.A|19 rue Fernidand Buisson|intérieur|t|À CÔTÉ DES PORTES D'ENTRÉES DE LA PISCINE|
-50.6484|3.0648|MSSEC0000334 - SALLE DE SPORTS MARYSE BASTIE|10 rue Paul Ramadier|intérieur|t||
-50.6484|3.0648|MSSEC0000373 - SALLE DE SPORTS MARYSE BASTIE|10 rue Paul Ramadier|intérieur|t||
+45.2101|5.7913|DECIBELEDONE|1 avenue Chamechaude|intérieur|f||
+45.1732|5.7533|ENSEMBLE SPORTIF VOLTAIRE-SAINT MARTIN D HERES|23 rue de la Mogne|intérieur|f||
+45.1747|5.7514|GRENOBLE ALPES METROPOLE - 50 chemin de la Poterne - Stade Stijovic|50 chemin de la Poterne|intérieur|t|Stade Stijovic - Hall à côté du bureau d'accueil - L au V selon évènements|
+45.3564|4.8079|Pôle PHIJ Résidence Les Sables|25 Impasse des Sables|extérieur|t|Cours extérieure après l'accueil - Lundi jeudi : 9h00-12h30/13h30-17h30 / Mardi |
 50.6307|3.0710|MSSEC0000270 - HOTEL DE VILLE DE LILLE PARTIE EXTENSION|38 place Augustin Laurent|intérieur|t||
 50.6307|3.0710|MSSEC0000276 - HOTEL DE VILLE DE LILLE PARTIE EXTENSION|38 place Augustin Laurent|intérieur|t||
 50.6308|3.0704|MSSEC0000272 - ARCADES AILE L|40 place Augustin Laurent|intérieur|t||
@@ -44423,7 +44423,7 @@
 50.7447|3.1469|Decathlon Neuville en ferrain|89 Rue des Fromets|intérieur|t||
 50.7436|3.1509|AUTOMATIQUE|62 245 boulevard de Tournai|intérieur|t|SUR LE PALIER AU 3EME ETAGE_x000D_ ACCES REGLEMENTE|
 50.6678|3.2319||19 20 rue Du Trieu Duquesnoy|intérieur|t|COULOIR EN FACE DES BUREAUX ADMIN_x000D_ ACCES REGLEMENTE|
-47.8119|-3.2603|Centre de jour Pierre Thalbot|26 Rue de Lalumec|extérieur|t|DAE implanté dans le porche de l'entrée|24 h sur 24
+45.3491|4.8017|||intérieur|t|ATELIER|
 50.7441|3.1481|MAISONS DU MONDE - RONCQ 419|89 Espace Commercial Promenade des Flandres|intérieur|f||
 50.6678|3.2319||19 20 rue Du Trieu Duquesnoy|intérieur|t|ENTREE PERSONNEL (VESTIAIRE)_x000D_ ACCES REGLEMENTE|
 50.7218|3.1716||78 rue des piats|intérieur|t|Dans la loge|
@@ -46124,7 +46124,7 @@
 49.2306|2.1291|SALLE DE REUNION MP2 - MERU|2 allee Pablo Neruda|intérieur|f||
 49.2309|2.1280|SALLE DE MUSCULATION - MERU|2 allee Jacques Prevert|intérieur|f||
 49.1113|6.2250|MEDIATHEQUE PHOENIX|10 Rue du Bon Pasteur|intérieur|f||
-49.1337|6.1717|ECOLE PRIMAIRE MICHEL COLUCCI||intérieur|f|Dans le dégagement|
+45.6013|5.1704|GYMNASE DIDIER PIRONI|1 Chaussee des Escoffiers|intérieur|f||
 49.3558|1.7683||4bis 9 rue saint Victor|intérieur|t|Hall d'entrée a côté du bureau de la direction|
 49.2295|2.1302|ECOLE PRIMAIRE JEAN MOULIN - MERU|1 et 3 rue Jean Moulin|intérieur|f||
 49.2294|2.1303|RESTAURATION SCOLAIRE JEAN MOULIN - MERU|1 et 3 rue Jean Moulin|intérieur|f||
@@ -46222,10 +46222,10 @@
 48.5837|-0.3624||22 9 avenue thiers|intérieur|t|A droite de l'entrée|
 48.6366|-0.0571||22 Le bourg|intérieur|t|A l'entrée de la salle des fetes|
 48.6709|0.6973||89 route de Beaulieu|intérieur|t|Sur la facade de la salle des fêtes|
-49.2869|2.4591|||intérieur|t||lun-dim 9 h-18 h
+45.6020|5.1691|MPT FLORENCE ARTHAUD - SALLE FRANCE GALL|601 Chaussee des Escoffiers|intérieur|f||
 49.1238|6.1696|GYMNASE SQUARE DU LUXEMBOURG|Rue de la piscine|intérieur|f|prendre l'entrée principale, descendre les escaliers, en face|
 49.1195|6.1671|Université de Lorraine|3 Ile du Saulcy|intérieur|t|Selon Cours|
-49.2868|2.4577|TECHNOMAN|260 Rue Jean Monnet|intérieur|f||lun-sam 7 h-19 h 30
+43.8892|-0.5069|Salle Dorgambide|291 Rue Sarraute|intérieur|f||
 49.2738|2.4667|Clesence - 4 place des Trois Rois - Clesence Nogent sur Oise|4 place des Trois Rois|intérieur|f|dans l'entrée - L au V 9h/12h 14h/17h|lun-ven 9 h-12 h et 14 h-17 h
 49.2727|2.4692|BESSE MORGANE|30 rue du Depôt|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
 49.2704|2.4705||14 Rue Gambetta 60180 Nogent-sur-Oise|intérieur|t||
@@ -46643,7 +46643,7 @@
 49.1078|7.0709|DIPN de la Moselle - 26 rue Raymond-Poincaré - Commissariat Police Sarreguemines|26 rue Raymond-Poincaré|intérieur|f|Couloir RDC - 7j/7 24h/24|24 h sur 24
 48.5949|-0.3637|SALLE DE GYMNASTIQUE|67 Bld de la Contade|intérieur|f||
 48.5864|-0.3672|BRICOMARCHE LA FERTE MACE|3 Boulevard de la Forêt d’Andaine|intérieur|t||
-48.7445|-0.5530|LYCEE JEAN GUEHENNO|16 rue Pierre Huet|intérieur|f||
+43.8996|-0.4659|Déchetterie Mont-de-Marsan - Conte|443 Rue de la Ferme du Conte|intérieur|f||
 49.1121|7.0691|CA SARREGUEMINES CONFLUENCES - 4 Chaussée de Louvain - Médiathèque SCMS|4 Chaussée de Louvain|intérieur|t|Accueil - Ma, Me, V , S 13h/18h|
 49.1113|7.0676|Association Ecole Sainte Chretienne - 20 Rue Sainte-Croix - Hall d'entrée|20 Rue Sainte-Croix|intérieur|f|Hall d'entrée - L au V 7h45/17h hors vacances scolaires|
 48.7440|-0.5655|GIFI FLERS|73 rue de la Chaussee|intérieur|t|a l entrée du magasin|
@@ -47634,9 +47634,9 @@
 50.1027|3.5411|Lycee Camille Desmoulins - 47 rue de la République - Hall|47 rue de la République|intérieur|t|Hall - L au V 7h15/18h30 hors vacances scolaires|
 50.1027|3.5411|LYCEE CAMILLE DESMOULINS|47 Rue de la République|intérieur|t|DANS LE GYMNASE, SALLE DES PROFESSEURS|
 50.9503|1.9025|Mairie de Calais - Rue Henri Matisse - Salle des Sports Gauguin Matisse|75 Rue Henri Matisse|intérieur|t|Entrée - L au V 8h30/12h 13h30/21h|lun-ven 8 h 30-12 h et 13 h 30-21 h
-50.9494|1.9036|Mairie de Calais - Rue Georges Andrique - Stade Stecy Suisse|68 Rue Georges Andrique|intérieur|t|Buvette - L au V 7h15-18h30 selon évènements|lun-ven 7 h 15-18 h 30
-50.9373|1.8545|HS1 Salle Porte de Lille|7 Rue de Valenciennes|intérieur|t||
-50.9376|1.8547|Mairie de Calais - Rue de Valenciennes - Salle Porte de Lille - Gymnase|7 Rue de Valenciennes|intérieur|t|Salle Porte de Lille Hall d'entrée Gymnase - L au V 8h/19h S 8h/13h|lun-ven 8 h-19 h ; sam 8 h-13 h
+43.8977|-0.4650|Espace François Mitterrand|610 Rue de la Ferme du Conte|intérieur|f||
+45.1325|4.1238||305 Route de Queyrières|intérieur|t||24 h sur 24
+47.2103|-1.6030|Salle de musculation du Jamet|61 Route de Saint-Herblain|intérieur|t|A côte de la loge à droite de l'entrée|
 50.9656|1.8415|EASY LIFE D.S.A|155c Digue Gaston berthe|intérieur|t|Numéro du poste de secours : 0321962592_x000D_ Dans le poste de secours|
 50.9322|1.8510|FREDEASY LIFE Salle JACOB|2 Parc d’Entreprise Courtimmo|intérieur|t||
 50.9392|1.8467|Mairie de Calais - 150 rue de Toul - Batiment Administratif Serv. Tech|150 rue de Toul|intérieur|t|Entrée Service technique - L au V 8h/17h|lun-ven 8 h-17 h
@@ -49832,8 +49832,8 @@
 50.6890|3.0509|L'Arche Lille Metropole - 20 avenue des Châteaux - Foyer du Sarment|20 avenue des Châteaux|intérieur|f|Hall d’entrée - 7j/7 24h/24|24 h sur 24
 50.6885|3.0571|KFC DOUAI - 035763|52 Route Nationale|intérieur|t|CAISSE|
 45.7647|3.0846|EASY LIFE D.E.A|26 15 Bis Rue Poncillon|intérieur|f|.|
-45.7699|3.0835|GROUPAMA CLERMONT-FERRAND|21 avenue de la Liberation|intérieur|f||
-45.7699|3.0834|GROUPAMA CLERMONT-FERRAND|21 avenue de la Liberation|intérieur|f||
+47.2097|-1.6028|MEDIATHEQUE LISA BRESNER|21 Boulevard Emile Romanet|intérieur|f||mar 13 h-18 h ; mer 10 h-19 h ; jeu 13 h-18 h ; ven 10 h-19 h ; sam 10 h-18 h
+47.2173|-1.5336|Capgemini Nantes Berlingot|8 Rue Nathalie Lemel|intérieur|f||
 50.6870|3.0618|Cap vie|180 rue de Bondues|intérieur|f||
 50.6928|3.0576|EMMAUS WAMBRECHIES (ENTREE MAGASIN) - 038256||intérieur|f|Entrée magasin|
 45.7809|3.1116|FRANCE TRAVAIL CLERMONT F. DR|91 avenue Edouard Michelin|intérieur|t|L'entrée du bâtiment FRANCE TRAVAIL au 91 Avenue Edouard Michelin, se situe au 1|
@@ -51686,7 +51686,7 @@
 50.9530|1.8350|Mairie de Calais - Avenue Pierre de Coubertin - Cimetière Nord|899 Avenue Pierre de Coubertin|intérieur|f|Bureau d'accueil du concierge - 7j/7 8h30-18h30 du 1/04 au 1/10 et du 16/10 au 3|
 50.9554|1.8357|Mairie de Calais - Avenue Pierre de Coubertin - COSEC Coubertin|Avenue Pierre de Coubertin|intérieur|f|Entrée principale salle COSEC - Lundi au Vendredi 8h-21h30/samedi et dimanche se|
 50.9523|1.8375|Fredeasy life SALLE COLUCHE|13 Place Coluche|intérieur|t||
-50.9393|1.8765|Mairie de Calais - Rue Guillaume Apollinaire - Salle de Sports Nouvelle France|420 Rue Guillaume Apollinaire|intérieur|f|Entrée principale - L au V 8h/18h+ selon activités|
+47.2172|-1.5343|Primagaz - 9 rue Nina Simone - Salle Bretecher - R+9 couloir côté Front Office|9 rue Nina Simone|intérieur|t|Salle Bretecher - R+9 couloir côté Front Office - L au V 8h/17h|lun-ven 8 h-17 h
 50.9322|1.8511|Mairie de Calais - 31 rue de Québec - Salle Jacob|31 rue de Québec|intérieur|t|entrée salle de BOXE - à côté du bureau - Me S D selon évènements|
 42.6232|3.0122||5000 Avenue Maréchal Leclerc 66750 Saint-Cyprien|intérieur|t||
 50.9403|1.8459|Mairie de Calais - Rue de Toul - Salle de sport des Cailloux|103 Rue de Toul|intérieur|f|Entrée près du bureau - Selon utilisation|
@@ -53964,8 +53964,8 @@
 45.7398|4.9056|BRON - GYMNASE FELIX CHARRON|8800 22 rue Jean Bouin|intérieur|t||
 45.7414|4.9071|BRON-STADE PIERRE DUBOEUF|1 Stade Pierre Duboeuf|intérieur|t||
 45.7423|4.9083|BRON-CENTRE NAUTIQUE ANDRE SOUSI|6 Centre Nautique Andre Sousi|intérieur|t||
-45.7440|4.9111|BRON - GYMNASE TOLA VOLOGE|63 67 rue Christian Lacouture|intérieur|t||
-45.7442|4.9104|BRON-ACADEMIE D'ESCRIME|58 Academie d’Escrime|intérieur|t||
+47.2590|-1.5683|Ecole primaire Georges Sand et Paul Verlaine|83 Rue des Renards|extérieur|t|A l’extérieur sous le préau|
+47.2591|-1.5695|ECOLE ELEMENTAIRE GEORGES SAND|93 Rue des Renards|intérieur|f||lun-ven 8 h-18 h
 45.7372|4.9218|BRON-HALLE DES SPORTS MARCEL SULTANA|59 Halle des Sports Marcel Sultana|intérieur|t||
 43.2875|-0.3514|Association Bizanos Aide Personnes - 45 rue Georges Clémenceau - Local arriere cuisine (suspendu)|45 rue Georges Clémenceau|intérieur|f|Local arriere cuisine (suspendu) - 24h/24H pour les résidents et le personnel|
 45.7382|4.9245|Cerema Bât1 - Hall d'accueil|25 Avenue François Mitterrand|intérieur|t||
@@ -54623,7 +54623,7 @@
 45.7616|4.8327|citadines presqu'ile lyon|2 Rue Thomassin|intérieur|f||24 h sur 24
 45.7653|4.8269|GYMNASE AUGUSTE THEZILLAT|5 Montée Saint Barthélémy|intérieur|t||
 45.7612|4.8361|DARTY LYON REPUBLIQUE|12 rue Président Carnot|intérieur|f||lun-sam 10 h-19 h
-45.9965|4.7284||736 Boulevard Burdeau|intérieur|t|PILIER ACCUEIL|
+47.2485|-1.5111||106 Rue du Perray|intérieur|f||
 45.7699|4.8446||74 Rue Vendôme|intérieur|f|A L ACCUEIL|lun-dim 9 h-18 h
 45.7657|4.8447|CLUB CŒUR ET SANTE LYON CENTRE|5 place Edgar Quinet a la Maison du Coeur|intérieur|f||
 43.3850|0.1543|Hotel d'Entreprise CC Vie Montaner - Rue des Bourdalats - Groupe médical|15 Rue des Bourdalats|extérieur|t|entrée - 7j/7 24h/24|24 h sur 24
@@ -55238,7 +55238,7 @@
 45.9834|4.7050|SALLE MUSCULATION GYMNASE JEAN BONTHOUX|369 rue Pierre Guillermet|intérieur|f|DAE accessible quand la salle de musculation est ouverte|
 45.9847|4.7028|GROUPE SCOLAIRE PIERRE MONTET|379 Rue Pierre Montet|intérieur|t|Accessible aux horaires d'ouverture du groupe scolaire et/ou aux heures d'occupa|
 45.7714|4.9964||51 Rue Henri Lebrun|intérieur|t||24 h sur 24
-45.9956|4.7256|BOUCHERIES ANDRE|227 rue Pierre Dupont|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
+47.2481|-1.5099|DAEELE|6 Impasse Louis Momesson|extérieur|t||24 h sur 24
 45.9903|4.7105|EASY LIFE AUTOMATIQUE|354 234 rue Philippe Heron|intérieur|t|Accueil|
 45.9903|4.7105|EASY LIFE AUTOMATIQUE|354 234 rue Philippe Heron|intérieur|t|Vie scolaire|
 45.9921|4.7103|CENTRE SCOLAIRE DE MONGRE|276 avenue Saint Exupery|intérieur|f||
@@ -57208,7 +57208,7 @@
 48.0151|0.2251|Mairie du Mans - 142 rue d'Issac - L'Oiselière, centre Joël Bihoreau|142 rue d’Issac|intérieur|f|Hall d'entrée principale à côté de l'ascenseur - 7j/7 selon évènements horaires |
 48.0151|0.2250|Mairie du Mans - 142 rue d'Isaac - Complexe Sportif Villaret|142 rue d’Isaac|intérieur|f|Au fond du couloir du hall de l'entrée principale, à droite - 7j/7 Selon évèneme|
 48.0163|0.1518|Patinoire|1 Rue Louis Harel de la Noë|intérieur|t|a coté du couloir des vestiaires, a coté de la fontaine à eau|
-48.0165|0.1508|SARL JIM AND JUMP|3 rue Louis Harel de la Noe|intérieur|f||
+47.2066|-1.5509|MAISON DE QUARTIER DE L'ÎLE|2 Rue Conan Mériadec|intérieur|f||lun-mar 14 h-18 h ; mer 9 h 30-12 h 30 et 14 h-16 h 30 ; jeu 14 h-18 h ; ven 9 h 30-12 h 30
 48.0145|0.2133|Le Grain de Ble - 5 cours Saint Damien - Le Grain de Ble|5 cours Saint Damien|intérieur|f|Bureau équipe - 7j/7 7h/20h (en dehors de ces horaires, sonner ou appeler au 02 |lun-dim 7 h-20 h
 48.0134|0.2177|Mairie du Mans - 87 rue d'Isaac - Maison de Quartier Verdigne|87 rue d’Isaac|intérieur|f|Hall d'entrée au dessus du bac à fleurs - Horaires variables selon évènements|
 47.9977|0.2319||62 rue Molière|intérieur|f|au fond|
@@ -59103,30 +59103,30 @@
 46.7909|4.8226|Châtenoy le royal - rotondes|27 Rue des Rotondes|extérieur|t|Service Techniques - à gauche de la porte d'accès Trame 11|24 h sur 24
 48.8513|2.3306|CINEMA L ARLEQUIN|76 rue de Rennes|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
 48.8589|2.2978|Gare de PONT DE L'ALMA 2|99999 Place de la Résistance|intérieur|t|quai voie 1 sur la droite après les CAB|24 h sur 24
-48.8481|2.3120|MR GUYOT DIDIER|61 avenue de Breteuil|intérieur|f||
+47.2066|-1.5515|GYMNASE EMILE MORICE|8 Quai Hoche|intérieur|f||24 h sur 24
 46.6087|4.2974|MAM|15 Impasse des Petits Vins|intérieur|f||
 48.8436|2.3461||18 Rue Lhomond|intérieur|t||
 46.6086|4.3006|MAISON DE SOINS|2a Rue Docteur Leclerc|extérieur|t||24 h sur 24
 46.6028|4.2915|Communauté Urbaine Creusot Montceau - Déchetterie de Ciry|371 route de perrecy|intérieur|f|Bureau des agents / Lundi et Vendredi: 08h30 à 11h45 / Mercredi et Samedi: 13h30|
-48.8490|2.3512||26 Rue de Pontoise|intérieur|t|Accueil|lun-dim 8 h-18 h
-48.8722|2.3183||4 rue cambaceres|intérieur|t|Bureaux secouristes à l'étage|
+47.2098|-1.6022|GYMNASE BELLEVUE|21 Boulevard Emile Romanet|intérieur|f||24 h sur 24
+47.2099|-1.6026|Médiathèque Lisa Bresner|23 Boulevard Emile Romanet|intérieur|t||
 46.4212|4.8227|Mairie de Peronne - 6 Place de la Mairie - Mairie de Peronne|6 Place de la Mairie|extérieur|t|Accès PMR de la mairie - 7j/7 24h/24|24 h sur 24
 46.5574|4.0871|Mairie de Clessy - 67 rue du Verger - Sanitaire Abris bus|67 rue du Verger|extérieur|t|Sous l'auvent de l'abri bus - 7j/7 24h/24|24 h sur 24
-48.8790|2.3440|CRECHE MUNICIPALE DE LA TOUR D'AUVERGNE|18 rue de la Tour d’Auvergne|intérieur|t||
-48.8790|2.3443|Monsieur K-Stéphanie Ottenvalder|40 boulevard de Magenta|intérieur|t||lun-jeu 9 h-12 h 45 et 13 h 30-18 h ; ven 9 h-12 h 45 et 13 h 30-17 h
+47.4852|-0.5295|GS Voltaire|4 rue du Morvan|intérieur|f||lun-ven 9 h-18 h
+47.4855|-0.5295|GROUPE SCOLAIRE VOLTAIRE|4 Rue du Morvan|extérieur|t|FACADE GYMNASE COTE COUR DE L'ECOLE|
 48.8532|2.3927|NORSYS|61 avenue Philippe Auguste|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
 46.4350|4.6579|Maison des solidarités|4 Place du Marché|intérieur|t||
 46.4347|4.6576|Théâtre|1 Place du Marché|extérieur|t|A droite de l'entrée côté place|24 h sur 24
 46.4336|4.6576|Eglise Notre-Dame|7 Rue Notre-dame|extérieur|t|Sur façade latérale|24 h sur 24
 46.4327|4.6610|Espace musique et danse|Rue des Tanneries|extérieur|t|Sur façade latérale|24 h sur 24
 46.4378|4.6633|Centre technique municipal||extérieur|f|A droite de l'entrée principale|
-48.8725|2.3180||11 Rue Cambacérès|intérieur|t||
+47.4391|-0.1990|BEAUFORT EN ANJOU BRICOMARCHE|2 ZAC actival|intérieur|t|ENTREE|
 46.4362|4.6663|Stade Jean Renaud|Chemin Georges Malère|extérieur|t|ENTRE LES PORTES DES VESTIAIRES|24 h sur 24
-48.8762|2.3428||32 28 rue Buffault|intérieur|t|À l'accueil|
+47.1712|-0.9545|Andrezé 1|2bis Place de la Mairie (andrezé)|extérieur|t|situé en façade de la mairie|24 h sur 24
 48.8481|2.3772|Maison des Ensembles|3-5 rue d’Aligre|intérieur|t||
 46.9420|4.5194|Espace Education Environnement Cpie - 12 route de Morlet - local bâtiment d'hébergement accessible depuis la cour|12 route de Morlet|intérieur|t|local bâtiment d'hébergement accessible depuis la cour - 7j/7 24h24|24 h sur 24
 48.8481|2.3763|HAXO BLUN|92 rue de Charenton|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
-48.8391|2.4097|LYCEE PAUL VALERY|38 boulevard Soult|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
+47.0663|-0.8788|Défibrilateur de la salle Grégoire|29 Rue Maurice Ravel|intérieur|t||
 46.8652|4.5802|CC du Grand Autunois Morvan - Rue des Grands bois - maison des spécialistes|4 Rue des Grands bois|extérieur|t|Sur la façade du bâtiment proche de la pharmacie - 7j/7 24h/24|24 h sur 24
 46.8639|4.5784|CC du Grand Autunois Morvan - 10 route de Chalencey - Salle Jean Genet|10 route de Chalencey|intérieur|f|Salle Jean Genet - Accès conditionné aux évènements sur site|
 48.8414|2.3924|/ GTM|12 Allée Vivaldi|intérieur|f||
@@ -59937,7 +59937,7 @@
 48.0191|0.2114|Mairie du Mans - 32 rue de Lisbonne - Gymnase Henri Lefeuvre|32 rue de Lisbonne|intérieur|f|Hall d'entrée principale à droite à côté de l'armoire électrique - 7j/7 selon év|
 49.2899|1.0039||90 Rue des Martyrs|intérieur|f||
 48.0163|0.1510|Le Mans Metropole Communauté Urbaine - 3 rue Louis Harel de la Noë - Centre récréatif Jim and Jump|3 rue Louis Harel de la Noë|intérieur|f|Dans la salle de jeux - Horaires variables selon présence|
-48.0166|0.1498|Mairie du Mans - 5 rue Louis Harel de la Noë - Skatepark Le Spot|5 rue Louis Harel de la Noë|intérieur|f|Skatepark le Spot couloir desservant les sanitaires du parc - Horaires variables|
+47.0679|-0.8795|Collège République|78 Boulevard du Général Faidherbe 49300 Cholet|intérieur|f||
 49.8986|1.2537||100 Rue du Pre aux Vaches|intérieur|f|bureau|
 49.5623|0.2284|MAGDALA|6 rue John Bost|intérieur|t||24 h sur 24
 49.5625|0.2202|CARREFOURN- EPOUVILLE|Avenue Aristide Briand|intérieur|t|EN FACE DES CAISSES|lun-sam 8 h 30-20 h ; dim 8 h 30-12 h 30
@@ -59963,8 +59963,8 @@
 47.9864|0.2149|Mairie du Mans - 5 promenade Newton - Gymnase Alain Fournier|5 promenade Newton|intérieur|f|Hall d'Entrée à Droite - 7j/7 selon évènements horaires variables|
 47.9863|0.2128|Mairie du Mans - 6 boulevard Winston Churchill - Le Plongeoir|6 boulevard Winston Churchill|intérieur|f|Hall d'entrée à gauche - horaires variables selon présence|
 47.9740|0.2205|Mairie du Mans - Rue Gustave Courbet - Gymnase Vauguyon|15 Rue Gustave Courbet|intérieur|f|Couloir d'accès du terrain de sports aux vestiaires - 7j/7 selon évènements hora|
-47.9869|0.2327|Mairie du Mans - 201 rue Henri Champion - Salle de sports La Californie|201 rue Henri Champion|intérieur|f|Au fond du couloir entre les portes menant à la salle de tennis de table et la s|
-47.9859|0.2323|Mairie du Mans - 201 rue Henri Champion - Salle de sports La Californie|201 rue Henri Champion|intérieur|f|Gymnase et salle de tir à l’arc - 7j/7 selon évènements horaires variables|
+49.2363|4.0162|REIMS HABIAT MAISON BLANCHE|13 place de Lisieux|intérieur|t||
+49.2333|4.0030|GYMNASE COMPLEXE SPORTIF GEO ANDRE|Av. François Mauriac|extérieur|t||
 47.9897|0.2099|Mairie du Mans - 18 rue Alexandre Dubois - Gymnase Albert Camus|18 rue Alexandre Dubois|intérieur|f|Hall d'Entrée principale - 7j/7 selon évènements horaires variables|
 47.9890|0.2079|Mairie du Mans - 111 avenue Jean Jaurès - EHPAD Jean Jaurès|111 avenue Jean Jaurès|intérieur|f|Hall d'entrée principale - Horaires variables selon présence|
 48.0179|0.1717|Mairie du Mans - 3 avenue Henri Pierre Klotz - Gymnase Victor Lair|3 avenue Henri Pierre Klotz|intérieur|f|Hall d'entrée au panneau d'affichage - L au V 8h/16h30 S D selon évènements|
@@ -60250,8 +60250,8 @@
 49.5014|0.1697|STADE JULES DESCHASEAUX|107 rue du Commandant Abadie|intérieur|t||
 49.4963|0.1586|ECOLE ELEMENTAIRE GEORGE SAND ET GYMNASE|154 rue de la Vallee|intérieur|t||
 49.4963|0.1578|MATERNELLE GEORGE SAND|142 rue de la Vallee|intérieur|t||
-49.4903|0.1550|GYMNASE MARCEL ROYER|9 rue Charles Porta|intérieur|t||
-49.4903|0.1521|GYMNASE LYCÉE POLYVALENT FRANÇOISE DE GRACE|16 rue de la Vallée Gymnase|intérieur|f||
+49.2313|4.0020|IRTS CHAMPAGNE ARDENNES|8 rue Joliot Curie|intérieur|f||
+47.6666|-2.7515|CENTRE D'ENTRAINEMENT ET STADE JO COURTEL|Rue de STRABOURG|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
 49.4896|0.1003|Ville du Havre- GYMNASE EDOUARD HERRIOT|127 boulevard François 1er|intérieur|t||
 49.4899|0.1002|ELEMENTAIRE EDOUARD HERRIOT (Batiment Nord)|133 boulevard Francois 1er|intérieur|t||
 49.5072|0.1561|GYMNASE ROMAIN ROLLAND|1 Sente André Robin|intérieur|t||
@@ -61844,7 +61844,7 @@
 48.2553|2.5030|FROMONT - FACE EGLISE|2 Place de l’Eglise|extérieur|t||24 h sur 24
 48.8622|2.3470|Médiathèque la Canopée - Hall d'entrée|10 passage Canopée|intérieur|t|Hall d'entrée|
 48.9375|2.9374|Mairie de Fublaines|24 Rue Alphonse Cabon|intérieur|f|Le DAE se trouve dans la salle des fêtes, l'accès peut se faire par la mairie au|lun-mar 8 h 30-18 h ; jeu-ven 8 h 30-18 h
-48.8666|2.3455|Bassin école Jean Dame - Infirmerie bassin école 1er etage|17 rue Léopold Bellan|intérieur|t|Infirmerie bassin école 1er etage|
+47.6691|-2.7496|AMISEP ACCUEIL DE JOUR VANNES|59 Rue de Strasbourg|intérieur|f|L'ACCUEIL DE JOUR EST OUVERT A PARTIR DE 12H ET JUSQUE 17H|
 48.8640|2.3615|Mairie 3 EME Mairie de Paris centre - Accueil|2 Rue Eugène SPULLER|intérieur|t|Accueil|
 48.8538|2.3638|CNQAOS - 75004 PARIS|8 Rue Neuve Saint-Pierre|intérieur|t||
 49.0643|3.1578|GERMINY-SOUS-COULOMBS|6a Place de l’Eglise|extérieur|t||24 h sur 24
@@ -61857,16 +61857,16 @@
 48.5445|2.6326||800 Avenue de l’Europe|intérieur|t||24 h sur 24
 48.8510|2.3304|Centre|76 bis rue de rennes|intérieur|t||
 48.5437|2.6288||105 64 place nobel|intérieur|t|À l'entrée|
-48.8761|2.3058|Ecole Louis de Funes|2 allée Louis de Funes|intérieur|t||
+49.2603|6.1426|AUTO-MOTO ECOLE FEGELE|15 rue des Romains|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
 48.4003|3.1187|COMMUNE : GRAVON-MAIRIE|Place de la Mairie 77118 GRAVON|intérieur|f||lun-dim 8 h-18 h
 48.7357|2.7428|Mairie de Gretz Armainvilliers - Rue des Vignolles - Ateliers Municipaux|3 Rue des Vignolles|intérieur|t|vestiaires - L au V 8h/12h 13h30/16h30|lun-ven 8 h-12 h et 13 h 30-16 h 30
-48.8754|2.3051|Espace BEAUJON - Accueil|208 rue du Faubourg Saint Honoré|intérieur|t|Accueil|
+49.3065|6.1065|Crèche le Rêve bleu Fameck|18a avenue de gascogne|intérieur|t||
 48.7395|2.7222|Centre Védantique|64 Boulevard Victor Hugo|intérieur|t|Hall d'accueil du centre|
 48.7425|2.7401|Mairie de Gretz Armainvilliers - Avenue d'Armainvilliers - Maison de la Culture et des Loisirs|31 Avenue d’Armainvilliers|intérieur|t|Grande salle - Selon évènements|
 48.7429|2.7422|Mairie de Gretz Armainvilliers - Allée Camille Flammarion - Observatoire d'Astronomie|12 Allée Camille Flammarion|intérieur|f|Entrée principale - L au V 8h30/12h 14h/17h + selon évènements|lun-ven 8 h 30-12 h et 14 h-17 h
-48.8779|2.3453|Gymnase Jean Jaures|87 avenue Jean Jaurès|intérieur|t||
-48.8749|2.3639|Gymnases Jemmapes - Entrée|116 Quai Jemmapes|intérieur|t|Entrée|
-48.8775|2.3686|Gymnase grange aux belles - Hall d'entrée|17 rue Boy Zelenski|intérieur|t|Hall d'entrée|
+49.3060|6.1053|Salle polyvalente FAMECK|17 rue de Tauraine|intérieur|t|couloir devant les cuisines|
+49.3132|6.0596|COSEC Hayange-Haut - H-20|1 Rd152c|intérieur|t||
+49.3169|6.0654|Maternelle Les Grands Bois - H-12|4 Rue des Grands Bois|intérieur|t|Entrée|
 48.7407|2.7416|Mairie de Gretz Armainvilliers - 2 rue de Paris - Maison des Jeunes|2 rue de Paris|intérieur|t|Accueil jeunesse - L au V 15h/21h|lun-ven 15 h-21 h
 48.7408|2.7372|Mairie de Gretz Armainvilliers - 42 rue de Paris - Local ancien combattant|42 rue de Paris|intérieur|t|Bureau ancien combattant - L au S 8h30/12h 14h/17h30|lun-sam 8 h 30-12 h et 14 h-17 h 30
 48.8407|2.3900|COGEP - PEA PARIS|138 Avenue Daumesnil|intérieur|t||
@@ -63139,7 +63139,7 @@
 49.4456|1.1092|Le Spot - 43 C Boulevard de Verdun - Le Spot|43 C Boulevard de Verdun|intérieur|f|A l'intérieur de la discothèque - J , V , S 23h/7h|
 48.9930|1.7298|/ FRANPRIX|18 Rue de Paris|intérieur|f||
 49.0077|2.1023|UN AUTRE REGARD-ALLÉE PIVERTS|2 place des Rossignols|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
-49.0034|2.0780|Pathé Conflans|9 Rue de l’Hautil|intérieur|t||
+49.0924|6.2390|ESPACE DE LA GRANGE|86 rue de Mercy|intérieur|f|A droite dans le hall d'entrée|
 49.4499|1.0678|INTERMARCHE - SARATOGA|186 Rue de Constantine|intérieur|f|ENTREE CENTRALE|
 48.9919|2.1143|J.S.T.U|38 quai de Gaillon|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
 48.9981|2.1077|GCC|5 Avenue Paul Brard|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
@@ -63264,8 +63264,8 @@
 49.4375|1.1013|INTERMARCHE - DIST SAINT MARC|22 Rue Armand Carrel|intérieur|f|EN FACE DE L'ACCUEIL|
 48.9705|1.7389|Lafarge Granulats Guerville - 190 route Nationale 113 - PONT BASCULE N 1|190 route Nationale 113|extérieur|f|PONT BASCULE N 1 - L au V 7h30-12h / 13h-15h30|lun-ven 7 h 30-12 h et 13 h-15 h 30
 48.9896|1.7103||8 Av de la Div du General Leclerc|intérieur|t||
-48.7863|2.0588|Arquus Rue Alfred Kastler Batiment CRYSTAL|6 Rue Hélène Boucher|intérieur|t||
-48.7861|2.0585|SERCIB France|6 rue Helene Boucher-Crystal|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
+49.0928|6.2376|ASECOS|7 Rue du Pré Chaudron|intérieur|t||
+49.0721|6.1924|CENTRE SOCIOCULTUREL DE MAGNY|44 rue des Preles|intérieur|t|A droite en entrant derrière l'accueil.|
 48.7674|2.0667|GRAND FRAIS GUYANCOURT|7 route de Dampierre|intérieur|f||
 48.7691|2.0646|GARAGE MULLER|8 rue Jean Moulin|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
 48.7677|2.0653|Basic-Fit Guyancourt Rue Denis Papin 4570|4 Rue Denis Papin|intérieur|f||lun-dim 6 h-22 h 30
@@ -63704,7 +63704,7 @@
 48.9037|2.1153|CA Saint Germain Boucles de Seine - 66 route de Sartrouville - Entrée salle du conseil dans les locaux de la CASGBS Parc des Erables Bâtiment 4|66 route de Sartrouville|intérieur|f|Entrée salle du conseil dans les locaux de la CASGBS Parc des Erables Bâtiment 4|lun-jeu 8 h 30-12 h 30 et 13 h 30-17 h 30 ; ven 8 h 30-12 h 30 et 13 h 30-17 h
 48.6901|1.8536|||intérieur|f|Horaires d'ouverture : 08h00 - 12h00 / 13h00 - 16h30 (Le vendredi 16h00)|
 48.6935|1.8573|Gare de LE PERRAY|99999 Place de la gare|extérieur|t|coté accès train à gauche de L' A.R.T|24 h sur 24
-48.8317|1.9431|Gare de PLAISIR GRIGNON|119 av du 19 mars 1962|intérieur|t|A gauche du bureau de vente|24 h sur 24
+49.0721|6.1923|BIBLIOTHEQUE DE MAGNY|44 rue des Preles|extérieur|t|A gauche.|24 h sur 24
 48.8289|1.9542|Bouygues Energies et Services 6001 - 13 rue des Freres Lumiere - ZI des Ebisoires|13 rue des Freres Lumiere|intérieur|t|Entrée principale/Accueil - L au V 8h-17h30|lun-ven 8 h-17 h 30
 48.8297|1.9522|FARMER TRAINING|66 Passage Paul Langevin Ferme des Ebisoires|intérieur|f||
 48.8292|1.9562|ENYOS SECURITE|5 rue des Frères Lumière|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
@@ -64233,8 +64233,8 @@
 48.5052|3.3858|Mairie de Melz Sur Seine - 6 rue du Chêne - Façade Mairie|6 rue du Chêne|extérieur|t|Façade Mairie - 7j/7 24h/24|24 h sur 24
 48.5046|3.3877|Mairie de Melz Sur Seine - Rue du Chemin Neuf - Salle Polyvalente|8 Rue du Chemin Neuf|extérieur|t|Façade Salle Polyvalente - 7j/7 24h/24|24 h sur 24
 46.6601|-0.2392|Marie Chatillon Sur Thouet Façade de l’agence postale|6 Boulevard du Thouet|extérieur|f||24 h sur 24
-46.3459|-0.3807|Salle omnisports Complexe sportif de Trévins|210 rue Pied Greffier|intérieur|t|Dans le hall de la salle omnisports de Trévins|
-46.3458|-0.3761|CDR MAIF CHAURAY|280 rue du Stade|intérieur|f||
+49.0990|6.1607|M.J.C. METZ SUD|87 rue du Xxeme Corps Americain|intérieur|t|Dans le couloir de l'entrée, vers l'accueil|
+49.1015|6.1635||Rue du XXème Corps Américain|intérieur|t|APRES BARRIERE ENTREE MAGASIN, EN FACE|
 46.3619|-0.3750|CRECHE LES PETITES BOUILLES|28 rue Emile Proust|intérieur|f||
 49.0182|2.5866|HOTEL CAMPANIL CDG|4 Rue du Stade Sauvanet|intérieur|f|Situé dans le bureau de la direction derrière l'accueil.|24 h sur 24
 46.3611|-0.3750|MAISON DES ASSOCIATIONS - CCAS|31 rue de l’Eglise|intérieur|f||
@@ -64446,7 +64446,7 @@
 46.3166|-0.4781|GROUPE SCOLAIRE JEAN ZAY|22 Boulevard de l’Atlantique|intérieur|f||
 46.3394|-0.4639|Menuiseries Niortaises|24 Rue d’Antes|intérieur|t||
 48.8064|2.6089|Centre de santé - Pontault-Combault|3 Rue du Plessis|intérieur|f|Couloir principale des spécialistes|
-46.3236|-0.4273|COLLEGE GERARD PHILIPPE- NIORT|51 rue Chiron Courtinet|intérieur|f||
+49.1181|6.2260|ECOLE PRIMAIRE ERCKMAN CHATRIAN 1|9 Rue du Dauphiné|intérieur|f|Préau|
 48.7968|2.6145|Résidence autonomie Georges Brassens|1 Place Félicien Henriot|intérieur|t|Accessible sur demande au personnel de l'établissement|
 48.8047|2.6007|Tennis|2 Avenue de Caminha|intérieur|t|Accessible aux adhérents du club de tennis.|
 48.7977|2.6177|Groupe scolaire Pablo Picasso|98 Rue Robespierre|intérieur|t|Accessible selon présence du personnel. DAE dans l'entrée de l'accueil de loisir|
@@ -65419,7 +65419,7 @@
 49.9268|2.9317||57 Rue Saint-fursy|intérieur|t||
 49.9266|2.9318|COUR D'APPEL D'AMIENS - 57 rue saint Fursy - Palais de Justice de Peronne|57 rue saint Fursy|intérieur|t|entrée côté gauche - L au J 8h 17h V 8h/16h|lun-jeu 8 h-17 h ; ven 8 h-16 h
 49.9379|2.9395|PERONNE - Maison de quartier Mont Saint Quentin|7 Rue Jules Ferry|intérieur|f||lun-ven 9 h-17 h
-49.9396|2.9414|PHARMACIE BECU|31-33 avenue Mac Orlan|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
+49.1174|6.2256|CMPP ANTENNE METZ|6 rue d Anjou|intérieur|f||
 49.9288|2.9351|PERONNE - Église Saint Jean|3bis Rue Saint-Fursy 80200 Péronne|intérieur|f||lun-ven 9 h-17 h
 48.9080|2.1596|Dépôt Montesson La Boucle - Prise de service|156 Avenue Paul Doumer|intérieur|t||
 49.9300|2.9356|PERONNE - Hotel de ville|1 Rue du Paon 80200 Péronne|intérieur|f||lun-ven 9 h-17 h
@@ -69092,7 +69092,7 @@
 46.7889|-0.9959|COMMUNE ROCHETREJOUX|Rue de la Fabrique|intérieur|f||24 h sur 24
 46.4984|-1.7607|DGFIP LES SABLES D'OLONNE|155 rue Simone Veil|intérieur|t||
 46.5029|-1.7416||10 Avenue du Pas du Bois|intérieur|f|au mileir de la pièce à doite vers la salle de repos|lun-ven 9 h-18 h
-46.4841|-1.7560|Zoo Sables d'Olonne - Route du Tour de France - Boutique entrée du parc de mars à octobre sinon à l'infirmerie|2 Route du Tour de France|intérieur|t|Boutique entrée du parc de mars à octobre sinon à l'infirmerie - Févr/Mars 13h30|lun-dim 13 h 30-17 h
+49.3687|6.1623|GYMNASE JEAN PIERRE ADAMS|29a Avenue Saint Exupery|intérieur|f||
 43.9358|4.8719|BESSON CHAUSSURES AVIGNON MISTRAL 7|9 Cours Cdl Bertrand de Montfavet 84140 Avignon|intérieur|t|a l entrée du magasin|
 46.4943|-1.7303|VM LE CHÂTEAU D'OLONNE|15 Rue le corbusier|intérieur|t||
 46.4936|-1.7244|Colas France Etab Industriel Postes a Chaud - 14 rue Louis de Lagrange - entrée B sur la face ouest des bureaux|14 rue Louis de Lagrange|extérieur|t|entrée B sur la face ouest des bureaux - L au V 6h30/17h|lun-ven 6 h 30-17 h
@@ -69568,7 +69568,7 @@
 46.7534|-1.6237|MAIRIE D'AIZENAY - 117 route de Nantes - Salle de Sport Omega|117 route de Nantes|extérieur|t|façade entrée haut - 7j/7 24h/24|24 h sur 24
 46.7522|-1.6237|areams aizenay ime|4 rue albert camus|intérieur|f||24 h sur 24
 46.7396|-1.6085|MAIRIE D'AIZENAY - Avenue de Verdun - Mairie|Avenue de Verdun|extérieur|t|Mairie - 7j/7 24h/24|24 h sur 24
-46.4161|0.8448|CPA Lathus - Route de Lussac les Châteaux - Centre équestre|11 Route de Lussac les Châteaux|intérieur|t|Hall du club house - L au S 9h/18h|lun-sam 9 h-18 h
+49.3696|6.1611|GYMNASE DE LA PLAINE AS portugais|2d Impasse des Vignes|intérieur|f||
 46.7394|-1.6035|MAIRIE D'AIZENAY - 20 rue des Jardins - Salle Georges Hillairiteau|20 rue des Jardins|extérieur|t|Parc de la Sitelle - façade entrée - 7j/7 24h/24|24 h sur 24
 46.4235|0.8704|OGEC Institution Saint Martial - 4 rue d'Ypres - Salle d'attente direction collège|4 rue d’Ypres|intérieur|t|Salle d'attente direction collège - L Ma J V 8h/12h 13h/18h Me 8h/12h|lun-mar 8 h-12 h et 13 h-18 h ; mer 8 h-12 h ; jeu-ven 8 h-12 h et 13 h-18 h
 46.7429|-1.6103|MAIRIE D'AIZENAY - 2 route de Nantes - EHPAD Charles Marguerite|2 route de Nantes|intérieur|t|Hall d'entrée - 7j/7 24h/24|
@@ -70043,8 +70043,8 @@
 45.8101|1.2343||11 Rue du Buisson|intérieur|t||
 45.9536|0.9867|® AED3 (DSA)|1 rue de l’école|extérieur|t|Façade angle cuisine cantine / Arrêt bus scolaire|24 h sur 24
 45.8457|1.2567|ITEAM LIMOGES|5 rue de la Céramique|intérieur|t||lun-ven 9 h-12 h et 14 h-16 h
-45.8300|1.2525|Club des Arènes|26 rue des Arènes|intérieur|f||
-45.8282|1.2489|® AED3|1 Rue Paul Dérignac|intérieur|t|Lingerie|lun-dim 8 h-18 h
+46.9797|3.1262|Stade Jacquie Terreau|8 avenue Patrick Guillot|intérieur|t||lun-ven 9 h-18 h
+46.9809|3.1236|EFS NEVERS MDD_prélèvements-commun_15112806|Av Patrick Guillot|intérieur|t||
 46.4698|-1.0303|COMMUNE NALLIERS - SALLE DES FETES|16 Ven. Popelin|extérieur|t|Le DAE se situe dans l'allée parallèle qui n'a pas de nom, à côté de la salle de|24 h sur 24
 45.8748|1.2986|Creche Beaubreuil|6 Rue des Fuchsias 87280 Limoges|intérieur|f||lun-ven 8 h-18 h
 45.8731|1.3024|SEHV|6 Rue d’Anguernaud|intérieur|t||
@@ -70080,7 +70080,7 @@
 46.7683|-1.5016|Maison de Santé Pluridisciplinaire|3 Rue Marie Curie|extérieur|t|Fixé sur le mur côté droit, de la porte d'entrée principale|24 h sur 24
 46.7748|-1.5007|RESIDENCE YVES COUGNAUD|1 Rue auguste gendreau|intérieur|f||
 45.8410|1.2326|SUPER U LIMOGES CORGNAC|14 rue Georges Briquet|intérieur|t|GALERIE POSTE DE SECURITE ou MR RIVET|
-46.7741|-0.8454|Sebastien RENAUDET|35 Rue Charles Largeteau|intérieur|f||
+46.9858|3.1312|château des Loges|66 Rue de Marzy|intérieur|t||
 45.8496|1.2482|GS Descartes|83 Boulevard du Vigenal 87100 Limoges|extérieur|t||lun-ven 24 h sur 24
 45.8400|1.2539|U EXPRESS LIMOGES GARE DES CHARENTES|55 rue du Mas Loubier|intérieur|t|en face de la caisse 2 ou MR BOURDEAU|
 46.3461|1.1711|MAIRIE DE LUSSAC LES EGLISES|4 Avenue Francois de Bourdelles|intérieur|t|TEL : 0555682110|
@@ -70168,7 +70168,7 @@
 46.5355|-1.7586|CLUB CANIN|6 Rue Colette Besson|intérieur|f|DANS L'ENCEINTE DU SITE > EN EXTERIEUR > SOUS LE PREAU|
 46.5023|-1.7350|MAISON DES SPORTS|15 Impasse Suzanne Lenglen|extérieur|t|>>> PROCHE ENTREE SUR LA DROITE (24/24) -- >> ACCESSIBLE POUR LES POOLS ASSOCIAT|24 h sur 24
 46.4854|-1.7569|STADE DE LA RUDELIÈRE|6 Avenue Rhin et Danuble|intérieur|f|DANS L'ACCUEIL D'ENTREE SUR LA GAUCHE|
-46.4844|-1.7583|TENNIS CLUB SABLAIS / LA RUDELIERE|2 Rue Auguste Blandin|intérieur|t|EN EXTERIEUR A COTE DE L'ENTREE DU CLUB HOUSE (COTE TERRASSE)|
+46.9820|3.1278|CMA NEVERS|9 Rue Romain Baron|intérieur|f|Accueil ouvert de 08h30 à 12h00|
 47.9631|6.8375||3 Rue des Grands Meix|extérieur|t|Façade mairie|24 h sur 24
 46.5051|-1.7988|COMPLEXE FLEUR DE SEL- SAUNIERS|8 Impasse des Sauniers|extérieur|t|EN EXTERIEUR - AU NIVEAU DE LA RAMPE D'ACCES SUR LE COTE DROIT|24 h sur 24
 46.4979|-1.7842|COLLEGE PIERRE MAUGER|2 Rue du maréchal leclerc|intérieur|f||
@@ -70482,7 +70482,7 @@
 46.8207|0.5376|MDS|7 Allée Victor de Saint-Genis|intérieur|t||
 46.8205|0.5554|ALLIANZ|58 Avenue du Maréchal Foch|intérieur|t||
 48.1574|6.4591|EASY AUTO AVEC METRONOME|12 Rue du 11eme génie|intérieur|t|Gymnase|
-48.1433|6.4757|COMPLEXE SPORTIF SOBA|46 route d’Archette|intérieur|f||
+50.3794|3.0655|salle Theuriet|202 Avenue des Tilleuls 59500 Douai|intérieur|t||
 48.1599|6.4502|HALLE DES SPORTS - EPINAL|51 rue Remiremont Code Alarme 4431 a|intérieur|f||
 46.5653|0.6420|GYMNASE JEAN LATHUS|12 Avenue de la Vienne|intérieur|t|AU BOUT DU COULOIR A L'ENTREE DE LA SALLE PRINCIPALE|
 46.5662|0.6428|Collège Gérard Philipe||intérieur|t||
@@ -71295,7 +71295,7 @@
 47.7812|3.5062|Beneheart C1A Fully Automatic|215 allée des grands regains|extérieur|t|Mur local technique municipal|24 h sur 24
 47.7823|3.5048|Beneheart C1A|1 Rue de la Forge|extérieur|t|Place de la mairie. Mur de la bibliothèque.|24 h sur 24
 48.3405|3.0715|EASY AUTO AVEC METRONOME|5 Rue Saint Exupery|intérieur|t|Selon événements.|
-47.6293|6.8393||8 Rue zaporojie|intérieur|t|A l'entrée à droite|
+50.3804|3.0688|Centre Social Faubourg de Béthune|240 Rue de Charleville 59500 Douai|extérieur|t||24 h sur 24
 48.3403|3.0659|EASY AUTO AVEC METRONOME|20 1 place de l’hôtel de ville|intérieur|t|A l'accueil|
 48.3395|3.0660|PHARMACIE DU CENTRE|22 Grande rue|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
 48.3422|3.0708||48 Salle Jacques Millo|intérieur|t|Salle|
@@ -71832,7 +71832,7 @@
 48.7090|2.2779|Record Portes Automatiques - 6 rue l'Orme Saint Germain - ZAC - 1er étage - couloir apres les portes automatiques|6 rue l’Orme Saint Germain - ZAC|intérieur|t|1er étage - couloir apres les portes automatiques - L au V 8h/12h 13h/17h|lun-ven 8 h-12 h et 13 h-17 h
 48.7050|2.2817|Terideal Champlan - 14 rue Taillefer - accueil|14 rue Taillefer|intérieur|t|accueil - L au V 8h-12h/13h45-17h30|lun-ven 8 h-12 h et 13 h 45-17 h 30
 48.7049|2.2843|SOCIETE ROMUS|13 rue Taillefer Za les Pouards|intérieur|f||
-48.7094|2.3238|piscine communale|Piscine - 5 rue de l’europe|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
+50.3870|3.0726|Salle des sports Soulary|577 Rue Berthe Garnier 59500 Douai|intérieur|t||
 48.7100|2.3192|ETRIER CHIROQUOIS PONEY CLUB ASSOCIATION|38 rue de Launay|intérieur|f||
 48.7020|2.3183|POLICE MUNICIPALE|Police - 25 RUE PASTEUR|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
 48.7027|2.3198|RESIDENCE ARPAVIE LOUIS PASTEUR - CHILLY MAZARIN|7-9 avenue Mazarin|intérieur|f||
@@ -71999,8 +71999,8 @@
 48.6279|2.4191|AUTOMATIQUE|17 24 rue du marquis de raies|intérieur|t|A côté de la loge du gardien|
 48.6151|2.4163|EASY|41 Rue du Bon Puits|intérieur|f||24 h sur 24
 48.6311|2.4364||8 6 rue Promethee|intérieur|t|4eme étage à l'accueil|
-48.6342|2.4331|GROUPE SCOLAIRE SAVARY|205 rue Pierre et Marie Curie|intérieur|f|A l'entrée de la primaire côté école entre la maternelle et la primaire .|
-48.6390|2.4335|||intérieur|t||24 h sur 24
+50.3840|3.0792|RESIDENCE LE POLYGONE|600 rue du polygone|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
+50.6342|3.0880|MSSEC0000216 - EGLISE NOTRE DAME DE FIVES|6 place du Prieure|intérieur|f||
 48.6242|2.4304|APEC EVRY|6 cours Monseigneur Romero Heberge Par Chambre de Commerce|intérieur|f||
 48.6242|2.4311|CONSERVATOIRE XENAKIS - EVRY|7 9-11 cours Monseigneur Romero|intérieur|f||
 48.6230|2.4277||16 Cours Monseigneur Roméro|intérieur|t|CABINET DEENTAIRE|
@@ -72286,7 +72286,7 @@
 48.5641|2.2992||6 Chemin aux Ouailles|intérieur|t||
 48.5602|2.2964|Stade Norbert Batigne|36n Chemin de la Poste|extérieur|f||lun-dim 8 h 30-20 h
 48.7022|2.4663|ONLINE AUTOMATIQUE|9 Rue du General Pierre Lelong|intérieur|t||
-48.7320|2.2904|OVERFIT|3 Rue du Théatre|intérieur|f||
+50.6360|3.0892|MSSEC0000119 - ECOLE PRIMAIRE DESCARTES MONTESQUIEU|6 rue Louis Blanc|intérieur|t||
 48.7317|2.2903|Fitness Park Massy|7 Rue du Théatre|intérieur|t||lun-dim 6 h-23 h
 48.7069|2.4546|ONLINE AUTOMATIQUE|2 Rue des Bois|intérieur|t||
 48.7369|2.2475|U Golf Verrières-le-Buisson|Voie de la Vallée de la Bièvre|intérieur|t||lun-ven 9 h-17 h 30 ; sam-dim 8 h 30-17 h 30
@@ -72347,7 +72347,7 @@
 48.6338|2.4276|ECOLE ELEMENTAIRE DUMAS|205 Rue Bonaparte|intérieur|f|A l'entree dans le hall , A cote du bureau de la directrice.|
 48.6978|2.4512|ONLINE AUTOMATIQUE|43 Rue de la Justice|intérieur|f||
 48.6978|2.4512|ONLINE AUTOMATIQUE|43 Rue de la Justice|intérieur|t|Dans le club de tennis|
-48.6377|2.4360|CRECHE DES CHAMPS ELYSEE CROIX ROUGE|21 Allée Victor Hugo|intérieur|f||
+50.6285|3.0444|ECOLE THERESE D'AVILA - Collège|13 Rue des Frères Vaillant|intérieur|f||lun-ven 9 h-17 h
 48.6154|2.4380|GYMNASE SCHOELCHER||intérieur|f||
 48.6239|2.4284|POLICE MUNICIPALE||extérieur|f||
 48.6989|2.3333||11 6 12 rue Descartes|intérieur|f|Hall d'accueil|
@@ -73191,7 +73191,7 @@
 48.8279|2.2353||27 Cours de l’Ile Seguin|intérieur|f|Interieur|lun-ven 9 h-18 h
 48.8306|2.2508|ACBB|80 Rue du Point du Jour|intérieur|f||
 48.7806|2.3201|ANNEXE ADMINISTRATIVE BOURG LA REINE|5 rue de la Bievre|intérieur|f||
-48.7857|2.3212|ARTIS MECA AUTO|10b avenue Mirebeau|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
+50.6269|3.0474|AGENCE|5 rue d’Antin|intérieur|f||lun-ven 9 h-17 h
 48.7829|2.3149|CARREFOUR MARKET|50 Boulevard du Maréchal Joffre|intérieur|t||lun-sam 8 h 30-21 h ; dim 9 h-12 h 30
 48.7672|2.2792|/ PAVILLON DES ARTS|98 Rue Jean Longuet|intérieur|t||lun-ven 9 h-18 h
 48.7706|2.2807|/ CRECHE|35 Rue Jean Longuet|intérieur|t||lun-ven 9 h-18 h
@@ -73318,7 +73318,7 @@
 48.8141|2.1941|Micro crèche Les Petits Mousses|1 Rue de la Fontaine Henri IV|intérieur|t|Micro crèche au R+2 de la résidence|
 48.8152|2.1932|DIRECTION PROXIMITE SEINE OUEST|704 rue Roger Salengro 4e Etage Salle de Reunion|intérieur|f||
 48.8022|2.1877|Groupe Scolaire Anatole France - Les Iris|3 Avenue Saint-Paul|intérieur|t|Hall d'entrée maternelle Les Iris RDC|lun-mar 9 h-18 h ; jeu-ven 9 h-18 h
-48.8096|2.2652|MAIRIE DE CLAMART - 20 rue Perthuis - hall d'entrée|20 rue Perthuis|intérieur|t|hall d'entrée - L au V 6h30/18h30|lun-ven 6 h 30-18 h 30
+50.6372|3.0577||1 Rue de la Baignerie|intérieur|t|à droite de la porte d'entrée|lun-ven 9 h-18 h
 48.7778|2.2298|MAIRIE DE CLAMART - 10 route de la Garenne - Hall d'entrée|10 route de la Garenne|intérieur|t|Hall d'entrée - L au V 7h/17h30 + selon événements|lun-ven 7 h-17 h 30
 48.9185|2.2954|France Travail - Asnières sur Seine|61 avenue Gabriel Péri|intérieur|t|RDC accueil|
 48.7975|2.2687||18 28 rue de la redoute|intérieur|t|6eme étage|
@@ -73441,7 +73441,7 @@
 48.9009|2.3182|ECA ASSURANCES|14 92-98 boulevard Victor Hugo|intérieur|f||
 48.8378|2.2501|ISRP Paris Boulogne-Billancourt|25 Rue Gallieni|intérieur|t||
 48.9125|2.2311|HOTEL PARIS COLOMBES SAS|91 boulevard Charles de Gaulle|intérieur|f||
-48.9113|2.2330|SALLE DES SPORTS PIEDS POINGS L ESQUIVE - COLOMBES|75 a boulevard Charles de Gaulle|extérieur|t||24 h sur 24
+50.6376|3.0567|MSSEC0000139 - MATERNELLE GUTENBERG|8 rue de la Baignerie|intérieur|t||
 48.9246|2.2507|MJC|1 96-98 rue Saint Denis Direction de la Culture 201|intérieur|f||
 48.8284|2.2395|ALTELIOS TECHNOLOGY|758 Rue Yves Kermen|intérieur|t||
 48.8335|2.2291|Basic-Fit Boulogne Billancourt 73/77 rue des Sèvres 4261|73/77 rue de Sèvres|intérieur|f||
@@ -73588,7 +73588,7 @@
 48.9027|2.2613|SMART PARC|11 avenue Dubonnet|intérieur|f||
 48.7911|2.2854||22 rue jean Jaurès|intérieur|t|A côté de l'accueil|
 48.8169|2.1959|Basic-Fit Chaville Roger Salengro 4347|403 avenue Roger Salengro|intérieur|f||
-48.8111|2.2649|MAIRIE DE CLAMART - 52 rue Condorcet - Couloir d'accès à la salle de sport|52 rue Condorcet|intérieur|t|Couloir d'accès à la salle de sport - Selon événements, pas d’horaires fixes|
+50.6443|3.0600||13 30 rue des archives|intérieur|t|A L'ENTREE COTE RUE DES HALLES|
 48.8910|2.2454||33 place des corolles|intérieur|t|Face bureau 136 et 137 étage 1|
 48.7911|2.2854||22 23 avenue lombart|intérieur|t|Hall d'entrée|
 48.7827|2.2398|MAIRIE DE CLAMART - 4 Allée du Nivernais - coté grande place|4 Allée du Nivernais|extérieur|t|coté grande place - 7j/7 24h/24|24 h sur 24
@@ -75313,7 +75313,7 @@
 48.8598|2.4453||34 Rue Gaston Lauriau|intérieur|t||
 48.9056|2.5516|B&B HOTEL CLICHY|6 Boulevard Emile Zola|intérieur|f||
 48.8592|2.4471|EST Ensemble Habitat - 51 rue Gaston Lauriau - Petit Cosmos|51 rue Gaston Lauriau|intérieur|f|1 étage gauche au fond du couloir - L au V 9h/17h|lun-ven 9 h-17 h
-48.8653|2.4796|EST Ensemble Habitat - 24 place le Morillon - EST|24 place le Morillon|intérieur|t|Accueil - L au V 9h/10h 14h/17h|lun-ven 9 h-10 h et 14 h-17 h
+50.6443|3.0604|MSSEC0000185 - HALLE AUX SUCRES|9 rue de la Halle|intérieur|t||
 48.8605|2.4381||8 Rue Mériel|intérieur|t||
 48.8739|2.4580|MALPELI NORD CONSTRUCTIONS|85 Rue Emile Beaufils|intérieur|t|En entrant dans le hall, à droite, près de la porte d'entrée.|lun-ven 8 h-12 h et 13 h 30-18 h
 48.9281|2.3818|Piscine Béatrice Hess|52 Avenue du Général Leclerc|intérieur|f|Bassin|
@@ -75523,7 +75523,7 @@
 48.8873|2.4515||2 Rue Jules Auffret|intérieur|t||
 48.8905|2.4533|Médiathèque-Roger-Gouhier-Noisy|3 Rue Jean Jaurès|intérieur|t||mar 15 h 30-18 h ; mer 14 h-18 h ; jeu-ven 15 h 30-18 h ; sam 14 h-18 h
 48.8927|2.4497||13 20 rue Léo lagrange|intérieur|t||
-48.8627|2.4792|OGEC Henri Matisse - 88 bis rue Jules Guesde - OGEC Henri Matisse|88 bis rue Jules Guesde|intérieur|t|Accueil de l'Etablissement - L au V 7h/19h selon évènements hors vacances scolai|
+50.6224|3.0638|MSSEC0000360 - SALLE DE SPORTS MARYVONNE DUPUREUR|2 rue de Wazemmes|intérieur|t||
 48.8928|2.4549||1 Rue Henri Barbusse|intérieur|t||
 48.8911|2.4582||52 Rue Henri Barbusse|intérieur|t||
 48.8940|2.4489||61 Avenue de Bobigny|intérieur|t||
@@ -75717,7 +75717,7 @@
 48.8836|2.4358|College Pierre Andre Houel - 17 rue de l'Abbe Houel - Couloir administratif|17 rue de l’Abbe Houel|intérieur|t|Couloir administratif - L Ma J V 6h30/18h Me 7h15/12h|lun-mar 6 h 30-18 h ; mer 7 h 15-12 h ; jeu-ven 6 h 30-18 h
 48.8829|2.4339|Conservatoire-Nina-Simone-Romainville|79 Avenue du Président Wilson|intérieur|t||
 48.8839|2.4407|Cinéma-Trianon|2 Place Carnot|intérieur|t||lun-jeu 13 h 30-23 h 30 ; ven-sam 11 h 30-23 h 30 ; dim 10 h 30-23 h 30
-48.9500|2.3612||30 17 rue Francois Mitterrand|intérieur|t|Accueil|
+50.7023|3.1884|ROUBAIX ECHO ET INNOV ENFANCE 9055|62b Rue d’Oran|intérieur|t||
 48.8852|2.4274|GYMNASE JEAN JAURES-LES LILAS|4 boulevard Jean Jaures|intérieur|f||
 48.8910|2.4387|Institut de Réadaptation de Romainville|126 Rue Paul de Kock|intérieur|t||24 h sur 24
 48.8849|2.4270|PARC MUNICIPAL SPORTS- STADE LES LILAS|6 boulevard Jean Jaures|intérieur|f||
@@ -75754,7 +75754,7 @@
 48.9375|2.3600||6 Place du Caquet|intérieur|f||
 48.8904|2.4155|Groupe scolaire Langevin Auray|30 rue Charles Auray|intérieur|f|au 30 Rue Charles Auray|
 48.9300|2.3572||1 Place de la Porte de Paris|intérieur|t|A COTE DE LA RECETTE|
-48.9669|2.3641|GM SERVICES AUTO|53 bd Jean Mermoz|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
+50.6968|3.1953|ROUBAIX SALLE DE SPORTS ENTREPONT 351|50 Rue d’Alger|intérieur|t||
 48.9131|2.3650|GIE RESSOURCE COMMUNE|36 avenue Amilcar Cabrale Immeuble Woodwork|intérieur|f||
 48.9266|2.3670|Supermarché G20|61 rue Danielle Casanova|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
 48.9450|2.3767|ENVOLUDIA - IME Les Hortillons|36 Chemin de Saint Leger|intérieur|t||
@@ -75841,7 +75841,7 @@
 48.9041|2.3312||93 Avenue Gabriel Péri 93400 Saint-Ouen-sur-Seine|intérieur|t||
 48.9048|2.3270||18 Rue Palouzié|intérieur|t|Entrée Bureau|lun-ven 9 h-18 h
 48.8935|2.4139|SELECTA PANTIN|153 Avenue Jean Lolive|intérieur|t||
-48.9357|2.5133|CRECHE DES COLOMBES|2 allée Toulouse Lautrec|intérieur|f||
+50.6961|3.1988|ROUBAIX SALLE SPORT BREISTOFF 154|390 Rue d’Avelghem|intérieur|t||
 48.9403|2.5318|CITE DES SPORTS GASTON BUSSIERE: LOGE GARDIEN|34 rue Gabriel Péri|intérieur|f||
 48.9428|2.5853||7/9 Place Albert Thomas|intérieur|t||
 48.9394|2.5309|SALLE DES FETES|9 rue Gabriel Péri|intérieur|f||
@@ -75897,7 +75897,7 @@
 48.9501|2.5666|EASY SEMI AUTOMATIQUE|7 bis cours de la Republique|intérieur|t|À l'infirmerie|
 48.9511|2.5630|AUTOMATIQUE|20 17 chemin du Loup|intérieur|t|A COTE DU BUREAU GARDIEN|
 48.8798|2.4330|Cité Maraichère|6 rue albert giry|intérieur|t||
-48.9653|2.5618|BECIA|25 avenue Marcel Paul|intérieur|f||
+50.7382|3.1377|SPEED PARK TOURCOING|343 rue des Roncq|intérieur|f||
 48.8872|2.4420|Complexe sportif Baldit ancien batiment|55 av stalingrad|intérieur|t||
 48.8862|2.4395|complexe sportif alice milliat|39 allée bellevue|intérieur|t||
 48.8861|2.4971||64 75/79 avenue des limites|intérieur|f|À l'entrée|
@@ -75930,7 +75930,7 @@
 48.8773|2.5161||4 21 rue des trois frères|intérieur|f|Dans le pr?au|
 48.9585|2.5385|ONLINE AUTOMATIQUE|35 Rue du Tisserand|intérieur|f||
 48.9582|2.5394|ONLINE AUTOMATIQUE|1 Rue du Bourrelier|intérieur|t|École Élémentaire 2 a l'entrée vers le bureau du directeur|
-48.9498|2.5513|ONLINE AUTOMATIQUE|5 Rue Eugène Delacroix|intérieur|f||
+50.7389|3.1411|RESIDENCE LA ROSERAIE|315 Rue Racine|intérieur|t|DANS LE HALL D'ACCUEIL|
 48.9511|2.5617|ONLINE AUTOMATIQUE|24 Avenue Massenet|intérieur|f||
 48.9610|2.5507|ONLINE AUTOMATIQUE|3 Avenue Jean Fourgeaud|intérieur|f||
 48.8893|2.5120|Gare de LE RAINCY VILLEMOMBLE MONTFERMEIL|99999 Place de la gare|intérieur|t|Dans la SPP à droite, à côté des Machine de ventes|24 h sur 24
@@ -75943,7 +75943,7 @@
 48.9624|2.3429||4 Place Jean-Baptiste Clément|intérieur|f||24 h sur 24
 48.9130|2.3653|SCI Relerwane - 36 avenue Amilcar Cabral - Hall Accueil|36 avenue Amilcar Cabral|intérieur|f|Hall Accueil - 7j/7 24h/24|24 h sur 24
 48.9620|2.3417||25 Rue Henri Barbusse|intérieur|f||24 h sur 24
-48.9503|2.5515|AUTOMATIQUE|2 Avenue des Blés|intérieur|t|loge gardien|
+49.3830|2.7818|Manpower- Bellum|113 Rue Jean Monnet|intérieur|t||
 48.9372|2.3737|ADEF La Maison du Pommier Pourpre - 2 avenue Romain Rolland - A l'entrée|2 avenue Romain Rolland|intérieur|t|A l'entrée - 7j/7 24h/24 Interphone façade établissement|24 h sur 24
 48.9643|2.3471||27 Avenue Jean Jaurès|intérieur|t||24 h sur 24
 48.9666|2.3446||105 Rue Maurice Grandcoing|intérieur|t||24 h sur 24
@@ -76256,7 +76256,7 @@
 48.8201|2.4188|Mairie de Charenton-le-Pont - 24 rue Gabriel Péri - Ecole maternelle 4 Vents|24 rue Gabriel Péri|intérieur|t|Hall d’entrée droite - L au V 7h30-18h30|lun-ven 7 h 30-18 h 30
 48.7698|2.4070||42 15 rue Jean Francois marmontel|intérieur|t|Acceuil|
 48.7698|2.4070||42 30 avenue de lugo|intérieur|t|Hall d'entrée|
-48.7975|2.4491||2 Rue Antoine Etex|intérieur|t|Au 6ème étage dans le hall des bureaux|
+49.3816|2.7799|CONCENTRIX COMPIEGNE|98 impasse Terres au Pre des Iles|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
 48.8187|2.4100|RETAIL RENAULT GROUP CHARENTON|32 Quai des Carrieres|intérieur|t|ouvert de 7h30 à 19h|
 48.8220|2.4099|Mairie de Charenton-le-Pont - 39 rue des Bordeaux - Crèche des Bordeaux|39 rue des Bordeaux|intérieur|t|Hall d’entrée - L au V 7h30-18h30|lun-ven 7 h 30-18 h 30
 48.8240|2.4132|Mairie de Charenton-le-Pont - 4 bis Avenue Anatole France - Gymnase Nelson Paillou|4 bis Avenue Anatole France|intérieur|f|1er étage devant loge gardien - L au S 7h/23h D 7h/20h|lun-sam 7 h-23 h ; dim 7 h-20 h
@@ -76357,7 +76357,7 @@
 48.7598|2.4214|Mairie de choisy le roi-Centre de loisirs Les Gondoles|118 Avenue de Villeneuve Saint-Georges|intérieur|f||mer 9 h-18 h
 48.7711|2.4028|Mairie de choisy le roi-Conservatoire La Tannerie|44 Rue du Docteur Roux|intérieur|f||lun 13 h-18 h ; mar-ven 9 h-12 h et 13 h-18 h
 48.7653|2.4224|Mairie de choisy le roi-Maternelle Danielle Casanova|49 Rue de la Paix|intérieur|f||lun-ven 7 h-19 h
-48.7982|2.4463|CENTRE SPORTIF MARIE THERESE EYQUEM|12 rue Thomas Edison|intérieur|f||
+49.2850|2.4905||1 Rue du Général de Gaulle 60870 Villers-Saint-Paul|intérieur|t||
 48.8477|2.4717||7 Rue Gérard Philipe|intérieur|t|A l accueil billetterie.|
 48.7993|2.3320|GRAND ORLY SEINE BIEVRE - 19 avenue Cousin de Méricourt - Conservatoire de Cachan|19 avenue Cousin de Méricourt|intérieur|t|Hall d'entrée - L au V 9h30/13h 14h/22h S 9h30/12h30 14h30/17h|
 48.7926|2.4667|SALLE POLYVALENTE RENE RENAUD|7 ter rue des Ecoles|intérieur|f||
@@ -76508,7 +76508,7 @@
 48.8140|2.3453|COLLEGE ROSA PARKS|22 rue d Arcueil|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
 48.8105|2.3439|CORUM|80 Avenue Raspail|intérieur|f||
 48.8079|2.3502|Mairie Le Kremlin Bicetre - 5 /13 rue M. Sembat - CTM|5 /13 rue M. Sembat|intérieur|t|Couloir entrée - L au V 10h/18h|lun-ven 10 h-18 h
-48.7750|2.3553||25 Rue Paul Hochart|intérieur|f|A COTE DU GUICHET|
+48.7417|-0.5879|Mairie de Flers - Rue du Hariel - Dojo du Hariel|15 Rue du Hariel|intérieur|f|Entrée - selon évènements|
 48.8170|2.3335|EAU DE PARIS - 152 avenue Paul Vaillant Couturier - Site Wallace|152 avenue Paul Vaillant Couturier|intérieur|t|1er étage - atelier - L au V 9h/12h 13h30/16h|lun-ven 9 h-12 h et 13 h 30-16 h
 48.7645|2.4058|France Travail - Choisy-le-Roi|16 Avenue Jean Jaurès|intérieur|t|bureau responsable accueil|
 48.7817|2.3427|||intérieur|t||24 h sur 24
@@ -76530,8 +76530,8 @@
 48.7843|2.3450|AUTOMATIQUE|85 81-97 Avenue Charles de Gaulle|intérieur|t|Entrée de carrefour|
 48.7871|2.3430|Premys - 110 avenue Gabriel Peri - accroché sur le mur de l'escalier en entrant sur la gauche|110 avenue Gabriel Peri|intérieur|f|accroché sur le mur de l'escalier en entrant sur la gauche - L au V 8h/12h 14h/1|lun-ven 8 h-12 h et 14 h-17 h
 48.8170|2.3725|Salle municipale des Longs Sillons|21 Rue Barbès|intérieur|f||
-48.8097|2.3853|Piscine ROBESPIERRE|7ter Rue Robespierre|intérieur|f||
-48.8099|2.3854|DOJO ROBESPIERRE|7 Rue Robespierre|intérieur|f||
+48.7442|-0.5810|O FAROL|115 rue Schnetz|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
+50.3018|2.7356|AST 59/62 ARRAS - Rue de la Symphorine|6 Rue de la Symphorine|intérieur|f||lun-ven 9 h-17 h
 48.8101|2.3894|Grp Sco J.CURIE GYMNASE|26 Rue Raspail|intérieur|f||
 48.8100|2.3892|Garage Municipal|26 Rue Raspail|intérieur|f||
 48.8084|2.3863|Gymnase Delaune|16 Rue Robespierre|intérieur|f||
@@ -77354,7 +77354,7 @@
 48.9205|2.2137|FREE BEZONS|9 rue Louis Rameau|intérieur|f||
 48.9198|2.2136|Cyclonova - 9 rue Louis Rameau - boutique de vélo|9 rue Louis Rameau|intérieur|t|boutique de vélo - L au S 14h-18h|lun-sam 14 h-18 h
 48.9200|2.2113|Cyclonova - 9 rue Louis Rameau - Dans une valise noir dans la maison du vélo mobile île de france|9 rue Louis Rameau|intérieur|t|Dans une valise noir dans la maison du vélo mobile île de france - L au S 14h - |lun-sam 14 h-18 h
-49.0488|2.0181||11 24 rue du Terroir|intérieur|t|Au premier étage à côté salle des professeurs|
+50.3008|2.7345|ARRAS - Dojo|108 Avenue Winston Churchill|intérieur|f||lun-ven 9 h-17 h
 48.9287|2.2292|Siège RDC Accueil|203 Rue Michel Carré|intérieur|t|A l'entrée du bâtiment Accueil AB-Habitat RDC|
 48.9287|2.2292|Siège 5ème étage|203 Rue Michel Carré|intérieur|f|Situé au 5 ème étage du bâtiment accès avec badge|
 49.0775|2.0326|DUBRAY CAROLE|11 rue Ferdinand Jacob|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
@@ -77472,7 +77472,7 @@
 49.0257|2.3400|MAIF DOMONT|6 avenue du Lycee|intérieur|f||
 49.0337|2.3370|Gare de DOMONT|99999 Place de la gare|intérieur|t|hall BV coté droit à coté du selecta|24 h sur 24
 49.0303|2.3384|VAL DE FRANCE|5 Rue Robert Desnos|intérieur|t||24 h sur 24
-48.9274|2.2267|STO|224 rue michel carre|intérieur|f||
+50.4526|2.7191|BULLY-LES-MINES - Complexe Sportif BECQ|2 Rue Anatole France 62160 Bully-les-Mines|intérieur|f||lun-ven 9 h-17 h
 48.9897|2.2830|GYMNASE BOIS JACQUES|Rue du Bois Jacques|intérieur|f|LE NUMERO DE L'AGENT D'ASTREINTE EST NOTE SUR LA PORTE|
 48.9911|2.2793|HDV-Mairie|1 Rue d’Enghien|intérieur|t|DAE à l'accueil de la mairie derrière le guichet, bien visible|
 48.9248|2.2178|AVENIR CONSEILS FORMATIONS|40 Rue de Pontoise|intérieur|t||
@@ -77615,7 +77615,7 @@
 49.0225|2.3230|CIMETIERE|3 Route de Montmorency|intérieur|t||
 49.0315|2.3366|Marché de Domont|43 Avenue Jean Jaurès|intérieur|t||
 49.0318|2.3374|COMMUNE DE DOMONT - MEDIATHEQUE|66 Avenue Jean Jaurès|intérieur|t||
-49.0034|2.2756|GS FLAMMARION|7 Rue Flammarion|intérieur|f|DAE DANS LE HALL A COTE DU BUREAU DIRECTION|
+50.4529|2.7191|BULLY-LES-MINES - Complexe Sportif BECQ 2|2 Rue Anatole France 62160 Bully-les-Mines|intérieur|f||lun-ven 9 h-17 h
 48.9961|2.2837|GS JJ ROUSSEAU|29 Route de Margency|intérieur|f|LE DIRECTEUR DE L'ECOLE CONNAIT L'EMPLACEMENT DU DAE|
 48.9949|2.2898|GYMNASE NELSON PAILLOU|11 Rue Andre de Chenier|intérieur|f||
 48.9859|2.2561||60 rue de Stalingrad|intérieur|t|A l'entrée|
@@ -77857,7 +77857,7 @@
 49.0430|2.5091|COMMUNE : LOUVRES-ESPACE CULTUREL BERNARD DAGUE|Rue du 8 mai 194r|intérieur|f||lun-ven 8 h-18 h
 49.0497|2.5125|COMMUNE : LOUVRES-MJC LA LUCARNE|161 rue de parus|intérieur|f||lun-ven 8 h-18 h
 49.0491|2.5108|COMMUNE : LOUVRES-SALLE IRIS ET VIOLETTA|161 rue de Paris|intérieur|f||
-49.0019|2.4250|COMPLEXE SPORTIF MARCEL CERDAN|57 Square des Sports|intérieur|f||
+50.9462|1.8805|Mairie de Calais - 19 avenue Saint Exupéry - Entrée côté buvette|19 avenue Saint Exupéry|intérieur|t|Entrée côté buvette - L au D 13h30/19h|
 48.9869|2.4402|COMPLEXE SPORTIF COGNEVAUT GONESSE|18 rue claret|intérieur|t|dans le batiment administratif de la direction des sportds, algeco sur la gauche|
 49.1060|2.4149|VEOLIA TERRITOIRE NORD PARISIEN|59 rue Paul Lorillon|intérieur|f||
 49.1513|1.7815|GYMNASE JEAN ZAY- MAGNY EN VEXIN|16 rue Moliere|intérieur|f||
@@ -77918,8 +77918,8 @@
 48.9943|2.1951||88 Boulevard Victor Bordier|intérieur|f||
 49.1124|2.2159|MUSEE LOUIS SENLECQ|31 Grande Rue|intérieur|f|à l'entrée murs droit|
 48.9916|2.1990||39 Boulevard Victor Bordier|intérieur|f||
-49.0021|2.3248|/ TRIBUNE MANDELA||intérieur|f||
-49.0032|2.3247|/ GYMNASE COSOM MANDELA|10 Rue de la Croix Vigneron|intérieur|f||
+50.9459|1.8815|Mairie de Calais - 4 avenue Saint Exupéry - Bureau d'accueil du concierge|4 avenue Saint Exupéry|intérieur|t|Bureau d'accueil du concierge - Lundi au dimanche : 8h30-18h30 du 1er Avril au 1|
+50.9443|1.8621|Mairie de Calais - 8 rue de l'Espérance - Resto du Cœur|8 rue de l’Espérance|intérieur|f|Couloir entree - L au V 9h/11h|lun-ven 9 h-11 h
 49.1134|2.2204|ESPACE MAGALLON|5 Rue Bergeret|intérieur|f||
 48.9945|2.2027|COLLEGE LOUIS ARAGON|1 place Eugene Delacroix|intérieur|f||
 49.0021|2.3215|/ MAISON DES MEDECINS|1 Rue Jean Mermoz|intérieur|f||
@@ -77933,8 +77933,8 @@
 49.0211|2.2917|Mutuelle La Mayotte - 165 rue de Paris - Dispositif Commun dans le Bureau Administratif|165 rue de Paris|intérieur|t|Dispositif Commun dans le Bureau Administratif - L au V 8h/18h|lun-ven 8 h-18 h
 49.0211|2.2917|Mutuelle La Mayotte - 165 rue de Paris - Siège de l'accueil|165 rue de Paris|intérieur|f|Siège de l'accueil - L au V 8h30-17h30|lun-ven 8 h 30-17 h 30
 49.0221|2.2919|Mutuelle La Mayotte - 165 rue de Paris - Bat URAT|165 rue de Paris|intérieur|f|Bat URAT - L au V 9h-17h30|lun-ven 9 h-17 h 30
-48.9638|2.3389|Gymnase Utrillo|14 Rue Jules Ferry|intérieur|t|Dans le couloir pres de la loge des gardiens|
-48.9647|2.3405||17 Avenue Victor Hugo|intérieur|t|dans l'infirmerie au RDC, à gauche de la fenêtre|24 h sur 24
+50.6969|1.5895|OUTREAU - CHAMBRE FUNERAIRE|2 Berquin|extérieur|t||24 h sur 24
+45.7948|3.1172|Easy SERIS SECURITY Clermont|59 boulevard Léon Jouhaux|intérieur|f|Infirmerie|
 48.9706|2.3472|Gymnase Grimaud|24 Rue de Villetaneuse|intérieur|t|Dans le couloir près de l'entrée principale du gymnase|
 48.9713|2.3447|Tennis couvert, Stade Charles Grimaud|21 Rue Pelletier|intérieur|f|Dans le club house du Tennis club derrière le bar, accroché au mur|
 48.9749|2.3446|Ecole ND de La providence - 10 rue du Château - Ecole ND de La providence|10 rue du Château|intérieur|t|Accueil - L Ma J V 8h15/18h|lun-mar 8 h 15-18 h ; jeu-ven 8 h 15-18 h
@@ -78165,13 +78165,13 @@
 49.0007|2.3576|ECOLE JULES FERRY|14 bis RUE DES ECOLES|intérieur|t||
 49.0192|2.2490||4 Chemin des Avollees|intérieur|f|1er étage - derrière le bar dans le hall|lun-dim 9 h-18 h
 49.0228|2.2516||138 Rue du Château|intérieur|f|Dans le hall à gauche de la porte à gauche du bar|lun-ven 9 h-18 h
-49.0401|2.1220||3 14 rue Puccini|intérieur|t|A l'entrée|
+45.8801|3.1114|LYCEE PIERRE JOEL BONTE RIOM|2 Avenue Averroes|intérieur|f|Acceuil|
 49.0114|2.2372||21 Avenue des Diablots|intérieur|f|Dans l’infirmerie / psychologue|
 49.0101|2.2430||55 Rue Jacques Prévert|intérieur|f|Dans le hall d'entrée à gauche|
 49.1068|2.3438|IME LA CLE|9 Placette du 8 Mai 1945,|intérieur|t||24 h sur 24
 49.1041|2.3356|LE VERGER|5 Allee de la Fontaine au Roy|intérieur|t||24 h sur 24
 49.0333|2.1174|HORIZON ST-OUEN L'AUMONE|15 rue Louis Delage Concessionnaire Bmw|intérieur|f||
-49.0398|2.1243||Rue Claude Chappe|intérieur|t|Hall d'entrée|lun-ven 8 h-18 h
+42.6865|2.8760|DYNAMIC STUDIO|26 rue Mathieu de Dombasle|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
 49.0415|2.1098||07 rue Lenotre|intérieur|t|AU fond du gymnase|
 49.0401|2.1114||20bis 22 rue des beaux vents|intérieur|t|A l'accueil|24 h sur 24
 49.0494|2.1073||5 33 rue du mail|intérieur|t|A l'entrée|
@@ -78239,7 +78239,7 @@
 48.9817|2.3872||32 34 bis avenue du Maréchal Koenig|intérieur|t|A côté des bureaux administratifs|
 49.0000|2.3849||70 Rue Victor Hugo|intérieur|f||
 48.9844|2.2994||33 32 bis avenue du général de Gaulle|intérieur|t|A côté de l'acceuil|
-48.9794|2.3777|COMMUNE : SARCELLES-CENTRE ADMINISTRATIF (3)|4 Place de Navarre|intérieur|t||lun-ven 8 h-18 h
+42.6882|2.8758|FITNESS PARK|1085 avenue Julien Panchot|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
 48.9769|2.3751|Sessad Roger Hermet - 5 Avenue du 8 Mai 1945|5 Avenue du 8 Mai 1945|intérieur|f|Couloir entrée au bout à gauche - L Ma J 08h00/17h00 Me 08h00/16h30 V 08h/15h30 |lun-mar 8 h-17 h ; mer 8 h-16 h 30 ; jeu 8 h-17 h ; ven 8 h-15 h 30
 48.9770|2.3767|MEDIANA Heart On ENTIEREMENT AUTOMATIQUE|12 Avenue Auguste Perret|intérieur|t||
 48.9905|2.2927||30 28 avenue de Paris|intérieur|t|Entr?e ? droite|
@@ -78600,12 +78600,12 @@
 -20.9920|55.3297|Pharmacie Des Jacarandas - X25A880063|28 Rue R Garros (st Paul)|intérieur|t||lun-ven 9 h-18 h
 -21.2869|55.4064|DGFIP8_SIP de Saint-Louis|32 Rue Lambert|intérieur|t|Bureau principal|
 -20.9888|55.3287|Office De L'Eau De La Reunion - AF3-25008260|27 Impasse Henri Guillaumet|intérieur|f||lun-ven 9 h-18 h
--20.9997|55.2821|COLLEGE ANTOINE SOUBOU - X24A788178||intérieur|t||lun-ven 9 h-18 h
--21.0007|55.2787|SEDRE OUEST - AF3-23006472|183 Rue Marius et Ary Leblond|intérieur|f||lun-ven 9 h-18 h
+47.7978|7.3283|Salle de sports Gounod|4 rue Charles Gounod|intérieur|t|Sous-sol en salle d'infirmerie|
+47.7978|7.3283|Plaine de foot|4 rue Charles Gounod|intérieur|t|dans la salle Gounod, au sous-sol en salle d'infirmerie|
 -20.9959|55.2853|Aksio|293 Chaussee Royale|intérieur|f||lun-ven 9 h-18 h
 -20.9873|55.2920|BUT SAINT PAUL MAG|2 Rue du Kovil|intérieur|t||lun-sam 9 h-18 h 30
--20.9839|55.3219|M. & Mme CAPREDON - X20B258339|1bis Rue des Cedrats|intérieur|f||lun-ven 9 h-18 h
--20.9808|55.3279|BTP OI Atelier IAP - X26C004019||intérieur|t||lun-ven 9 h-18 h
+45.7494|4.9051|BRON-GYMNASE ANDRE BOULLOCHE|26 Gymnase Andre Boulloche|intérieur|t||
+45.7497|4.9068|EASY LIFE AUTOMATIQUE|286 282 toute de Genas|intérieur|t|Entre administration 1er étage|
 -20.9786|55.3162|BTB - Chantier Le Coutil St Paul - X25A880011|363 Route de Savannah|intérieur|f||lun-ven 9 h-18 h
 -20.9800|55.3175|Cabinet AGCR - ST PAUL - X23C594023||intérieur|f||lun-ven 9 h-18 h
 -21.0343|55.2687|PHARMACIE DE LA RENAISSANCE - X20A244425|92 Rue Raphael Barquisseau|intérieur|f||lun-ven 9 h-18 h
@@ -78705,3 +78705,168 @@
 -12.7949|45.2759|MAYOTTE LA PREMIERE - AGENCE - AF3-61074510||intérieur|t||lun-ven 9 h-18 h
 -12.8059|45.2823|EDEIS DAE SSLIA|7 Ruelle de L’ancien Aérogare|intérieur|f||
 -12.7863|45.1376|KARARAOUKI|Rue de la retenue collinaire, Combani|intérieur|f||
+45.7809|4.8377|SALLE DE JUDO|8 Rue Ruplinger|intérieur|t||
+45.7374|4.9849|COIRO CALADE|142 rue Charles Seve|intérieur|f||
+45.7374|4.9849|MAIF ST PAUL|52 Chaussee Royal|intérieur|f||
+47.9579|0.2236|Billetterie Stade Marie Marvingt||intérieur|f||
+47.9566|0.2292|DECATHLON RUAUDIN|126 Chemin du Pavillon|intérieur|t|DAE disponible du lundi au samedi de 09h à 19h30|
+47.9917|0.1972|Mairie du Mans - 2 rue du Miroir - Gymnase Jean Rondeau|2 rue du Miroir|intérieur|f|Dans le Hall d'Entrée principale - 7j/7 selon évènements horaires variables|
+47.9897|0.1958|EHPAD Les Maraichers|66 Rue des Maraîchers|intérieur|t|A droite en entrant, ouverture automatique en journée. De nuit appeler pour ouve|24 h sur 24
+48.0179|0.1792|Mairie du Mans - 9 rue de Nice - Gymnase de l'Epine|9 rue de Nice|intérieur|f|A côté du registre de sécurité dans l'entrée - Horaires variables selon évènemen|
+45.4993|6.0456|CC Coeur de Savoie - rue Ailloud - Hall de gym|814 rue Ailloud|intérieur|t|salle de gymnastique - L au S selon évènements|
+48.8622|2.3561|Gymnase Michel Le Comte - HALL D'ENTREE|14 rue Michel Le Comte|intérieur|t|HALL D'ENTREE|
+48.8493|2.3365|C016704 - AGENCE NATIONALE RENOVATION URBAINE|28 rue de Vaugirard|intérieur|t|Juste à côté de la porte où peuvent accéder les internes/responsables des moyens|
+48.8492|2.3371|Espace Animation Blancs Manteaux|48 rue vieille du temple|intérieur|t||
+48.8720|2.3724|GYMNASE BUISSON SAINT LOUIS|2 rue du Buisson Saint Louis|intérieur|t||
+48.8715|2.3714|Emmaus Paris - 36 rue Jacques Louvel Tessier - CHU Louvel Tessier|36 rue Jacques Louvel Tessier|intérieur|t|Entre à gauche après la porte vitrée - 24/24h 7j/7|24 h sur 24
+48.8832|2.3638|Piscine Château Landon - Bord du bassin|31 rue Château Landon|intérieur|t|Bord du bassin|
+48.8832|2.3639|Centre d'animation Landon - Hall d'entrée|31 rue du Château Landon|intérieur|t|Hall d'entrée|
+48.8399|2.3799|LOU CANTOU|118 rue de Bercy|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
+48.8396|2.3808||110p2 Gare de Lyon RER sa244|intérieur|t|HALL RER A SA244|
+48.8414|2.4121|Centre Maurice Ravel atelier|6 avenue Maurice Ravel|intérieur|t||
+48.8420|2.4120|Maurice Ravel Refectoire|6 avenue Maurice Ravel|intérieur|t||
+48.8420|2.3730|OPCI UIR 2056|44 42/50 quai de la Rapee Immeuble Central Seine|intérieur|f||
+48.8422|2.3728|FEDERATION AGIRC|46a 42-50 QUAI DE LA RAPEE|intérieur|f||
+48.8259|2.3762|Gymnase Marcel Cerdan - Hall d' entrée|5 bis rue Eugène Oudiné|intérieur|t|Hall d' entrée|
+48.8253|2.3752|LYCEE GALILEE|28 Rue de Patay|intérieur|f||
+48.8286|2.3447|Centre animation Daviel - en face de l'accueil|24 rue Daviel|intérieur|t|en face de l'accueil|
+48.8288|2.3447|Theatre 13 Jardin|103 a Boulevard Auguste Blanqui|intérieur|t|Hall du Theatre 13 Jardin - Cote bar|
+48.8284|2.3251|Gymnase Alésia|99 rue d’Alésia|intérieur|t||
+48.8281|2.3259|COLLEGE ALPHONSE DAUDET|93 Rue d’Alésia|intérieur|t||
+48.8253|2.3100|Gymnase Didot - Couloir entrée gymnase|18 Avenue Marc Sangnier|intérieur|t|Couloir entrée gymnase|
+48.8253|2.3099|Centre animation Marc Sangnier|20 rue Marc Sangnier|intérieur|t||
+48.8318|2.3098|Centre d'animation Angèle Parra (ex Vercingetorix)|181-183 rue Vercingetorix|intérieur|t||
+48.8310|2.3089||199 185 rue Raymond Losserand|intérieur|t|À l'accueil|
+48.8356|2.3111|Emmaus Paris - 4 rue Georges Pitard - ESI Familles|4 rue Georges Pitard|intérieur|t|RDC - L au V 9h15/17h|lun-ven 9 h 15-17 h
+48.8366|2.3124|CASI PRG - 17 rue André Gide - Restaurant Montparnasse|17 rue André Gide|intérieur|t|A gauche après l'entrée, sur le mur (Voie CR/15) - L au V 9h/16h|lun-ven 9 h-16 h
+48.8378|2.2636|CRECHE MUNICIPALE GENERAL GROSSETTI|2-4 Rue du général Grosseti|intérieur|t||
+48.8366|2.2604||9 Rue Abel Ferry|intérieur|f||24 h sur 24
+48.8674|2.2839|ESI la Halle st Didier|23 rue Mesnil|intérieur|t||
+48.8674|2.2840|Antenne Mesnil Saint-Didier|25 rue Mesnil|intérieur|t||
+48.8853|2.3146|CHANTIER LEGENDRE 14 SALNEUVE|14 rue Salneuve|intérieur|f||
+48.8843|2.3152|LA FONDATION SAS - HÔTEL|40 rue Legendre|intérieur|f||
+48.8946|2.3192|Centre d'animation La Jonquière|88 rue de la Jonquière|intérieur|t||
+48.8947|2.3188|Piscine Bernard Lafay - Accueil|79 rue de la jonquière|intérieur|t|Accueil|
+48.8848|2.3618|Centre ParisAnim'Rachid Taha|26 boulevard de la Chapelle|intérieur|t|?|
+48.8849|2.3625|EASY D.E.A|20 18 boulevard de la Chapelle|intérieur|t|Au RDC dans la zone des facteurs|
+48.8948|2.3514|Gymnase des amiraux - Hall d'entrée|12 rue des amiraux|intérieur|t|Hall d'entrée|lun-ven 9 h-18 h
+48.8947|2.3519|COLLEGE GERARD PHILIPE|8 rue des Amiraux|intérieur|t||
+48.8942|2.3634|Piscine Hebert|2 rue des Fillettes|intérieur|t||
+48.8950|2.3636|Bibliothèque Maurice Genevoix|19 rue Tristan Tzara|intérieur|t||
+48.8991|2.3623|Societe d'Exploitation de la Chapelle District - 10 avenue de la Porte de la Chapell - RDC PC Sécurité|10 avenue de la Porte de la Chapell|intérieur|t|RDC PC Sécurité - 24h/24h 7j/7|24 h sur 24
+48.9002|2.3588|Gare de PARIS NORD|18 Rue de Dunkerque|intérieur|t|Poteau 17E sur voie 42|24 h sur 24
+48.8548|2.4074|Wangari Maathai|13 rue Mouraud|intérieur|t||
+48.8540|2.4066|FAM LES MARAICHERS|2 Rue de la Croix Saint-Simon|intérieur|f|l'appareil se situe au couloir d'accueil|
+48.8518|2.4128|Gymnase Maryse Hilsz - ACCUEIL RDC|34 rue Maryse Hilsz|intérieur|t|ACCUEIL RDC|
+48.8509|2.4122|DRFIP ILE DE FRANCE - 6 rue Paganini - Couloir logistique|6 rue Paganini|intérieur|f|Couloir logistique - L au V 7h30/19h|lun-ven 7 h 30-19 h
+48.8603|2.4112|Centre animation Louis Lumière|46 rue Louis Lumière|intérieur|t||
+48.8609|2.4131|Stade - Intérieure|30 rue Louis Lumière|intérieur|t|Intérieure|
+49.5148|0.0899|GYMNASE LUCIEN FOLLAIN|67 rue Théophile Gautier|intérieur|t||
+49.5151|0.0908|MATERNELLES THEOPHILE GAUTIER 1 ET 2|75 rue Theophile Gautier|intérieur|t||
+49.5185|0.1039|CLG LE HAVRE BERNARD|65 Rue hannes montlairy|intérieur|f|A COTE DE LA SALLE DES PROFS|
+49.5185|0.1046|GYMNASE CLAUDE BERNARD|65 rue Hannès Montlairy|intérieur|t||
+48.3954|2.9535|GYMNASE CLOS DION|3 Rue Jean Bouin|intérieur|f||
+48.3952|2.9512|VESTIAIRE JEAN BOUIN||intérieur|f||
+48.9396|2.0185|PASTEUR ECOLE ELEMENTAIRE|129 Rue des Ecoles|intérieur|t||
+48.9400|2.0180|multi-accueil les bambins|152 Rue des Ecoles|extérieur|t||
+48.9134|2.1843|CARRIERES SUR SEINE-MATERNELLE MAURICE BERTEAUX|68 bis boulevard Maurice Berteaux|extérieur|f||
+48.9064|2.1615||46 Avenue du Traité de Rome|intérieur|t||
+48.9062|2.1593|RESIDENCE LE PASCAL,|23 bis avenue de l’Europe|intérieur|f||
+48.9847|1.7566|Mazet Mercier - 5 rue Charles Tellier - Au bout du couloir à gauche dans le vestiaire|5 rue Charles Tellier|intérieur|f|Au bout du couloir à gauche dans le vestiaire - L au V 8h/12h 13h30/17h|lun-ven 8 h-12 h et 13 h 30-17 h
+48.9854|1.7491|MAYA SERVICE|31 rue Jean Paul Marat|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
+48.8805|2.1009|Eurofins Bio Lab - Avenue de l'Amiral Lemonnier - Centre commercial Grandes Terres|Avenue de l’Amiral Lemonnier|intérieur|t|Couloir - L au V 7h/13h 14h/18h S 8h/12h|lun-ven 7 h-13 h et 14 h-18 h ; sam 8 h-12 h
+48.8801|2.1005||Place de la gare|intérieur|t|Hall d'entrée|
+48.9277|2.1433||11 280 avenue Gabriel péri|intérieur|t|Pc sécurité|
+48.9273|2.1402|EHPAD LEOPOLD BELLAN MONTESSON|205 Avenue Gabriel Péri|intérieur|t||24 h sur 24
+48.8791|2.0942|Lifepack CR Plus|3 Rue Pasteur Martin Luther King|extérieur|t|Au niveau du parvis devant entrée de la salle|24 h sur 24
+48.8814|2.0957|Lifepack CR Plus|1 Rue Pasteur Martin Luther King|intérieur|t|A disposition des maitres nageurs|lun-dim 8 h-18 h
+49.8719|2.2990|AMIENS METROPOLE-AMS-GYMNASE GEORGES VALLEREY|80 Rue Alexandre Dumas|intérieur|f||lun-ven 8 h-18 h
+49.8709|2.3018|AMS BUREAU CTM FETES EVENEMENTS SUD|46 Rue Alexandre Dumas|intérieur|f||
+49.9103|2.2996|AMIENS METROPOLE-AMN-SAFRAN|3 Rue Georges GUYNEMER|intérieur|t||lun-ven 8 h-18 h
+49.9096|2.3000|AMIENS METROPOLE-AMN-ECOLE MATERNELLE LESOT|1 rue Guynemer|intérieur|f||lun-ven 8 h-18 h
+44.0189|4.8602|DEF-Gymnase-Chaffunes|825 Chemin des Pompes|intérieur|f|Placé dans le bureau du gardien|
+44.0176|4.8628|DEF-ECOLE-ELSA-TRIOLET|804 Rue Marc Chagall|intérieur|f||
+46.7946|-1.3200|Foyer rural de Boulogne|Place de l’Eglise, Boulogne|extérieur|t|Sur la façade extérieure, à l'entrée de la médiathèque|24 h sur 24
+46.7875|-0.8385|Foyer La Borderie|25 Rue du bois de la folie|intérieur|f||
+46.7874|-0.8386|FOYER LA CLAIRIERE|25 Rue du bois de la folie|intérieur|f||
+46.6600|-1.4048|Stade Ferré|104 Rue du Général Guérin|intérieur|f|Bar du foot - 7J/7 selon évènements|
+46.4906|-1.7393|COLLEGE JEAN MONNET|105 Rue des Plesses|intérieur|f||
+46.5065|-1.7692|OLONNESPACE|3 Allée des Aulnes|extérieur|f|EN EXTERIEUR > EN ENTRANT DANS LE COMPLEXE 20 M SUR LA GAUCHE|24 h sur 24
+46.5061|-1.7710|AU MARCHE DU PAIN|34 Av Charles de Gaulle|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
+45.8490|1.2702|Gymnase la Brégère|133 Rue de la Bregère 87100 Limoges|intérieur|f||
+45.8500|1.2704|Gymnase Beaune les Mines|11 Rue Claude Lorrain 87100 Limoges|intérieur|t||
+47.6220|6.8519|THEATRE DES MARIONNETTES|30bis 30 bis rue jean de la fontaine|intérieur|t|A gauche à l'entrée|
+47.6222|6.8452|CHSLD- Vestiaires s/sol Château|16 Rue Alfred ENGEL|intérieur|t|Situé dans la circulation des vestiaires du personnel - sous sol Château|24 h sur 24
+47.6399|6.8783|EFS BELFORT MDD_salle de prélèvements_15112802|Rue René Cassin|intérieur|t||
+47.6404|6.8804|College Vauban|1 Rue Anouar El Sadate|intérieur|f|Secrétariat|
+48.6965|2.3775|Ecole d'art Camille LAMBERT|35 Avenue de la Terrasse|intérieur|f||
+48.7044|2.3101|Gymnase du Parc|Avenue de Carlet|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
+48.7065|2.3047|DARTY - MCP- GRF FNAC - CHILLY|10 rue Denis Papin|intérieur|f||
+48.6852|2.4244|DRAVEIL - Gymnase Citadelle||intérieur|f||
+48.6842|2.4244|DRAVEIL - Club House Citadelle|11 Rue de la Citadelle|intérieur|f||
+48.6347|2.4377|GYMNASE DESCARTES|1 Rue Descartes|intérieur|f||
+48.6349|2.4383||3 Montespant|intérieur|t|Aceuueille de la maison de jeunesse|
+48.6225|2.4439|GYMNASE ANDRE THOISON|1 rue Charles Fourier|intérieur|f||
+48.6217|2.4429||2 Place la commune|intérieur|f|Dans le hall d'entrée|
+48.6253|2.4469||5 Rue George Sand|intérieur|f|A l'entrée.|
+48.6264|2.4463|ECOLE ELEMANTAIRE MAURIAC|6 Rue George Sand|intérieur|f||
+48.7343|2.3028|VINCI CHANTIER : LIGNE 18 LOT 1 - OA8|2 ave du Marechal Koenig|intérieur|f||
+48.7318|2.3025|C2 DEA|15 Rue Aristide Briand|intérieur|f|Hall d'entrée|lun-dim 8 h-18 h
+48.6403|2.3407|ONLINE AUTOMATIQUE|Rue Roger Martin du Gard|intérieur|t||
+48.6426|2.3408||42 Avenue de l’Eperon|extérieur|t||24 h sur 24
+48.7553|2.2805|Gymnase Pierre de Coubertin|31 Rue Camille Pelletan|intérieur|t||
+48.7547|2.2797|Groupe scolaire André Chénier|35 Rue Camille Pelletan|intérieur|t|Fermeture vacances scolaire|
+48.7390|2.3059|Gymnase les Rabats|173 Rue des Rabats|intérieur|t||
+48.7389|2.3074|CD HAUTS-DE-SEINE-ANTO_COLL ADAM|173 rue des Rabats|intérieur|t||lun-ven 8 h-18 h
+48.9285|2.2749|GYMNASE DESCARTES|4 rue des Mourinoux Bureau Gardien|intérieur|f||
+48.9287|2.2744|ECOLE PRIMAIRE DESCARTES B|2 rue des Mourinoux|intérieur|f||
+48.8379|2.2501|VATTENFALL ENERGIES SA|69 Avenue Pierre Grenier|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
+48.8397|2.2469|PHARMACIE MADIRO|50 Av Victor Hugo|intérieur|t||lun-ven 8 h 30-20 h ; sam 9 h-20 h
+48.8409|2.2402|PARENTHESE SPORT|81 rue de Paris|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
+48.7779|2.3200|RESIDENCE MOLIERE|26 boulevard Carnot|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
+48.7660|2.2523|/ ECOLE|Avenue Francis pressense|intérieur|t|Hall d'entrée|lun-ven 9 h-18 h
+48.8175|2.1967|Ecole élémentaire Ferdinand Buisson|325 Avenue Roger Salengro|intérieur|t|Hall d'entrée côté Sèvres RDC|lun-mar 9 h-18 h ; jeu-ven 9 h-18 h
+48.8180|2.1974|/ DOJO BAS|259 Avenue Roger Salengro|intérieur|t||lun-dim 9 h-18 h
+48.9282|2.2361|Colombes Tennis Club - Parc de I'Ile Marante - Sous les pistes Padel|11 Parc de I’Ile Marante|extérieur|t|Sous les pistes Padel - 7j/7 24h/24|24 h sur 24
+48.9282|2.2361|Colombes Tennis Club - Parc de I'Ile Marante - Club housse à côté du distributeur de boissons|11 Parc de I’Ile Marante|intérieur|t|Club housse à côté du distributeur de boissons - 7J/7 8h/22h|lun-dim 8 h-22 h
+48.9169|2.3014|ADEF Residence La Maison des Cytises - 23 rue Jaffeux - RDC- entrée|23 rue Jaffeux|intérieur|t|RDC- entrée - 7j/7 24h/24|24 h sur 24
+48.8139|2.2243|CD HAUTS-DE-SEINE-MEUD_COLL BEL AIR|4 rue Bel Air|intérieur|t||lun-ven 8 h-18 h
+48.8884|2.1846|DRIVE E. LECLERC RUEIL-MALMAISON|130 81-87 boulevard National|intérieur|f||
+48.8880|2.1863|ASSOCIATION CERN|100 avenue Lenin|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
+48.8852|2.2126|Koesio IDF|29 rue des Hautes Pâtures|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
+48.9104|2.3814|Alteralia|51 rue de la Commune de Paris|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
+48.9595|2.4970|COSEC DE LA ROSE DES VENTS|65 Rue Auguste Renoir|intérieur|t||
+48.9604|2.4962|CUISINE CENTRALE|Rue Louison Bobet|intérieur|t||24 h sur 24
+48.9229|2.5018|GYMNASE|14bis Allée Circulaire|intérieur|t||
+48.9215|2.5049|A.T.S|100 Rue Pierre Jouhet|intérieur|t||
+48.8856|2.5293|SCI LE MANSARD|41 avenue Sainte Foy|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
+48.8563|2.4343|KT FITNESS|13 bis rue du Colonel Raynal|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
+48.8550|2.4350|France Travail - Montreuil|7 rue Kléber|intérieur|t|AIC|
+48.8664|2.5176|EMAB MENUISERIE AGENCEMENT|97 rue des Freres Lumieres|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
+48.8470|2.5781||3 Allee des Hautes Plaines|intérieur|t||
+48.8936|2.4237|Gymnase Henri Wallon|26 a Av Anatole France|intérieur|t||
+48.8939|2.4243|Ecole E. Henri Wallon|26 Anatole France|intérieur|t||
+48.9592|2.3569||23 Rue Camélinat|intérieur|f|1er étage escalier par l'accès principal de la boutique mur de gauche en entrant|mar-ven 8 h-18 h ; sam 8 h-19 h
+48.9448|2.3859|AFPA STAINS|1 rue de la Citoyennete|intérieur|f||
+48.7834|2.3251|COMPLEXE LEO LAGRANGE|25 avenue de l Europe|intérieur|f||
+48.7835|2.3249||13 12 Rue des Peupliers|intérieur|t|face entr?e principale|
+48.7730|2.3555|COLLEGE JEAN MOULIN|48 Rue de l’Adj-Chef Dericbourg|intérieur|t||lun-ven 9 h-12 h et 14 h-18 h
+48.7642|2.3168||13 Avenue des Prés|intérieur|f|Accueil|lun-ven 9 h-18 h
+48.8126|2.3780|Gymnase Pierre et Marie Curie|44 Rue Jean le Galleu|intérieur|f||
+48.8092|2.4695|Mairie de Saint Maur des Fosses - 6 rue du pont de créteil - Gymnase Rabelais|6 rue du pont de créteil|intérieur|f|Bord de terrain - 7j/7 8h/22h|lun-dim 8 h-22 h
+48.8086|2.4702|COLLEGE RABELAIS|18 Rue du Pont de Créteil|intérieur|t||
+48.9470|2.2300|Gymnase Jean Guimier|4 Rue Jean de la Fontaine|intérieur|t||
+48.9464|2.2302|PHILLIPS HEARSTART|2 Rue de Rethondes|intérieur|t||
+48.9239|2.2075|ADP FRANCE|60 rue Emile Zola|intérieur|t||lun-dim 9 h-12 h et 14 h-18 h
+49.0505|2.0107|FV CERGY|6 Rue des Astres Beiges|intérieur|t||24 h sur 24
+49.0494|2.0104|Oh Activ Cergy|21 Boulevard de l’Evasion|extérieur|t||24 h sur 24
+48.9997|2.3207||25 Avenue de la 1ère Armée Française|intérieur|f||
+48.9993|2.3209|/ GYMNASE FERDINAND BUISSON||intérieur|f||
+49.0592|2.1304||9 Rue des egalisses|intérieur|t|A l'entrée|
+49.0598|2.1293||17 6 rue de la chapelle|intérieur|t|A l'entrée|24 h sur 24
+48.9750|2.3834||24 Rue Marius Delpech|intérieur|t||24 h sur 24
+48.9771|2.3768|Basic-Fit Sarcelles CC Flanades 4367|8 rue du 8 mai 1945|intérieur|f||
+49.0012|2.4060||44 Avenue Pierre Sémard|intérieur|f||
+49.0012|2.4059|Maison Jacques Brel|44 Avenue Pierre Sémard|intérieur|t||
+-21.0205|55.2666|Collège plateau caillou|3 Avenue Blanche Pierson|intérieur|t|À l'accueil|
+-21.0195|55.2652|OLA PLATEAU CAILLOU - X21B339066|1a Impasse Lucie de Sigoyer|intérieur|f||lun-ven 9 h-18 h

@@ -83,7 +83,7 @@ def codes_acces(x):
     l = nombre(x['entree_largeur_mini']); return s + ('c' if vrai(x['accueil_cheminement_plain_pied']) else '') + ('s' if vrai(x['sanitaires_adaptes']) else '') + ('b' if vrai(x['accueil_equipements_malentendants_presence']) else '') + (f'l{round(l)}' if l and 60 <= l <= 300 else '')
 def salles(d, connues):
     S, n = collections.defaultdict(list), collections.Counter()
-    for x in lignes(d / 'salles.csv', ';'):  # recensement des équipements sportifs : les salles qui appartiennent à une commune, hors écoles
+    for x in sorted(lignes(d / 'salles.csv', ';'), key=lambda x: x['equip_numero']):  # recensement des équipements sportifs : les salles qui appartiennent à une commune, hors écoles
         c = ville(x['new_code'] or '')
         if c not in connues or x['equip_prop_type'] != 'Commune' or 'scolaire' in plier(x['inst_part_type']): continue
         nom, inst = net(x['equip_nom']), net(x['inst_nom']); nom = nom if len(nom) > 3 else inst; g = TYPES[x['equip_type_name']]
