@@ -32,7 +32,9 @@ with sync_playwright() as p:
     for x in (s,q):
         x.f.click('#nav button >> nth=0'); x.f.fill('#phrase','Mme '+('Alpha' if x is s else 'Beta')+', salle des fêtes, samedi 18 septembre 2027, anniversaire, 50 personnes, habite la commune'); x.f.press('#phrase','Enter'); x.f.wait_for_selector('#verdict')
     ok('créneau libre pour les deux','libre' in s.f.inner_text('#verdict') and 'libre' in q.f.inner_text('#verdict'))
-    s.f.click('.pied [data-s=option]'); q.f.click('.pied [data-s=option]'); s.g.wait_for_timeout(2500); s.pret(); q.pret()
+    # Le même geste sans attendre : dès que la première option arrive sur l'autre poste, le bouton s'y ferme, et la collision n'a plus lieu.
+    for x in (s,q): x.f.evaluate("()=>document.querySelector('.pied [data-s=option]').click()")
+    s.g.wait_for_timeout(2500); s.pret(); q.pret()
     R=[x['fields'] for x in lu(d,'Dossiers')['records'] if x['fields']['Nom'] in('Mme Alpha','Mme Beta')]; ok('deux dossiers, deux numéros',len(R)==2 and len({x['Numero'] for x in R})==2 and all(x['Numero'] for x in R),R)
     vus=[x for x in (s,q) if x.f.locator('#fenetre[open]').count()]; ok('le second est prévenu',len(vus)>=1 and 'même moment' in vus[-1].f.inner_text('#fenetre'),[x.qui for x in vus]); vus and vus[-1].photo('g6')
     for x in (s,q):
