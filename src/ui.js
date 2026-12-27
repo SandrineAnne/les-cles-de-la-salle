@@ -97,12 +97,20 @@
   }
 
   /* ---------- Planning ---------- */
+  // Un outil téléchargé s'oublie sur un ordinateur : il dit lui-même quand il a vieilli.
+  const PAGE = 'https://sandrineanne.github.io/les-cles-de-la-salle/';
+  function vieilli() {
+    const j = auj(), lu = reference().lu, L = [];
+    if (!X && C.ecart(lu, j) > 183) L.push(`Les données publiques de cette version datent du ${C.court(lu)}. Une plus récente est en ligne : <a href="${PAGE}" target="_blank" rel="noopener">${PAGE.slice(8, -1)}</a>. Avant d’en changer, enregistrer une copie des dossiers.`);
+    if (C.ecart(TEXTES_LUS_LE, j) > 365) L.push(`Les textes de loi n’ont pas été relus depuis le ${C.court(TEXTES_LUS_LE)} : vérifier sur Légifrance avant de s’appuyer dessus.`);
+    return L.length ? `<ul class="vig" style="margin:0 0 18px">${L.map(t => `<li class="alerte">${t}</li>`).join('')}</ul>` : '';
+  }
   function planning() {
     if (!E.salles.length) return `<h1>Aucune salle pour l’instant</h1><p>Ajouter une première salle pour ouvrir le planning.</p>${btn('vue', 'Ajouter une salle', '', 'data-v="salles"')}`;
     const J = Array.from({ length: 35 }, (_, i) => C.plus(U.du, i)), z = J[34], une = U.une === '*' ? null : C.salle(E, U.une) || (innerWidth < 700 ? E.salles[0] : null), T = C.taches(E, auj()).filter(t => !(X && X.terrain()) || X.GESTES.includes(t.id));
     const nav = `<div class="ligne e"><h2>Du ${C.nomJour(U.du, U.du.slice(0, 4) !== z.slice(0, 4)).replace(/^\S+ /, '')} au ${C.nomJour(z).replace(/^\S+ /, '')}</h2><div class="ligne">${btn('mois', '←', 's p', 'data-n="-1" aria-label="Semaines précédentes"')}${btn('mois', 'Aujourd’hui', 's p', 'data-n="0"')}${btn('mois', '→', 's p', 'data-n="1" aria-label="Semaines suivantes"')}<label class="vh" for="une">Salle affichée</label><select id="une" data-c="une" style="width:auto">${opt([['*', 'Toutes les salles'], ...E.salles.map(s => [s.id, s.nom])], une ? une.id : '*')}</select></div></div>`;
     const leg = `<div class="cles-l">${Object.entries(FAM).map(([k, v]) => `<span><i class="${k}"></i>${v}</span>`).join('')}<span><i class="barreO option commune" style="position:static;min-width:14px;height:14px"></i>Option</span><span><i style="background:var(--soleil)"></i>Vacances scolaires</span></div>`;
-    return `${X ? X.ancienne() + X.alertes() : ''}${reponse() || PLUS.debut()}<div class="deux"><section data-tuto="planning" aria-label="Planning">${nav}${une ? calendrier(une, J) : frise(J)}${leg}<div class="ligne" style="margin-top:14px">${btn('libres', 'Week-ends libres à annoncer', 's p')}${btn('agenda', 'Exporter vers un agenda', 's p')}</div>${peutReserver() ? '<p class="sec">Pour réserver, cliquer sur une case libre, ou sur « Nouvelle réservation ».</p>' : ''}</section>
+    return `${vieilli()}${X ? X.ancienne() + X.alertes() : ''}${reponse() || PLUS.debut()}<div class="deux"><section data-tuto="planning" aria-label="Planning">${nav}${une ? calendrier(une, J) : frise(J)}${leg}<div class="ligne" style="margin-top:14px">${btn('libres', 'Week-ends libres à annoncer', 's p')}${btn('agenda', 'Exporter vers un agenda', 's p')}</div>${peutReserver() ? '<p class="sec">Pour réserver, cliquer sur une case libre, ou sur « Nouvelle réservation ».</p>' : ''}</section>
       <aside data-tuto="faire"><h2>${T.length ? 'À faire' : 'Rien à faire'}</h2>${T.length ? `<ul class="faire">${T.slice(0, 9).map(t => `<li class="${t.retard ? 'retard' : ''}"><button type="button" ${t.i ? `data-a="fait" data-id="${h(t.i.id)}"` : `data-a="dossier" data-id="${t.d.id}"`}><time datetime="${t.le}">${t.retard ? 'Retard<br>' + t.retard + ' j' : t.le === auj() ? 'Auj.' : t.le === C.plus(auj(), 1) ? 'Demain' : C.court(t.le).slice(0, 5)}</time><span><strong>${h(t.quoi)}</strong>${t.i ? h((C.salle(E, t.i.salle) || { nom: 'Journal des incidents' }).nom) : h(C.titre(t.d))}</span></button></li>`).join('')}</ul>${T.length > 9 ? `<p class="sec">Et ${T.length - 9} de plus dans les dossiers.</p>` : ''}` : '<p>Aucune échéance dans les dix jours.</p>'}</aside></div>`;
   }
   const part = x => { const q = +x.slice(11, 13); return q < 12 ? 0 : q < 18 ? 1 / 3 : 2 / 3; }, partFin = x => { const q = +x.slice(11, 13) + (+x.slice(14, 16) ? .5 : 0); return q <= 12 ? 1 / 3 : q <= 18.5 ? 2 / 3 : 1; };

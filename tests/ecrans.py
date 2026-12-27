@@ -2,6 +2,7 @@
 import tempfile,sys,json,zipfile,re,pathlib,datetime
 from playwright.sync_api import sync_playwright
 R=pathlib.Path(__file__).parent.parent; F='file://'+str(R/'dist/Les-cles-de-la-salle.html'); T=tempfile.gettempdir()+'/cles-essai'; pathlib.Path(T).mkdir(exist_ok=True); LOIRET=json.loads((R/'donnees/entete.json').read_text(encoding='utf-8'))['loiret']; PRIX={t['nom'] for t in json.loads((R/'donnees/entete.json').read_text(encoding='utf-8'))['tarifs'] if t['hw'] and not t.get('vieux')}; err=[]; n=0
+LU=datetime.date.fromisoformat(json.loads((R/'donnees/entete.json').read_text(encoding='utf-8'))['lu']); JOUR=lambda k:(LU+datetime.timedelta(days=k)).isoformat()
 def ok(c,m):
     global n; n+=1
     if not c: err.append('ÉCHEC '+m)
@@ -83,4 +84,9 @@ with sync_playwright() as p:
         for i,v in enumerate(('planning','dossiers','salles','annuaire','bilan','aide')):
             m.click(f'#nav [data-v={v}]'); m.wait_for_timeout(120); v=='annuaire' and m.wait_for_selector('#an-res'); d=m.evaluate("document.documentElement.scrollWidth-innerWidth"); ok(d<=1,f'{nom} {v} déborde de {d}'); m.screenshot(path=f'{T}/{nom}-{v}.jpg',type='jpeg',quality=65,full_page=v!='aide')
         m.click('#nav button >> nth=0'); m.click('.exemples button >> nth=0'); m.wait_for_timeout(700); d=m.evaluate("document.documentElement.scrollWidth-innerWidth"); ok(d<=1,f'{nom} réponse déborde de {d}'); m.screenshot(path=f'{T}/{nom}-reponse.jpg',type='jpeg',quality=65); m.click('[data-a=creer][data-s=option]'); m.wait_for_timeout(200); d=m.evaluate("document.documentElement.scrollWidth-innerWidth"); ok(d<=1,f'{nom} dossier déborde de {d}'); m.screenshot(path=f'{T}/{nom}-dossier.jpg',type='jpeg',quality=65,full_page=True)
+    # un outil oublié sur un ordinateur le dit
+    c=p.chromium.launch_persistent_context(tempfile.mkdtemp(),executable_path='/usr/bin/google-chrome',locale='fr-FR',timezone_id='Europe/Paris'); g=c.new_page(); g.on('pageerror',lambda e:err.append('erreur : '+str(e)))
+    for quand,dit in ((JOUR(170),(0,0)),(JOUR(190),(1,0)),(JOUR(800),(1,1))):
+        g.clock.set_fixed_time(quand+'T10:00:00'); g.goto(F); g.wait_for_timeout(700); t=g.inner_text('#contenu'); ok(('Une plus récente est en ligne' in t,'n’ont pas été relus depuis' in t)==tuple(map(bool,dit)),f'le {quand}, avertissements')
+    g.screenshot(path=T+'/vieilli.jpg',type='jpeg',quality=80); c.close()
 print(n,'contrôles,',len(err),'problème(s)'); [print(' ',e[:400]) for e in err[:20]]; sys.exit(bool(err))

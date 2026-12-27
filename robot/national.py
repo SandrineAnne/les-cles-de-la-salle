@@ -221,6 +221,12 @@ def calendrier(d, jour, academies):
         if b > jour and a < b: r[x['location'], x['description'], a] = b
     return '\n'.join('\t'.join([*k[:3], v]) for k, v in sorted(r.items(), key=lambda q: (plier(q[0][0]), q[0][2])))
 
+def vacances_au(vac):
+    """La dernière date connue pour la moitié au moins des académies : au-delà, l'outil ne sait plus où tombent les vacances."""
+    fin = {}
+    for x in vac.split('\n'): a, _, _, b = x.split('\t'); fin[a] = max(fin.get(a, ''), b)
+    return sorted(fin.values(), reverse=True)[(len(fin) + 1) // 2 - 1]
+
 # ---------- Construire ----------
 SOURCES = [['Recensement des équipements sportifs (Data ES)', 'Ministère des Sports', 'Salles : nom, adresse, surface, catégorie de sécurité, accessibilité, coordonnées, année, chauffage', 'https://equipements.sports.gouv.fr'], ['Bureaux de vote et adresses du répertoire électoral', 'Insee', 'Salles qui servent de bureau de vote, liste de 2023', 'https://www.data.gouv.fr/datasets/bureaux-de-vote-et-adresses-de-leurs-electeurs'],
     ['Acceslibre', 'Ministère chargé de la Transition écologique', 'Accessibilité des salles : stationnement, entrée, sanitaires', 'https://acceslibre.beta.gouv.fr'], ['Géo’DAE, base nationale des défibrillateurs', 'Ministère de la Santé', 'Défibrillateur le plus proche de chaque salle', 'https://geodae.atlasante.fr'],
@@ -246,7 +252,8 @@ def construire(d, jour):
         for h in l[8]: h['dae'] = '+'.join(f'{RD.numero[t]}:{m}' for t, m in h['dae'])
         l[8] = '~'.join('|'.join(net(h.get(q, '')) for q in CHAMPS[:12]) for h in l[8]); l[13] = ','.join(str(RS.numero[t]) for t in l[13]); l[14] = ','.join(str(RD.numero[t]) for t in l[14])
     A = associations(d, C); T = [h for H in S.values() for h in H[:40]]; dates = json.loads((d / 'dates.json').read_text()) if (d / 'dates.json').exists() else {}
-    K = {'dep': avant['dep'], 'vac': calendrier(d, jour, {v[2] for v in avant['dep'].values()}), 'es': n['recensees'], 'esCommunes': n['communesRecensees'], 'vote': n['vote'], 'acceslibre': n['acceslibre'], 'enrichies': n['enrichies'], 'daeFrance': len(D), 'dae': len(DEF), 'sallesDae': avec, 'services': len(svc), 'comptablesMultiples': plusieurs, 'associations': sum(map(len, A.values())),
+    vac = calendrier(d, jour, {v[2] for v in avant['dep'].values()})
+    K = {'dep': avant['dep'], 'vac': vac, 'vacancesAu': vacances_au(vac), 'es': n['recensees'], 'esCommunes': n['communesRecensees'], 'vote': n['vote'], 'acceslibre': n['acceslibre'], 'enrichies': n['enrichies'], 'daeFrance': len(D), 'dae': len(DEF), 'sallesDae': avec, 'services': len(svc), 'comptablesMultiples': plusieurs, 'associations': sum(map(len, A.values())),
         'communes': len(C), 'salles': len(T), 'avecSalle': sum(bool(H) for H in S.values()), 'geo': sum(bool(h.get('lat')) for h in T), 'acces': sum(bool(h.get('acc')) for h in T), 'lu': jour, 'sources': [[x[0], x[1], 'Licence Ouverte 2.0', jour, x[2], x[3]] for x in SOURCES]}
     ecrire_france(K, L, [k + '\t' + '~'.join(sorted(v.values(), key=plier)) for k, v in sorted(A.items())], svc, DEF)
     noms = '\n'.join(sorted(x[2] for x in D if x[3].startswith('45'))); (LOIRET / 'defibrillateurs.txt').write_text(noms + '\n', encoding='utf-8')  # tous ceux du Loiret : robot/loiret.py place des salles de plus

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """La hausse des prix sur un an, ensemble et énergie, pour le repère affiché à côté des tarifs. Source : Insee, Banque de données macroéconomiques. Écrit donnees/insee.json."""
-import re, subprocess
+import calendar, re, subprocess
 from commun import *
 SERIES = {'ensemble': '011814632', 'energie': '011813866'}  # indice des prix à la consommation, base 2025, glissement annuel, ensemble des ménages, France
 MOIS = 'janvier février mars avril mai juin juillet août septembre octobre novembre décembre'.split()
@@ -14,5 +14,5 @@ def principal():
     if not commun: arret('aucun mois commun aux deux séries de l’Insee')
     m = commun[-1]; x = {k: V[n][m] for k, n in SERIES.items()}
     if not all(-15 < v < 80 for v in x.values()): arret(f'hausse des prix invraisemblable : {x}')
-    ecrire_json(R / 'donnees/insee.json', {'mois': f'{MOIS[int(m[5:]) - 1]} {m[:4]}', **x, 'lien': 'https://www.insee.fr/fr/statistiques/serie/' + SERIES['ensemble']}); print('Insee', m, x)
+    ecrire_json(R / 'donnees/insee.json', {'mois': f'{MOIS[int(m[5:]) - 1]} {m[:4]}', **x, 'au': f'{m}-{calendar.monthrange(int(m[:4]), int(m[5:]))[1]}', 'lien': 'https://www.insee.fr/fr/statistiques/serie/' + SERIES['ensemble']}); print('Insee', m, x)
 if __name__ == '__main__': principal()
