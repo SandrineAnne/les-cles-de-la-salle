@@ -13,7 +13,7 @@ def js(f):
     return f'<script data-module="{f.name}">\n{t}\n</script>'
 src=lambda *n:[S/(x+'.js') for x in n]
 def fabriquer(avant,donnees,scripts,style=''):
-    page=(S/'index.html').read_text(encoding='utf-8')
+    page=(S/'index.html').read_text(encoding='utf-8').replace('{{VERSION}}',V)   # le lien « Vérifier si cette version est à jour »
     page=page.replace('<link rel="stylesheet" href="prise-en-main.css">','<style>\n'+(S/'prise-en-main.css').read_text(encoding='utf-8')+'\n</style>')
     page=page.replace('<!-- STYLE -->','<style>\n'+police('Figtree','figtree.woff2','300 900')+police('Gabarito','gabarito.woff2','400 900')+'\n'+(S/'style.css').read_text(encoding='utf-8')+style+'\n</style>')
     page=page.replace('<script src="prise-en-main.js"></script>',js(S/'prise-en-main.js'))

@@ -10,6 +10,8 @@
 >
 > Un défaut, une idée ? [Écrire une carte postale](https://sandrineanne.github.io/ecrire/?outil=cles-de-la-salle), sans compte, ou [ouvrir un ticket](https://github.com/SandrineAnne/les-cles-de-la-salle/issues) (compte GitHub gratuit nécessaire).
 >
+> **Déjà téléchargé ?** [Le mettre à jour, pas à pas](https://sandrineanne.github.io/mettre-a-jour/#cles-de-la-salle). Rien d'urgent, rien à casser : l'ancien fichier reste là, et le travail se garde.
+>
 > **DSI, OPSN, intercommunalité ?** [L'installer chez soi, ou le refaire à son nom](https://sandrineanne.github.io/reprendre/#cles-de-la-salle).
 
 Il est pensé pour une mairie de village, où une seule personne tient l'accueil, les réservations, les clés et les factures. Il vaut pour **toutes les communes de France**. Il est gratuit et libre.

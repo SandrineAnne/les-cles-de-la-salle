@@ -1,5 +1,8 @@
 # Les clés de la salle
 
+## 0.6.5, 31 décembre 2026
+- **Mettre à jour sans crainte** : un lien en bas de l'outil dit si le fichier téléchargé est à jour, et une page explique comment le remplacer, pas à pas, sans perdre son travail. Rien ne part tout seul : il faut cliquer.
+
 ## 0.6.4, 31 décembre 2026
 - En bas de l'outil : trois précautions avant de s'en servir au travail, et les mentions légales. Demandé par un utilisateur.
 
