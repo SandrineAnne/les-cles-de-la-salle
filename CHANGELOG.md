@@ -1,5 +1,8 @@
 # Les clés de la salle
 
+## 0.6.4, 31 décembre 2026
+- En bas de l'outil : trois précautions avant de s'en servir au travail, et les mentions légales. Demandé par un utilisateur.
+
 ## 0.6.3, 27 décembre 2026
 - « Un mot pour l’atelier ? », en bas de l’outil : une carte postale pour dire un défaut ou une idée, sans compte. Rien de ce qui est saisi ne part avec.
 
